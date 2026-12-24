@@ -1,0 +1,33 @@
+<skin>
+    <output id="0">
+        <resolution xres="3840" yres="2160" bpp="32" />
+    </output>
+
+    <fonts>
+        <font filename="fonts/Regular.ttf" name="Regular" scale="100" />
+        <font filename="fonts/Bold.ttf" name="Bold" scale="100" replacement="1" />
+        <alias name="Body" font="Regular" size="42" height="58" />
+        <alias name="Title" font="Bold" size="56" height="72" />
+        <alias name="Small" font="Regular" size="34" height="46" />
+    </fonts>
+
+    <colors>
+        <color name="EL_Black" value="#000000" />
+        <color name="EL_DarkPanel" value="#0B0B0B" />
+        <color name="EL_Card" value="#141414" />
+        <color name="EL_Red" value="#CC0000" />
+        <color name="EL_RedBright" value="#FF1A1A" />
+        <color name="EL_White" value="#FFFFFF" />
+        <color name="EL_Cyan" value="#00E5FF" />
+        <color name="EL_Muted" value="#A6A6A6" />
+        <color name="EL_Green" value="#00C853" />
+        <color name="EL_Yellow" value="#FFD600" />
+        <color name="EL_Transparent" value="#FF000000" />
+    </colors>
+
+    <include filename="skin_templates.xml" />
+    <include filename="skin_infobar.xml" />
+    <include filename="skin_lists_dialogs.xml" />
+    <include filename="skin_system_cam.xml" />
+    <include filename="skin_flash_epg.xml" />
+</skin>

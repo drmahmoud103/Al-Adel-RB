@@ -1,0 +1,81 @@
+<skin>
+    <screen name="AboutOE" position="0,0" size="3840,2160" backgroundColor="EL_Black" flags="wfNoBorder">
+        <panel name="AlAdel_TopBar_4K" />
+
+        <eLabel position="70,150" size="3700,1830" backgroundColor="EL_DarkPanel" zPosition="-1" />
+        <eLabel position="70,150" size="3700,5" backgroundColor="EL_Red" zPosition="0" />
+        <eLabel position="110,180" size="3620,64" backgroundColor="EL_Card" zPosition="-1" />
+        <eLabel position="130,180" size="3580,64" font="Bold;34" foregroundColor="EL_Cyan" transparent="1" valign="center" text="SYSTEM &amp; IMAGE DIAGNOSTICS" />
+
+        <widget name="AboutScrollLabel" position="130,270" size="3580,1670" font="Regular;38" foregroundColor="EL_White" backgroundColor="EL_DarkPanel" transparent="1" scrollbarMode="showOnDemand" />
+
+        <panel name="AlAdel_ColorButtons_4K" />
+    </screen>
+
+    <screen name="SystemMemoryInfo" position="0,0" size="3840,2160" backgroundColor="EL_Black" flags="wfNoBorder">
+        <panel name="AlAdel_TopBar_4K" />
+
+        <eLabel position="70,150" size="3700,1830" backgroundColor="EL_DarkPanel" zPosition="-1" />
+        <eLabel position="70,150" size="3700,5" backgroundColor="EL_Cyan" zPosition="0" />
+
+        <widget name="AboutScrollLabel" position="130,190" size="3580,1750" font="Regular;40" foregroundColor="EL_White" backgroundColor="EL_DarkPanel" transparent="1" scrollbarMode="showOnDemand" />
+
+        <panel name="AlAdel_ColorButtons_4K" />
+    </screen>
+
+    <screen name="SystemNetworkInfo" position="0,0" size="3840,2160" backgroundColor="EL_Black" flags="wfNoBorder">
+        <panel name="AlAdel_TopBar_4K" />
+
+        <eLabel position="70,150" size="3700,1830" backgroundColor="EL_DarkPanel" zPosition="-1" />
+        <eLabel position="70,150" size="3700,5" backgroundColor="EL_Red" zPosition="0" />
+
+        <widget name="AboutScrollLabel" position="130,190" size="3580,1750" font="Regular;38" foregroundColor="EL_Cyan" backgroundColor="EL_DarkPanel" transparent="1" scrollbarMode="showOnDemand" />
+
+        <panel name="AlAdel_ColorButtons_4K" />
+    </screen>
+
+    <screen name="SoftcamPanel" position="0,0" size="3840,2160" backgroundColor="EL_Black" flags="wfNoBorder">
+        <panel name="AlAdel_TopBar_4K" />
+
+        <eLabel position="70,150" size="3700,720" backgroundColor="EL_DarkPanel" zPosition="-1" />
+        <eLabel position="70,150" size="3700,5" backgroundColor="EL_Red" zPosition="0" />
+        <eLabel position="110,175" size="3620,58" backgroundColor="EL_Card" zPosition="-1" />
+        <eLabel position="130,175" size="3580,58" font="Bold;32" foregroundColor="EL_Cyan" transparent="1" valign="center" text="SOFTCAM CONFIGURATION" />
+
+        <widget name="config" position="110,250" size="3620,590" font="Regular;38" itemHeight="74" foregroundColor="EL_White" backgroundColor="EL_DarkPanel" scrollbarMode="showOnDemand" />
+
+        <eLabel position="70,900" size="3700,1080" backgroundColor="EL_DarkPanel" zPosition="-1" />
+        <eLabel position="70,900" size="3700,5" backgroundColor="EL_Cyan" zPosition="0" />
+        <eLabel position="110,925" size="3620,58" backgroundColor="EL_Card" zPosition="-1" />
+        <eLabel position="130,925" size="3580,58" font="Bold;32" foregroundColor="EL_White" transparent="1" valign="center" text="SOFTCAM STATUS &amp; STREAM INFO" />
+
+        <widget name="entries" position="110,1000" size="3620,950" font="Regular;36" foregroundColor="EL_Cyan" backgroundColor="EL_Card" scrollbarMode="showOnDemand" />
+
+        <panel name="AlAdel_ColorButtons_4K" />
+    </screen>
+
+    <screen name="HddMount" position="0,0" size="3840,2160" backgroundColor="EL_Black" flags="wfNoBorder">
+        <panel name="AlAdel_TopBar_4K" />
+
+        <eLabel position="70,150" size="3700,1830" backgroundColor="EL_DarkPanel" zPosition="-1" />
+        <eLabel position="70,150" size="3700,5" backgroundColor="EL_Red" zPosition="0" />
+
+        <widget source="menu" render="Listbox" position="110,180" size="3620,1770"
+                backgroundColor="EL_DarkPanel"
+                backgroundColorSelected="EL_Red"
+                foregroundColor="EL_White"
+                foregroundColorSelected="EL_White"
+                scrollbarMode="showOnDemand">
+            <convert type="TemplatedMultiContent">
+                {"template": [
+                    MultiContentEntryText(pos=(32, 14), size=(2200, 62), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0, color=0xFFFFFF),
+                    MultiContentEntryText(pos=(32, 82), size=(3520, 52), font=1, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=1, color=0x00E5FF)
+                ],
+                "fonts": [gFont("Bold", 40), gFont("Regular", 32)],
+                "itemHeight": 152}
+            </convert>
+        </widget>
+
+        <panel name="AlAdel_ColorButtons_4K" />
+    </screen>
+</skin>

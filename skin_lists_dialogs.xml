@@ -1,0 +1,123 @@
+<skin>
+    <screen name="ChannelSelection" position="0,0" size="3840,2160" backgroundColor="EL_Black" flags="wfNoBorder">
+        <panel name="AlAdel_TopBar_4K" />
+
+        <eLabel position="70,150" size="1180,1830" backgroundColor="EL_DarkPanel" zPosition="-1" />
+        <eLabel position="70,150" size="1180,5" backgroundColor="EL_Red" zPosition="0" />
+
+        <eLabel position="110,190" size="456,280" backgroundColor="EL_Card" zPosition="-1" />
+        <widget source="Service" render="Picon" position="118,198" size="440,264" zPosition="2" alphatest="blend" />
+
+        <widget source="Service" render="Label" position="600,195" size="610,72" font="Bold;40" foregroundColor="EL_White" backgroundColor="EL_DarkPanel" transparent="1" valign="center">
+            <convert type="ServiceName">Name</convert>
+        </widget>
+        <widget source="Service" render="Label" position="600,275" size="610,56" font="Regular;32" foregroundColor="EL_Cyan" backgroundColor="EL_DarkPanel" transparent="1" valign="center">
+            <convert type="AlAdelInfo">ServiceInfoLine</convert>
+        </widget>
+        <widget source="Service" render="Label" position="600,335" size="610,56" font="Regular;30" foregroundColor="EL_Muted" backgroundColor="EL_DarkPanel" transparent="1" valign="center">
+            <convert type="AlAdelInfo">ProviderName</convert>
+        </widget>
+
+        <eLabel position="110,505" size="1100,4" backgroundColor="EL_Cyan" />
+        <eLabel position="110,530" size="150,52" backgroundColor="EL_Red" />
+        <eLabel position="110,530" size="150,52" font="Bold;30" foregroundColor="EL_White" transparent="1" halign="center" valign="center" text="NOW" />
+        <widget source="Service" render="Label" position="280,528" size="930,56" font="Bold;34" foregroundColor="EL_White" backgroundColor="EL_DarkPanel" transparent="1" valign="center">
+            <convert type="EventName">Name</convert>
+        </widget>
+
+        <widget source="Service" render="Label" position="110,605" size="1100,420" font="Regular;32" foregroundColor="EL_White" backgroundColor="EL_DarkPanel" transparent="1">
+            <convert type="EventName">ExtendedDescription</convert>
+        </widget>
+
+        <eLabel position="110,1050" size="1100,3" backgroundColor="EL_Card" />
+        <eLabel position="110,1075" size="150,52" backgroundColor="EL_Card" />
+        <eLabel position="110,1075" size="150,52" font="Bold;30" foregroundColor="EL_Cyan" transparent="1" halign="center" valign="center" text="NEXT" />
+        <widget source="Service" render="Label" position="280,1073" size="930,56" font="Regular;32" foregroundColor="EL_Muted" backgroundColor="EL_DarkPanel" transparent="1" valign="center">
+            <convert type="EventName">NextName</convert>
+        </widget>
+
+        <eLabel position="110,1850" size="1100,4" backgroundColor="EL_Red" />
+        <widget source="session.FrontendStatus" render="Label" position="110,1875" size="540,64" font="Bold;36" foregroundColor="EL_Cyan" backgroundColor="EL_DarkPanel" transparent="1" valign="center">
+            <convert type="AlAdelInfo">SnrText</convert>
+        </widget>
+        <widget source="session.FrontendStatus" render="Label" position="670,1875" size="540,64" font="Regular;36" foregroundColor="EL_White" backgroundColor="EL_DarkPanel" transparent="1" halign="right" valign="center">
+            <convert type="AlAdelInfo">AgcText</convert>
+        </widget>
+
+        <eLabel position="1290,150" size="2480,1830" backgroundColor="EL_DarkPanel" zPosition="-1" />
+        <widget name="list" position="1310,170" size="2440,1790"
+                serviceItemHeight="74"
+                serviceNumberFont="Bold;36"
+                serviceNameFont="Bold;36"
+                serviceInfoFont="Regular;30"
+                colorServiceDescription="EL_Cyan"
+                colorServiceDescriptionSelected="EL_White"
+                colorEventProgressbar="EL_Red"
+                colorEventProgressbarSelected="EL_Cyan"
+                backgroundColor="EL_DarkPanel"
+                backgroundColorSelected="EL_Red"
+                foregroundColor="EL_White"
+                foregroundColorSelected="EL_White"
+                transparent="1"
+                scrollbarMode="showOnDemand" />
+
+        <panel name="AlAdel_ColorButtons_4K" />
+    </screen>
+
+    <screen name="Menu" position="0,0" size="3840,2160" backgroundColor="EL_Black" flags="wfNoBorder">
+        <panel name="AlAdel_TopBar_4K" />
+
+        <eLabel position="420,180" size="3000,1780" backgroundColor="EL_DarkPanel" zPosition="-1" />
+        <eLabel position="420,180" size="3000,5" backgroundColor="EL_Red" zPosition="0" />
+
+        <widget source="menu" render="Listbox" position="460,220" size="2920,1700"
+                backgroundColor="EL_DarkPanel"
+                backgroundColorSelected="EL_Red"
+                foregroundColor="EL_White"
+                foregroundColorSelected="EL_White"
+                scrollbarMode="showOnDemand">
+            <convert type="TemplatedMultiContent">
+                {"template": [
+                    MultiContentEntryText(pos=(36, 12), size=(2840, 62), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0)
+                ],
+                "fonts": [gFont("Bold", 40)],
+                "itemHeight": 86}
+            </convert>
+        </widget>
+
+        <panel name="AlAdel_ColorButtons_4K" />
+    </screen>
+
+    <screen name="MessageBox" position="center,center" size="2200,900" backgroundColor="EL_DarkPanel" flags="wfNoBorder">
+        <eLabel position="0,0" size="2200,900" backgroundColor="EL_DarkPanel" zPosition="-2" />
+        <eLabel position="0,0" size="2200,8" backgroundColor="EL_Red" zPosition="0" />
+        <eLabel position="0,892" size="2200,8" backgroundColor="EL_Cyan" zPosition="0" />
+
+        <widget name="text" position="80,50" size="2040,520" font="Bold;40" foregroundColor="EL_White" backgroundColor="EL_DarkPanel" transparent="1" halign="center" valign="center" />
+        <widget name="list" position="180,590" size="1840,260" font="Bold;38" itemHeight="64" foregroundColor="EL_Cyan" backgroundColor="EL_Card" selectionPixmap="" scrollbarMode="showOnDemand" />
+    </screen>
+
+    <screen name="ChoiceBox" position="center,center" size="2400,1300" backgroundColor="EL_DarkPanel" flags="wfNoBorder">
+        <eLabel position="0,0" size="2400,90" backgroundColor="EL_Red" zPosition="-1" />
+        <widget source="Title" render="Label" position="40,12" size="2320,66" font="Bold;42" foregroundColor="EL_White" backgroundColor="EL_Red" transparent="1" valign="center" />
+
+        <widget name="text" position="60,115" size="2280,120" font="Regular;34" foregroundColor="EL_Cyan" backgroundColor="EL_DarkPanel" transparent="1" valign="center" />
+        <widget name="list" position="60,255" size="2280,985" font="Bold;38" itemHeight="72" foregroundColor="EL_White" backgroundColor="EL_DarkPanel" scrollbarMode="showOnDemand" />
+    </screen>
+
+    <screen name="InputBox" position="center,center" size="2200,620" backgroundColor="EL_DarkPanel" flags="wfNoBorder">
+        <eLabel position="0,0" size="2200,86" backgroundColor="EL_Red" zPosition="-1" />
+        <widget source="Title" render="Label" position="40,10" size="2120,66" font="Bold;40" foregroundColor="EL_White" backgroundColor="EL_Red" transparent="1" valign="center" />
+
+        <widget name="text" position="60,120" size="2080,130" font="Regular;36" foregroundColor="EL_White" backgroundColor="EL_DarkPanel" transparent="1" valign="center" />
+        <widget name="input" position="60,280" size="2080,90" font="Bold;42" foregroundColor="EL_Cyan" backgroundColor="EL_Card" valign="center" />
+    </screen>
+
+    <screen name="VirtualKeyBoard" position="center,center" size="3200,1500" backgroundColor="EL_DarkPanel" flags="wfNoBorder">
+        <eLabel position="0,0" size="3200,96" backgroundColor="EL_Red" zPosition="-1" />
+        <widget source="Title" render="Label" position="40,14" size="3120,68" font="Bold;42" foregroundColor="EL_White" backgroundColor="EL_Red" transparent="1" valign="center" />
+
+        <widget name="text" position="60,125" size="3080,110" font="Bold;44" foregroundColor="EL_Cyan" backgroundColor="EL_Card" valign="center" />
+        <widget name="list" position="60,265" size="3080,1175" font="Bold;38" foregroundColor="EL_White" backgroundColor="EL_DarkPanel" scrollbarMode="showOnDemand" />
+    </screen>
+</skin>

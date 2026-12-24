@@ -1,0 +1,60 @@
+<skin>
+    <screen name="InfoBar" position="0,0" size="3840,2160" backgroundColor="transparent" flags="wfNoBorder">
+        <eLabel position="0,1560" size="3840,600" backgroundColor="EL_Black" zPosition="-2" />
+        <eLabel position="0,1560" size="3840,7" backgroundColor="EL_Red" zPosition="-1" />
+        <eLabel position="0,1567" size="3840,3" backgroundColor="EL_Cyan" zPosition="-1" />
+
+        <eLabel position="68,1608" size="456,280" backgroundColor="EL_Card" zPosition="-1" />
+        <widget source="session.CurrentService" render="Picon" position="76,1616" size="440,264" zPosition="2" alphatest="blend" />
+
+        <eLabel position="68,1908" size="456,82" backgroundColor="EL_Red" zPosition="-1" />
+        <widget source="session.CurrentService" render="Label" position="76,1908" size="440,82" font="Bold;34" foregroundColor="EL_White" backgroundColor="EL_Red" transparent="1" halign="center" valign="center">
+            <convert type="AlAdelInfo">OrbPos</convert>
+        </widget>
+
+        <widget source="session.CurrentService" render="ChannelNumber" position="570,1592" size="220,96" font="Bold;56" foregroundColor="EL_Cyan" backgroundColor="EL_Black" transparent="1" valign="center" />
+        <widget source="session.CurrentService" render="Label" position="805,1592" size="2180,96" font="Bold;56" foregroundColor="EL_White" backgroundColor="EL_Black" transparent="1" valign="center">
+            <convert type="ServiceName">Name</convert>
+        </widget>
+
+        <widget source="global.CurrentTime" render="Label" position="3020,1592" size="750,96" font="Bold;56" foregroundColor="EL_Cyan" backgroundColor="EL_Black" transparent="1" halign="right" valign="center">
+            <convert type="ClockToText">Format:%H:%M:%S</convert>
+        </widget>
+
+        <eLabel position="570,1712" size="140,58" backgroundColor="EL_Red" />
+        <eLabel position="570,1712" size="140,58" font="Bold;34" foregroundColor="EL_White" transparent="1" halign="center" valign="center" text="NOW" />
+        <widget source="session.Event_Now" render="Label" position="732,1708" size="2480,66" font="Regular;46" foregroundColor="EL_White" backgroundColor="EL_Black" transparent="1" valign="center">
+            <convert type="EventName">Name</convert>
+        </widget>
+        <widget source="session.Event_Now" render="Label" position="3230,1708" size="540,66" font="Regular;42" foregroundColor="EL_Cyan" backgroundColor="EL_Black" transparent="1" halign="right" valign="center">
+            <convert type="EventTime">Remaining</convert>
+            <convert type="RemainingToText">InMinutes</convert>
+        </widget>
+
+        <widget source="session.Event_Now" render="Progress" position="570,1794" size="3200,18" backgroundColor="EL_Card" foregroundColor="EL_Red" borderWidth="0" />
+
+        <eLabel position="570,1836" size="140,58" backgroundColor="EL_Card" />
+        <eLabel position="570,1836" size="140,58" font="Bold;34" foregroundColor="EL_Cyan" transparent="1" halign="center" valign="center" text="NEXT" />
+        <widget source="session.Event_Next" render="Label" position="732,1832" size="2480,66" font="Regular;42" foregroundColor="EL_Muted" backgroundColor="EL_Black" transparent="1" valign="center">
+            <convert type="EventName">Name</convert>
+        </widget>
+        <widget source="session.Event_Next" render="Label" position="3230,1832" size="540,66" font="Regular;40" foregroundColor="EL_Cyan" backgroundColor="EL_Black" transparent="1" halign="right" valign="center">
+            <convert type="EventTime">StartTime</convert>
+            <convert type="ClockToText">Default</convert>
+        </widget>
+
+        <eLabel position="0,2024" size="3840,136" backgroundColor="EL_DarkPanel" zPosition="-1" />
+        <widget source="session.CurrentService" render="Label" position="76,2048" size="1520,88" font="Regular;38" foregroundColor="EL_White" backgroundColor="EL_DarkPanel" transparent="1" valign="center">
+            <convert type="AlAdelInfo">ServiceInfoLine</convert>
+        </widget>
+        <widget source="session.FrontendStatus" render="Label" position="1620,2048" size="680,88" font="Bold;38" foregroundColor="EL_Cyan" backgroundColor="EL_DarkPanel" transparent="1" halign="center" valign="center">
+            <convert type="AlAdelInfo">SnrText</convert>
+        </widget>
+        <widget source="session.FrontendStatus" render="Label" position="2320,2048" size="680,88" font="Regular;38" foregroundColor="EL_White" backgroundColor="EL_DarkPanel" transparent="1" halign="center" valign="center">
+            <convert type="AlAdelInfo">AgcText</convert>
+        </widget>
+        <widget source="session.CurrentService" render="Label" position="3020,2048" size="750,88" font="Regular;38" foregroundColor="EL_Cyan" backgroundColor="EL_DarkPanel" transparent="1" halign="right" valign="center">
+            <convert type="AlAdelInfo">ProviderName</convert>
+        </widget>
+    </screen>
+</skin>
