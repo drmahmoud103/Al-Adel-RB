@@ -11,9 +11,9 @@
   </screen>
   <screen name="GraphicalEPGBar" position="0,1520" size="3840,640" backgroundColor="SL4K_DarkPanel" flags="wfNoBorder">
     <eLabel position="0,0" size="3840,6" backgroundColor="SL4K_Red" />
-    <eLabel position="0,6" size="3840,3" backgroundColor="SL4K_Cyan" />
-    <widget name="timeline_text" position="560,20" size="3200,80" font="Regular;34" foregroundColor="SL4K_Yellow" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
-    <widget name="list" position="60,115" size="3720,460" font="Regular;34" itemHeight="74" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="1" />
+    <eLabel position="0,110" size="3840,3" backgroundColor="SL4K_Cyan" />
+    <widget name="timeline_text" position="560,110" size="3200,80" font="Regular;34" foregroundColor="SL4K_Yellow" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
+    <widget name="list" position="110,115" size="3720,460" font="Regular;34" itemHeight="74" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="1" />
   </screen>
   <screen name="EventView" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
     <panel name="AlAdel_TopBar_4K" />
@@ -69,14 +69,14 @@
   </screen>
   <screen name="BouquetSelector" position="center,center" size="2800,1960" backgroundColor="SL4K_DarkPanel" flags="wfNoBorder">
     <eLabel position="0,0" size="2800,120" backgroundColor="SL4K_CardBg" zPosition="-5" />
-    <eLabel text="BouquetSelector" position="60,20" size="1850,80" font="Bold; 68" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
-    <widget source="global.CurrentTime" render="Label" position="2150,20" size="590,80" font="Bold; 60" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" halign="right" valign="center">
+    <eLabel text="BouquetSelector" position="110,110" size="1850,80" font="Bold; 56" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
+    <widget source="global.CurrentTime" render="Label" position="2150,110" size="590,80" font="Bold; 54" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" halign="right" valign="center">
       <convert type="ClockToText">Format:%H:%M:%S</convert>
     </widget>
-    <eLabel position="60,125" size="2680,4" backgroundColor="SL4K_Blue" zPosition="-3" />
-    <widget name="menu" position="60,160" size="2680,1590" itemHeight="96" scrollbarMode="showOnDemand" enableWrapAround="1" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" />
-    <eLabel position="60,1790" size="2680,4" backgroundColor="SL4K_Blue" zPosition="-3" />
-    <eLabel position="60,1820" size="36,80" backgroundColor="SL4K_Red" zPosition="1" />
+    <eLabel position="110,125" size="2680,4" backgroundColor="SL4K_Blue" zPosition="-3" />
+    <widget name="menu" position="110,160" size="2680,1590" itemHeight="96" scrollbarMode="showOnDemand" enableWrapAround="1" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" />
+    <eLabel position="110,1790" size="2680,4" backgroundColor="SL4K_Blue" zPosition="-3" />
+    <eLabel position="110,1820" size="36,80" backgroundColor="SL4K_Red" zPosition="1" />
     <widget source="key_red" render="Label" position="110,1820" size="560,80" font="Bold; 46" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
     <eLabel position="700,1820" size="36,80" backgroundColor="SL4K_Green" zPosition="1" />
     <widget source="key_green" render="Label" position="750,1820" size="560,80" font="Bold; 46" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
@@ -87,8 +87,8 @@
   </screen>
   <screen name="GraphMultiEPG" position="0,0" size="3840,2160" backgroundColor="SL4K_DarkPanel" flags="wfNoBorder">
     <eLabel position="0,0" size="3840,130" backgroundColor="SL4K_CardBg" zPosition="-5" />
-    <widget source="Title" render="Label" position="100,25" size="2700,80" font="Bold; 68" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
-    <widget source="global.CurrentTime" render="Label" position="3050,25" size="690,80" font="Bold; 60" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" halign="right" valign="center">
+    <widget source="Title" render="Label" position="100,110" size="2700,80" font="Bold; 56" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
+    <widget source="global.CurrentTime" render="Label" position="3050,110" size="690,80" font="Bold; 54" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" halign="right" valign="center">
       <convert type="ClockToText">Format:%H:%M:%S</convert>
     </widget>
     <eLabel position="100,138" size="3640,4" backgroundColor="SL4K_Blue" zPosition="-3" />
@@ -122,26 +122,26 @@
   </screen>
   <screen name="EPGSelectionMulti" position="center,center" size="3640,1960" backgroundColor="SL4K_DarkPanel" flags="wfNoBorder">
     <eLabel position="0,0" size="3640,125" backgroundColor="SL4K_CardBg" zPosition="-5" />
-    <widget source="Service" render="Label" position="80,22" size="2650,80" font="Bold; 66" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="center">
+    <widget source="Service" render="Label" position="110,110" size="2650,80" font="Bold; 56" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="center">
       <convert type="ServiceName">Name</convert>
     </widget>
-    <widget source="global.CurrentTime" render="Label" position="2950,22" size="610,80" font="Bold; 60" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" halign="right" valign="center">
+    <widget source="global.CurrentTime" render="Label" position="2950,110" size="610,80" font="Bold; 54" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" halign="right" valign="center">
       <convert type="ClockToText">Format:%H:%M:%S</convert>
     </widget>
-    <eLabel position="80,132" size="3480,4" backgroundColor="SL4K_Blue" zPosition="-3" />
-    <widget name="now_text" position="80,148" size="520,76" font="Bold; 48" foregroundColor="SL4K_Yellow" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
+    <eLabel position="110,132" size="3480,4" backgroundColor="SL4K_Blue" zPosition="-3" />
+    <widget name="now_text" position="110,148" size="520,76" font="Bold; 48" foregroundColor="SL4K_Yellow" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
     <widget name="next_text" position="640,148" size="520,76" font="Bold; 48" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
     <widget name="more_text" position="1200,148" size="520,76" font="Bold; 48" foregroundColor="SL4K_Orange" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
     <widget name="date" position="2560,148" size="1000,76" font="Bold; 48" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" halign="right" valign="center" />
-    <widget name="now_button_sel" position="80,228" size="520,12" backgroundColor="SL4K_Yellow" zPosition="2" />
+    <widget name="now_button_sel" position="110,228" size="520,12" backgroundColor="SL4K_Yellow" zPosition="2" />
     <widget name="next_button_sel" position="640,228" size="520,12" backgroundColor="SL4K_Cyan" zPosition="2" />
     <widget name="more_button_sel" position="1200,228" size="520,12" backgroundColor="SL4K_Orange" zPosition="2" />
-    <eLabel position="80,244" size="3480,3" backgroundColor="SL4K_Muted" zPosition="-3" />
-    <widget name="list" position="80,258" size="3480,1150" itemHeight="104" scrollbarMode="showOnDemand" enableWrapAround="1" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" />
-    <eLabel position="80,1422" size="3480,4" backgroundColor="SL4K_Blue" zPosition="-3" />
-    <widget source="Event" render="Label" position="80,1442" size="3480,340" font="Regular; 46" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="top" />
-    <eLabel position="80,1795" size="3480,4" backgroundColor="SL4K_Blue" zPosition="-3" />
-    <eLabel position="80,1825" size="38,80" backgroundColor="SL4K_Red" zPosition="1" />
+    <eLabel position="110,244" size="3480,3" backgroundColor="SL4K_Muted" zPosition="-3" />
+    <widget name="list" position="110,258" size="3480,1150" itemHeight="104" scrollbarMode="showOnDemand" enableWrapAround="1" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" />
+    <eLabel position="110,1422" size="3480,4" backgroundColor="SL4K_Blue" zPosition="-3" />
+    <widget source="Event" render="Label" position="110,1442" size="3480,340" font="Regular; 46" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="top" />
+    <eLabel position="110,1795" size="3480,4" backgroundColor="SL4K_Blue" zPosition="-3" />
+    <eLabel position="110,1825" size="38,80" backgroundColor="SL4K_Red" zPosition="1" />
     <widget source="key_red" render="Label" position="135,1825" size="780,80" font="Bold; 46" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
     <eLabel position="955,1825" size="38,80" backgroundColor="SL4K_Green" zPosition="1" />
     <widget source="key_green" render="Label" position="1010,1825" size="780,80" font="Bold; 46" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
@@ -153,10 +153,10 @@
   <screen name="MoviePlayer" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
     <eLabel position="0,1730" size="3840,430" backgroundColor="SL4K_DarkPanel" zPosition="-5" />
     <eLabel position="100,1730" size="3640,4" backgroundColor="SL4K_Blue" zPosition="-3" />
-    <widget source="session.CurrentService" render="Label" position="100,1755" size="2550,82" font="Bold; 62" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center">
+    <widget source="session.CurrentService" render="Label" position="100,1755" size="2550,82" font="Bold; 54" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center">
       <convert type="ServiceName">Name</convert>
     </widget>
-    <widget source="global.CurrentTime" render="Label" position="3100,1755" size="640,82" font="Bold; 58" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_DarkPanel" transparent="1" halign="right" valign="center">
+    <widget source="global.CurrentTime" render="Label" position="3100,1755" size="640,82" font="Bold; 54" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_DarkPanel" transparent="1" halign="right" valign="center">
       <convert type="ClockToText">Format:%H:%M:%S</convert>
     </widget>
     <eLabel position="100,1855" size="3640,2" backgroundColor="SL4K_Muted" zPosition="-3" />
@@ -178,14 +178,14 @@
   </screen>
   <screen name="TimerSelection" position="center,center" size="2800,1960" backgroundColor="SL4K_DarkPanel" flags="wfNoBorder">
     <eLabel position="0,0" size="2800,120" backgroundColor="SL4K_CardBg" zPosition="-5" />
-    <eLabel text="TimerSelection" position="60,20" size="1850,80" font="Bold; 68" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
-    <widget source="global.CurrentTime" render="Label" position="2150,20" size="590,80" font="Bold; 60" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" halign="right" valign="center">
+    <eLabel text="TimerSelection" position="110,110" size="1850,80" font="Bold; 56" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
+    <widget source="global.CurrentTime" render="Label" position="2150,110" size="590,80" font="Bold; 54" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" halign="right" valign="center">
       <convert type="ClockToText">Format:%H:%M:%S</convert>
     </widget>
-    <eLabel position="60,125" size="2680,4" backgroundColor="SL4K_Blue" zPosition="-3" />
-    <widget name="timerlist" position="60,160" size="2680,1590" itemHeight="104" scrollbarMode="showOnDemand" enableWrapAround="1" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" />
-    <eLabel position="60,1790" size="2680,4" backgroundColor="SL4K_Blue" zPosition="-3" />
-    <eLabel position="60,1820" size="36,80" backgroundColor="SL4K_Red" zPosition="1" />
+    <eLabel position="110,125" size="2680,4" backgroundColor="SL4K_Blue" zPosition="-3" />
+    <widget name="timerlist" position="110,160" size="2680,1590" itemHeight="104" scrollbarMode="showOnDemand" enableWrapAround="1" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" />
+    <eLabel position="110,1790" size="2680,4" backgroundColor="SL4K_Blue" zPosition="-3" />
+    <eLabel position="110,1820" size="36,80" backgroundColor="SL4K_Red" zPosition="1" />
     <widget source="key_red" render="Label" position="110,1820" size="560,80" font="Bold; 46" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
     <eLabel position="700,1820" size="36,80" backgroundColor="SL4K_Green" zPosition="1" />
     <widget source="key_green" render="Label" position="750,1820" size="560,80" font="Bold; 46" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
@@ -196,14 +196,14 @@
   </screen>
   <screen name="SleepTimerEdit" position="0,0" size="3840,2160" backgroundColor="SL4K_DarkPanel" flags="wfNoBorder">
     <eLabel position="0,0" size="2800,120" backgroundColor="SL4K_CardBg" zPosition="-5" />
-    <widget source="Title" render="Label" position="60,20" size="1850,80" font="Bold; 68" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
-    <widget source="global.CurrentTime" render="Label" position="2150,20" size="590,80" font="Bold; 60" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" halign="right" valign="center">
+    <widget source="Title" render="Label" position="110,110" size="1850,80" font="Bold; 56" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
+    <widget source="global.CurrentTime" render="Label" position="2150,110" size="590,80" font="Bold; 54" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" halign="right" valign="center">
       <convert type="ClockToText">Format:%H:%M:%S</convert>
     </widget>
-    <eLabel position="60,125" size="2680,4" backgroundColor="SL4K_Blue" zPosition="-3" />
+    <eLabel position="110,125" size="2680,4" backgroundColor="SL4K_Blue" zPosition="-3" />
     <widget name="config" position="100,150" size="2600,1100" itemHeight="88" scrollbarMode="showOnDemand" enableWrapAround="1" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="0" font="Bold; 48" />
-    <eLabel position="60,1290" size="2680,4" backgroundColor="SL4K_Blue" zPosition="-3" />
-    <eLabel position="60,1325" size="36,80" backgroundColor="SL4K_Red" zPosition="1" />
+    <eLabel position="110,1290" size="2680,4" backgroundColor="SL4K_Blue" zPosition="-3" />
+    <eLabel position="110,1325" size="36,80" backgroundColor="SL4K_Red" zPosition="1" />
     <widget source="key_red" render="Label" position="110,1325" size="560,80" font="Bold; 46" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
     <eLabel position="700,1325" size="36,80" backgroundColor="SL4K_Green" zPosition="1" />
     <widget source="key_green" render="Label" position="750,1325" size="560,80" font="Bold; 46" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
@@ -214,18 +214,18 @@
   </screen>
   <screen name="ChannelSelection" position="0,0" size="3840,2160" backgroundColor="SL4K_DarkPanel" flags="wfNoBorder">
     <eLabel position="0,0" size="3840,120" backgroundColor="SL4K_CardBg" zPosition="-5" />
-    <widget source="Title" render="Label" position="90,20" size="2650,80" font="Bold; 64" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
-    <widget source="global.CurrentTime" render="Label" position="3050,20" size="700,80" font="Bold; 58" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" halign="right" valign="center">
+    <widget source="Title" render="Label" position="110,110" size="2650,80" font="Bold; 54" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
+    <widget source="global.CurrentTime" render="Label" position="3050,110" size="700,80" font="Bold; 54" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" halign="right" valign="center">
       <convert type="ClockToText">Format:%H:%M:%S</convert>
     </widget>
-    <eLabel position="90,126" size="3660,4" backgroundColor="SL4K_Blue" zPosition="-3" />
-    <widget name="list" position="90,155" size="2350,1640" backgroundColor="SL4K_DarkPanel" foregroundColor="SL4K_White" scrollbarMode="showOnDemand" transparent="1" />
+    <eLabel position="110,126" size="3660,4" backgroundColor="SL4K_Blue" zPosition="-3" />
+    <widget name="list" position="110,155" size="2350,1640" backgroundColor="SL4K_DarkPanel" foregroundColor="SL4K_White" scrollbarMode="showOnDemand" transparent="1" />
     <eLabel position="2470,155" size="4,1640" backgroundColor="SL4K_Muted" zPosition="-2" />
     <eLabel position="2505,155" size="1245,85" backgroundColor="SL4K_CardBg" zPosition="-4" />
     <eLabel text="دليل البث الحالي" position="2530,160" size="1195,75" font="Bold; 48" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
     <eLabel text="اختر قناة لعرض التفاصيل أو افتح دليل البرامج EPG" position="2505,270" size="1245,320" font="Regular; 44" foregroundColor="SL4K_Muted" backgroundColor="SL4K_DarkPanel" transparent="1" valign="top" />
-    <eLabel position="90,1825" size="3660,4" backgroundColor="SL4K_Blue" zPosition="-3" />
-    <eLabel position="90,1865" size="42,90" backgroundColor="SL4K_Red" zPosition="1" />
+    <eLabel position="110,1825" size="3660,4" backgroundColor="SL4K_Blue" zPosition="-3" />
+    <eLabel position="110,1865" size="42,90" backgroundColor="SL4K_Red" zPosition="1" />
     <widget source="key_red" render="Label" position="148,1865" size="820,90" font="Bold; 46" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
     <eLabel position="1005,1865" size="42,90" backgroundColor="SL4K_Green" zPosition="1" />
     <widget source="key_green" render="Label" position="1063,1865" size="820,90" font="Bold; 46" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />

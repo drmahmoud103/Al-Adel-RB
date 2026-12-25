@@ -2,8 +2,8 @@
 <skin>
   <screen name="EPGSelection" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
     <panel name="AlAdel_TopBar_4K" />
-    <eLabel position="70,150" size="1120,1830" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
-    <eLabel position="70,150" size="1120,5" backgroundColor="SL4K_Red" zPosition="0" />
+    <eLabel position="110,150" size="1120,1830" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
+    <eLabel position="110,150" size="1120,5" backgroundColor="SL4K_Red" zPosition="0" />
     <eLabel position="105,190" size="456,280" backgroundColor="SL4K_CardBg" zPosition="-1" />
     <widget source="Service" render="Picon" position="113,198" size="440,264" zPosition="2" alphatest="blend" />
     <widget source="Service" render="Label" position="590,195" size="560,72" font="Bold;38" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center">
@@ -29,23 +29,23 @@
   </screen>
   <screen name="EPGSearch" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
     <panel name="AlAdel_TopBar_4K" />
-    <eLabel position="70,150" size="3700,1830" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
-    <eLabel position="70,150" size="3700,5" backgroundColor="SL4K_Cyan" zPosition="0" />
+    <eLabel position="110,150" size="3700,1830" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
+    <eLabel position="110,150" size="3700,5" backgroundColor="SL4K_Cyan" zPosition="0" />
     <widget name="list" position="110,180" size="3620,1770" font="Regular;36" itemHeight="74" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" backgroundColorSelected="EL_Red" foregroundColorSelected="EL_White" transparent="1" scrollbarMode="showOnDemand" />
     <panel name="AlAdel_ColorButtons_4K" />
   </screen>
   <screen name="ImageBackup" position="0,0" size="3840,2160" backgroundColor="SL4K_DarkPanel" flags="wfNoBorder">
     <panel name="AlAdel_TopBar_4K" />
-    <eLabel position="70,150" size="3700,1830" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
-    <eLabel position="70,150" size="3700,5" backgroundColor="SL4K_Red" zPosition="0" />
+    <eLabel position="110,150" size="3700,1830" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
+    <eLabel position="110,150" size="3700,5" backgroundColor="SL4K_Red" zPosition="0" />
     <widget name="config" position="110,190" size="3620,1140" font="Bold; 52" itemHeight="96" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" scrollbarMode="showOnDemand" transparent="0" />
     <widget name="description" position="110,1370" size="3620,570" font="Regular;34" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" />
     <panel name="AlAdel_ColorButtons_4K" />
   </screen>
   <screen name="FlashOnline" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
     <panel name="AlAdel_TopBar_4K" />
-    <eLabel position="70,150" size="3700,1830" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
-    <eLabel position="70,150" size="3700,5" backgroundColor="SL4K_Cyan" zPosition="0" />
+    <eLabel position="110,150" size="3700,1830" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
+    <eLabel position="110,150" size="3700,5" backgroundColor="SL4K_Cyan" zPosition="0" />
     <widget name="list" position="110,190" size="3620,1750" font="Bold;38" itemHeight="78" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" backgroundColorSelected="EL_Red" foregroundColorSelected="EL_White" scrollbarMode="showOnDemand" />
     <panel name="AlAdel_ColorButtons_4K" />
   </screen>
