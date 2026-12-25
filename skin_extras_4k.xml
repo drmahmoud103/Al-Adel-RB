@@ -7,7 +7,7 @@
     <widget source="streams" render="Listbox" position="155,205" size="2090,1710" font="Regular;40" itemHeight="76" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="1" />
     <eLabel position="2320,175" size="1400,1770" backgroundColor="SL4K_CardBg" zPosition="-1" />
     <eLabel position="2320,175" size="1400,6" backgroundColor="SL4K_Cyan" />
-    <widget name="config" position="360,240" size="3120,1440" font="Bold; 52" itemHeight="92" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="0" scrollbarMode="showOnDemand" />
+    <widget name="config" position="260,1040" size="2720,800" font="Bold; 64" itemHeight="100" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="0" scrollbarMode="showOnDemand" />
     <panel name="AlAdel_ColorButtons_4K" />
   </screen>
   <screen name="fstabViewerScreen" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
