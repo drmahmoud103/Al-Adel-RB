@@ -10,18 +10,25 @@ try:
 except Exception:
     InfoBar = None
 
-DOUBLE_CLICK_DELAY_MS = 400
+DOUBLE_CLICK_DELAY_MS = 700
 _patched_infobars = {}
 
 
-class SL_LiveSignalScreen(Screen):
+class AlAdelSignalProScreen(Screen):
     skin = None
 
     def __init__(self, session):
         Screen.__init__(self, session)
-        self.skinName = "SL_LiveSignal"
+        self.skinName = "AlAdelSignalPro"
         self["session.CurrentService"] = CurrentService(session.nav)
-        self["actions"] = ActionMap(["OkCancelActions"], {"cancel": self.close}, -2)
+        self["actions"] = ActionMap(
+            ["OkCancelActions", "InfobarActions"],
+            {
+                "cancel": self.close,
+                "ok": self.close,
+            },
+            -2,
+        )
         self._refresh_timer = eTimer()
         try:
             self._refresh_timer.callback.append(self._tick)
@@ -31,7 +38,7 @@ class SL_LiveSignalScreen(Screen):
 
     def _tick(self):
         try:
-            for _, src in self.source_list.items():
+            for _, src in getattr(self, "source_list", {}).items():
                 if hasattr(src, "changed"):
                     src.changed((1,))
         except Exception:
@@ -67,16 +74,22 @@ class _InfoClickController(object):
         kwargs = self.pending_kwargs or {}
         self.pending_args = None
         self.pending_kwargs = None
-        try:
-            self.orig_fn(*args, **kwargs)
-        except Exception:
-            pass
+        if callable(self.orig_fn):
+            try:
+                self.orig_fn(*args, **kwargs)
+            except Exception:
+                pass
+        elif self.infobar is not None and hasattr(self.infobar, "toggleShow"):
+            try:
+                self.infobar.toggleShow()
+            except Exception:
+                pass
 
     def _open_signal_screen(self):
         if self.infobar is None or not hasattr(self.infobar, "session"):
             return
         try:
-            self.infobar.session.open(SL_LiveSignalScreen)
+            self.infobar.session.open(AlAdelSignalProScreen)
         except Exception:
             pass
 
@@ -87,12 +100,12 @@ class _InfoClickController(object):
             self.pending_args = None
             self.pending_kwargs = None
             self._open_signal_screen()
-            return None
+            return 1
         self.waiting_second = True
         self.pending_args = args
         self.pending_kwargs = kwargs
         self.timer.start(DOUBLE_CLICK_DELAY_MS, True)
-        return None
+        return 1
 
 
 def _install_infobar_hook(infobar_instance):
@@ -103,10 +116,22 @@ def _install_infobar_hook(infobar_instance):
         return
     orig = getattr(infobar_instance, "showEventInfo", None)
     if not callable(orig):
-        return
+        orig = getattr(infobar_instance, "showInfo", None)
     ctrl = _InfoClickController(infobar_instance, orig)
     _patched_infobars[key] = ctrl
-    setattr(infobar_instance, "showEventInfo", ctrl.on_info_press)
+    if callable(orig):
+        setattr(infobar_instance, "showEventInfo", ctrl.on_info_press)
+    try:
+        infobar_instance["AAInfoActions"] = ActionMap(
+            ["InfobarShowHideActions", "InfoBarActions"],
+            {
+                "showEventInfo": ctrl.on_info_press,
+                "info": ctrl.on_info_press,
+            },
+            -1,
+        )
+    except Exception:
+        pass
 
 
 def _on_session_start(reason, **kwargs):

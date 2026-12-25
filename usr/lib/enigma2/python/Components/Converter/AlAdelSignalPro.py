@@ -6,7 +6,7 @@ from Components.Element import cached
 from enigma import eServiceCenter, iPlayableService, iPlayableServicePtr, eTimer
 
 
-class SL_LiveSignal(Converter, object):
+class AlAdelSignalPro(Converter, object):
     SNR_PCT = 0
     SNR_DB = 1
     AGC_PCT = 2
