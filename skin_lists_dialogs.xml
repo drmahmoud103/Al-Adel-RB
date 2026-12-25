@@ -8,25 +8,25 @@
         <widget source="Service" render="Label" position="600,195" size="610,72" font="Bold;40" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center">
             <convert type="ServiceName">Name</convert>
         </widget>
-        <widget source="Service" render="Label" position="600,275" size="610,56" font="Regular;32" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center">
+        <widget source="Service" render="Label" position="600,275" size="610,56" font="Regular;34" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center">
             <convert type="AlAdelInfo">ServiceInfoLine</convert>
         </widget>
-        <widget source="Service" render="Label" position="600,335" size="610,56" font="Regular;30" foregroundColor="SL4K_Yellow" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center">
+        <widget source="Service" render="Label" position="600,335" size="610,56" font="Regular;34" foregroundColor="SL4K_Yellow" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center">
             <convert type="AlAdelInfo">ProviderName</convert>
         </widget>
         <eLabel position="110,505" size="1100,4" backgroundColor="SL4K_Cyan" />
         <eLabel position="110,530" size="150,52" backgroundColor="SL4K_Red" />
-        <eLabel position="110,530" size="150,52" font="Bold;30" foregroundColor="SL4K_White" transparent="1" halign="center" valign="center" text="NOW" />
+        <eLabel position="110,530" size="150,52" font="Bold;34" foregroundColor="SL4K_White" transparent="1" halign="center" valign="center" text="NOW" />
         <widget source="Service" render="Label" position="280,528" size="930,56" font="Bold;34" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center">
             <convert type="EventName">Name</convert>
         </widget>
-        <widget source="Service" render="Label" position="110,605" size="1100,420" font="Regular;32" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1">
+        <widget source="Service" render="Label" position="110,605" size="1100,420" font="Regular;34" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1">
             <convert type="EventName">ExtendedDescription</convert>
         </widget>
         <eLabel position="110,1050" size="1100,3" backgroundColor="SL4K_CardBg" />
         <eLabel position="110,1075" size="150,52" backgroundColor="SL4K_CardBg" />
-        <eLabel position="110,1075" size="150,52" font="Bold;30" foregroundColor="SL4K_Cyan" transparent="1" halign="center" valign="center" text="NEXT" />
-        <widget source="Service" render="Label" position="280,1073" size="930,56" font="Regular;32" foregroundColor="SL4K_Blue" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center">
+        <eLabel position="110,1075" size="150,52" font="Bold;34" foregroundColor="SL4K_Cyan" transparent="1" halign="center" valign="center" text="NEXT" />
+        <widget source="Service" render="Label" position="280,1073" size="930,56" font="Regular;34" foregroundColor="SL4K_Blue" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center">
             <convert type="EventName">NextName</convert>
         </widget>
         <eLabel position="110,1850" size="1100,4" backgroundColor="SL4K_Red" />
