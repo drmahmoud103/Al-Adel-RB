@@ -1,5 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
 <skin>
-    <screen name="InfoBar" position="0,0" size="3840,2160" backgroundColor="transparent" flags="wfNoBorder">
+    <screen name="InfoBar" position="0,0" size="3840,2160" backgroundColor="SL4K_DarkPanel" flags="wfNoBorder" transparent="1">
         <eLabel position="0,1560" size="3840,600" backgroundColor="SL4K_Black" zPosition="-2" />
         <eLabel position="0,1560" size="3840,7" backgroundColor="SL4K_Red" zPosition="-1" />
         <eLabel position="0,1567" size="3840,3" backgroundColor="SL4K_Cyan" zPosition="-1" />
