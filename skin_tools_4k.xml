@@ -1,0 +1,118 @@
+<skin>
+    <!-- SoftcamSetup (4K) -->
+    <screen name="SoftcamSetup" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
+        <panel name="AlAdel_TopBar_4K" />
+
+        <eLabel position="120,170" size="3600,82" backgroundColor="SL4K_CardBg" />
+        <eLabel position="120,170" size="18,82" backgroundColor="SL4K_Red" />
+        <eLabel position="160,170" size="1780,82" font="Bold;40" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" valign="center" text="SOFTCAM SERVER / READER" />
+        <eLabel position="1960,170" size="1740,82" font="Bold;40" foregroundColor="SL4K_Blue" backgroundColor="SL4K_CardBg" transparent="1" valign="center" text="SOFTCAM CONFIGURATION" />
+
+        <eLabel position="120,270" size="1800,1140" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
+        <eLabel position="120,270" size="1800,5" backgroundColor="SL4K_Red" />
+        <widget name="server" position="150,295" size="1740,1090" font="Regular;38" itemHeight="70" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="1" />
+
+        <eLabel position="1960,270" size="1760,1140" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
+        <eLabel position="1960,270" size="1760,5" backgroundColor="SL4K_Cyan" />
+        <widget name="config" position="1990,295" size="1700,1090" font="Regular;38" itemHeight="70" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="1" />
+
+        <eLabel position="120,1445" size="3600,520" backgroundColor="SL4K_CardBg" zPosition="-1" />
+        <eLabel position="120,1445" size="3600,5" backgroundColor="SL4K_Yellow" />
+        <widget name="info" position="155,1475" size="3530,460" font="Regular;38" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" valign="top" />
+
+        <panel name="AlAdel_ColorButtons_4K" />
+    </screen>
+
+    <!-- DevicesMountPanel (4K) -->
+    <screen name="DevicesMountPanel" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
+        <panel name="AlAdel_TopBar_4K" />
+
+        <eLabel position="120,175" size="2260,1770" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
+        <eLabel position="120,175" size="2260,6" backgroundColor="SL4K_Red" />
+        <widget source="list" render="Listbox" position="155,205" size="2190,1710" font="Regular;40" itemHeight="76" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="1" />
+
+        <eLabel position="2420,175" size="1300,1360" backgroundColor="SL4K_CardBg" zPosition="-1" />
+        <eLabel position="2420,175" size="1300,6" backgroundColor="SL4K_Cyan" />
+        <widget name="lab1" position="2460,215" size="1220,1280" font="Regular;38" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="top" />
+
+        <eLabel position="2420,1570" size="1300,375" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
+        <eLabel position="2420,1570" size="1300,5" backgroundColor="SL4K_Green" />
+        <widget name="key_menu" position="2460,1605" size="1220,305" font="Bold;38" foregroundColor="SL4K_Yellow" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
+
+        <panel name="AlAdel_ColorButtons_4K" />
+    </screen>
+
+    <!-- CronManager (4K) -->
+    <screen name="CronManager" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
+        <panel name="AlAdel_TopBar_4K" />
+
+        <eLabel position="120,175" size="2160,1770" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
+        <eLabel position="120,175" size="2160,6" backgroundColor="SL4K_Red" />
+        <widget source="list" render="Listbox" position="155,205" size="2090,1710" font="Regular;40" itemHeight="76" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="1" />
+
+        <eLabel position="2320,175" size="1400,540" backgroundColor="SL4K_CardBg" zPosition="-1" />
+        <eLabel position="2320,175" size="1400,6" backgroundColor="SL4K_Cyan" />
+        <widget name="lab1" position="2360,205" size="1320,90" font="Bold;40" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
+        <widget name="labdisabled" position="2360,320" size="1320,160" font="Bold;40" foregroundColor="SL4K_RedBright" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
+        <widget name="labactive" position="2360,320" size="1320,160" font="Bold;40" foregroundColor="SL4K_Green" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
+        <widget name="lab2" position="2360,510" size="1320,160" font="Regular;38" foregroundColor="SL4K_Muted" backgroundColor="SL4K_CardBg" transparent="1" valign="top" />
+
+        <eLabel position="2320,750" size="1400,1195" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
+        <eLabel position="2320,750" size="1400,6" backgroundColor="SL4K_Orange" />
+        <widget name="labstop" position="2360,795" size="1320,520" font="Regular;38" foregroundColor="SL4K_Yellow" backgroundColor="SL4K_DarkPanel" transparent="1" valign="top" />
+        <widget name="labrun" position="2360,1345" size="1320,550" font="Regular;38" foregroundColor="SL4K_Green" backgroundColor="SL4K_DarkPanel" transparent="1" valign="top" />
+
+        <panel name="AlAdel_ColorButtons_4K" />
+    </screen>
+
+    <!-- ScriptRunner (4K) -->
+    <screen name="ScriptRunner" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
+        <panel name="AlAdel_TopBar_4K" />
+
+        <eLabel position="120,175" size="2160,1770" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
+        <eLabel position="120,175" size="2160,6" backgroundColor="SL4K_Red" />
+        <widget name="list" position="155,205" size="2090,1710" font="Regular;40" itemHeight="76" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="1" />
+
+        <eLabel position="2320,175" size="1400,1770" backgroundColor="SL4K_CardBg" zPosition="-1" />
+        <eLabel position="2320,175" size="1400,6" backgroundColor="SL4K_Blue" />
+        <widget name="lab1" position="2360,215" size="1320,1690" font="Regular;38" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="top" />
+
+        <panel name="AlAdel_ColorButtons_4K" />
+    </screen>
+
+    <!-- NetworkTelnet (4K) -->
+    <screen name="NetworkTelnet" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
+        <panel name="AlAdel_TopBar_4K" />
+
+        <eLabel position="120,175" size="3600,620" backgroundColor="SL4K_CardBg" zPosition="-1" />
+        <eLabel position="120,175" size="3600,6" backgroundColor="SL4K_Red" />
+        <widget name="lab1" position="160,210" size="3520,100" font="Bold;42" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
+        <widget name="lab2" position="160,340" size="3520,420" font="Regular;38" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="top" />
+
+        <eLabel position="120,835" size="3600,1110" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
+        <eLabel position="120,835" size="3600,6" backgroundColor="SL4K_Blue" />
+        <widget name="labstop" position="160,880" size="3520,480" font="Bold;40" foregroundColor="SL4K_Yellow" backgroundColor="SL4K_DarkPanel" transparent="1" valign="top" />
+        <widget name="labrun" position="160,1390" size="3520,520" font="Bold;40" foregroundColor="SL4K_Green" backgroundColor="SL4K_DarkPanel" transparent="1" valign="top" />
+
+        <panel name="AlAdel_ColorButtons_4K" />
+    </screen>
+
+    <!-- ButtonSetup (4K) -->
+    <screen name="ButtonSetup" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
+        <panel name="AlAdel_TopBar_4K" />
+
+        <eLabel position="120,175" size="2160,1770" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
+        <eLabel position="120,175" size="2160,6" backgroundColor="SL4K_Red" />
+        <widget name="list" position="155,205" size="2090,1710" font="Regular;40" itemHeight="76" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="1" />
+
+        <eLabel position="2320,175" size="1400,520" backgroundColor="SL4K_CardBg" zPosition="-1" />
+        <eLabel position="2320,175" size="1400,6" backgroundColor="SL4K_Cyan" />
+        <widget name="choosen" position="2360,215" size="1320,440" font="Bold;40" foregroundColor="SL4K_Orange" backgroundColor="SL4K_CardBg" transparent="1" valign="top" />
+
+        <eLabel position="2320,735" size="1400,1210" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
+        <eLabel position="2320,735" size="1400,6" backgroundColor="SL4K_Red" />
+        <widget name="description" position="2360,775" size="1320,1130" font="Regular;38" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="top" />
+
+        <panel name="AlAdel_ColorButtons_4K" />
+    </screen>
+</skin>

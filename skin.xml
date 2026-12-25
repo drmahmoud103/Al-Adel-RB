@@ -12,6 +12,20 @@
     </fonts>
 
     <colors>
+    <!-- SmartLiteFHD-inspired palette adapted for AlAdel RB 4K -->
+    <color name="SL4K_Black" value="#00000000" />
+    <color name="SL4K_DarkPanel" value="#140B0B0B" />
+    <color name="SL4K_CardBg" value="#1E121417" />
+    <color name="SL4K_White" value="#00FFFFFF" />
+    <color name="SL4K_Muted" value="#00BBBBBB" />
+    <color name="SL4K_Red" value="#00CC0000" />
+    <color name="SL4K_RedBright" value="#00E51C23" />
+    <color name="SL4K_Cyan" value="#0000E5FF" />
+    <color name="SL4K_Blue" value="#006BB7E5" />
+    <color name="SL4K_Green" value="#0070AD11" />
+    <color name="SL4K_Yellow" value="#00E5B243" />
+    <color name="SL4K_Orange" value="#00F47D19" />
+
         <color name="EL_Black" value="#000000" />
         <color name="EL_DarkPanel" value="#0B0B0B" />
         <color name="EL_Card" value="#141414" />
