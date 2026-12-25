@@ -6265,4 +6265,63 @@ self.instance.move(ePoint(orgpos.x() + (orgwidth - newwidth)/2, orgpos.y()))
       <convert type="ClockToText">Format:%A</convert>
     </widget>
   </screen>
+  <screen name="SL_LiveSignal" position="360,180" size="1200,720" backgroundColor="EL_Background" flags="wfNoBorder" zPosition="20">
+    <eLabel position="0,0" size="1200,720" backgroundColor="background" transparent="0" zPosition="-1" />
+    <eLabel position="0,0" size="1200,4" backgroundColor="blueCH" zPosition="2" />
+    <eLabel position="0,716" size="1200,4" backgroundColor="blueCH" zPosition="2" />
+    <eLabel position="0,0" size="4,720" backgroundColor="EL_Background2" zPosition="2" />
+    <eLabel position="1196,0" size="4,720" backgroundColor="EL_Background2" zPosition="2" />
+
+    <eLabel position="28,18" size="820,44" text="SmartLiteFHD  •  Live Signal Indicator" font="Bold;30" foregroundColor="blueCH" backgroundColor="EL_Background" transparent="1" zPosition="3" />
+    <widget source="session.CurrentService" render="Label" position="860,20" size="312,40" font="Bold;26" foregroundColor="EL_Green" backgroundColor="EL_Background" halign="right" valign="center" transparent="1" zPosition="3">
+      <convert type="SL_LiveSignal">LockText</convert>
+    </widget>
+    <eLabel position="28,72" size="1144,2" backgroundColor="EL_Background2" zPosition="2" />
+
+    <widget source="session.CurrentService" render="Label" position="28,88" size="1144,38" font="Bold;25" foregroundColor="AForeground" backgroundColor="EL_Background" transparent="1" zPosition="3">
+      <convert type="SL_LiveSignal">ServiceInfo</convert>
+    </widget>
+
+    <eLabel position="28,154" size="150,36" text="SNR / QUAL" font="Bold;24" foregroundColor="EL_Blue" backgroundColor="EL_Background" transparent="1" zPosition="3" />
+    <widget source="session.CurrentService" render="Progress" position="190,158" size="730,28" backgroundColor="dark_2" borderColor="EL_Background2" borderWidth="1" foregroundColor="EL_Green" transparent="1" zPosition="4">
+      <convert type="SL_LiveSignal">SnrPct</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="936,152" size="236,38" font="Bold;24" foregroundColor="EL_Green" backgroundColor="EL_Background" halign="right" transparent="1" zPosition="3">
+      <convert type="SL_LiveSignal">SnrDb</convert>
+    </widget>
+
+    <eLabel position="28,214" size="150,36" text="AGC / PWR" font="Bold;24" foregroundColor="EL_Blue" backgroundColor="EL_Background" transparent="1" zPosition="3" />
+    <widget source="session.CurrentService" render="Progress" position="190,218" size="730,28" backgroundColor="dark_2" borderColor="EL_Background2" borderWidth="1" foregroundColor="EL_Orange" transparent="1" zPosition="4">
+      <convert type="SL_LiveSignal">AgcPct</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="936,212" size="236,38" font="Bold;24" foregroundColor="EL_Orange" backgroundColor="EL_Background" halign="right" transparent="1" zPosition="3">
+      <convert type="SL_LiveSignal">AgcPct</convert>
+    </widget>
+
+    <eLabel position="28,274" size="1144,2" backgroundColor="EL_Background2" zPosition="2" />
+    <widget source="session.CurrentService" render="Label" position="28,292" size="420,38" font="Regular;24" foregroundColor="AForeground" backgroundColor="EL_Background" transparent="1" zPosition="3">
+      <convert type="SL_LiveSignal">BerText</convert>
+    </widget>
+    <widget source="session.CurrentService" render="Label" position="460,292" size="712,38" font="Bold;24" foregroundColor="blueCH" backgroundColor="EL_Background" halign="right" transparent="1" zPosition="3">
+      <convert type="SL_LiveSignal">ModInfo</convert>
+    </widget>
+
+    <eLabel position="28,348" size="210,36" text="Transponder:" font="Bold;23" foregroundColor="darkgrey" backgroundColor="EL_Background" transparent="1" zPosition="3" />
+    <widget source="session.CurrentService" render="Label" position="248,348" size="924,38" font="Regular;24" foregroundColor="AForeground" backgroundColor="EL_Background" transparent="1" zPosition="3">
+      <convert type="SL_LiveSignal">FreqInfo</convert>
+    </widget>
+
+    <eLabel position="28,402" size="210,36" text="Video / Stream:" font="Bold;23" foregroundColor="darkgrey" backgroundColor="EL_Background" transparent="1" zPosition="3" />
+    <widget source="session.CurrentService" render="Label" position="248,402" size="924,38" font="Regular;24" foregroundColor="AForeground" backgroundColor="EL_Background" transparent="1" zPosition="3">
+      <convert type="SL_LiveSignal">StreamInfo</convert>
+    </widget>
+
+    <eLabel position="28,456" size="210,36" text="PIDs:" font="Bold;23" foregroundColor="darkgrey" backgroundColor="EL_Background" transparent="1" zPosition="3" />
+    <widget source="session.CurrentService" render="Label" position="248,456" size="924,38" font="Regular;24" foregroundColor="EL_Blue" backgroundColor="EL_Background" transparent="1" zPosition="3">
+      <convert type="SL_LiveSignal">PidInfo</convert>
+    </widget>
+
+    <eLabel position="28,656" size="1144,2" backgroundColor="EL_Background2" zPosition="2" />
+    <eLabel position="28,668" size="1144,36" text="Press INFO twice on InfoBar to open  •  Press OK or EXIT to close" font="Regular;21" foregroundColor="darkgrey" backgroundColor="EL_Background" halign="center" transparent="1" zPosition="3" />
+  </screen>
 </skin>
