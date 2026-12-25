@@ -30,7 +30,7 @@
     <panel name="AlAdel_TopBar_4K" />
     <eLabel position="120,175" size="2360,1770" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
     <eLabel position="120,175" size="2360,6" backgroundColor="SL4K_Red" />
-    <widget name="config" position="420,200" size="3000,1540" font="Bold; 48" itemHeight="88" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="0" scrollbarMode="showOnDemand" />
+    <widget name="config" position="360,240" size="3120,1440" font="Bold; 52" itemHeight="92" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="0" scrollbarMode="showOnDemand" />
     <eLabel position="2520,175" size="1200,1770" backgroundColor="SL4K_CardBg" zPosition="-1" />
     <eLabel position="2520,175" size="1200,6" backgroundColor="SL4K_Blue" />
     <widget name="help" position="2560,215" size="1120,1690" font="Regular;38" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" valign="top" />
@@ -50,7 +50,7 @@
     <panel name="AlAdel_TopBar_4K" />
     <eLabel position="120,175" size="3600,1770" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
     <eLabel position="120,175" size="3600,6" backgroundColor="SL4K_Cyan" />
-    <widget name="config" position="420,200" size="3000,1540" font="Bold; 48" itemHeight="88" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="0" scrollbarMode="showOnDemand" />
+    <widget name="config" position="360,240" size="3120,1440" font="Bold; 52" itemHeight="92" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="0" scrollbarMode="showOnDemand" />
     <panel name="AlAdel_ColorButtons_4K" />
   </screen>
   <screen name="MovieSelection" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
@@ -201,7 +201,7 @@
       <convert type="ClockToText">Format:%H:%M:%S</convert>
     </widget>
     <eLabel position="60,125" size="2680,4" backgroundColor="SL4K_Blue" zPosition="-3" />
-    <widget name="config" position="420,200" size="3000,1540" itemHeight="88" scrollbarMode="showOnDemand" enableWrapAround="1" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="0" font="Bold; 48" />
+    <widget name="config" position="360,240" size="3120,1440" itemHeight="92" scrollbarMode="showOnDemand" enableWrapAround="1" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="0" font="Bold; 52" />
     <eLabel position="60,1290" size="2680,4" backgroundColor="SL4K_Blue" zPosition="-3" />
     <eLabel position="60,1325" size="36,80" backgroundColor="SL4K_Red" zPosition="1" />
     <widget source="key_red" render="Label" position="110,1325" size="560,80" font="Bold; 46" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
