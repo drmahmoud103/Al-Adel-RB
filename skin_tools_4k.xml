@@ -11,7 +11,7 @@
     <widget name="server" position="150,295" size="1740,1090" font="Regular;38" itemHeight="70" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="1" />
     <eLabel position="1960,270" size="1760,1140" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
     <eLabel position="1960,270" size="1760,5" backgroundColor="SL4K_Cyan" />
-    <widget name="config" position="260,1040" size="2720,800" font="Bold; 64" itemHeight="100" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="0" scrollbarMode="showOnDemand" />
+    <widget name="config" position="2000,300" size="1680,1080" font="Bold; 50" itemHeight="92" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="0" scrollbarMode="showOnDemand" />
     <eLabel position="120,1445" size="3600,520" backgroundColor="SL4K_CardBg" zPosition="-1" />
     <eLabel position="120,1445" size="3600,5" backgroundColor="SL4K_Yellow" />
     <widget name="info" position="155,1475" size="3530,460" font="Regular;38" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" valign="top" />

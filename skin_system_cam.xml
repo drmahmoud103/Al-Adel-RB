@@ -29,7 +29,7 @@
     <eLabel position="70,150" size="3700,5" backgroundColor="SL4K_Red" zPosition="0" />
     <eLabel position="110,175" size="3620,58" backgroundColor="SL4K_CardBg" zPosition="-1" />
     <eLabel position="130,175" size="3580,58" font="Bold;34" foregroundColor="SL4K_Cyan" transparent="1" valign="center" text="SOFTCAM CONFIGURATION" />
-    <widget name="config" position="260,1040" size="2720,800" font="Bold; 64" itemHeight="100" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" scrollbarMode="showOnDemand" transparent="0" />
+    <widget name="config" position="110,245" size="3620,600" font="Bold; 48" itemHeight="88" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" scrollbarMode="showOnDemand" transparent="0" />
     <eLabel position="70,900" size="3700,1080" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
     <eLabel position="70,900" size="3700,5" backgroundColor="SL4K_Cyan" zPosition="0" />
     <eLabel position="110,925" size="3620,58" backgroundColor="SL4K_CardBg" zPosition="-1" />
