@@ -107,14 +107,14 @@ class SL_ServiceName(Converter, object):
 
 	def getProviderName(self, ref):
 		if isinstance(ref, eServiceReference):
-		        sname = ref and ref.toString()
-		        pos = sname.rfind('tvshka')
-		        if 'tvshka' in sname:
-                              sname2 = "SCHURA"
-		        elif 'vsadmin' in sname:
-                              sname2 = "Vsadmin"
-                        else:
-                               sname2 = "N/A"
+			sname = ref and ref.toString()
+			pos = sname.rfind('tvshka')
+			if 'tvshka' in sname:
+				sname2 = "SCHURA"
+			elif 'vsadmin' in sname:
+				sname2 = "Vsadmin"
+			else:
+				sname2 = "N/A"
 			from Screens.ChannelSelection import service_types_radio, service_types_tv
 			typestr = ref.getData(0) in (2,10) and service_types_radio or service_types_tv
 			pos = typestr.rfind(':')
@@ -269,7 +269,7 @@ class SL_ServiceName(Converter, object):
 
 	@cached
 	def getText(self):
-                sname2 = ""
+		sname2 = ""
 		service = self.source.service
 		if isinstance(service, iPlayableServicePtr):
 			info = service and service.info()

@@ -190,7 +190,7 @@ class MSNWeatherPlugin(Screen):
 			i += 1
 
 	def showIcon(self,index, filename):
-		if index <> -1:
+		if index != -1:
 			self["weekday%s_icon" % index].updateIcon(filename)
 			self["weekday%s_icon" % index].show()
 		else:
@@ -228,8 +228,8 @@ class MSNWeatherPlugin(Screen):
 
 	def config(self):
 		self.session.openWithCallback(self.setupFinished, MSNWeatherPluginEntriesListConfigScreen)
-        def showsetup(self):
-                self.session.openWithCallback(self.setupFinished, MSNWeatherPluginEntriesListConfigScreen)
+	def showsetup(self):
+		self.session.openWithCallback(self.setupFinished, MSNWeatherPluginEntriesListConfigScreen)
 	def setupFinished(self, index, entry = None):
 		self.weatherPluginEntryCount = config.plugins.WeatherPlugin.entrycount.value
 		if self.weatherPluginEntryCount >= 1:

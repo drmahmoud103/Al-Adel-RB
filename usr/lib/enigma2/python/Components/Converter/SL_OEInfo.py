@@ -44,15 +44,15 @@ class SL_OEInfo(Poll, Converter, object):
 		if type == "BoxType":
 			self.type = self.BOXTYPE
 			self.poll_enabled = False
- 		elif type == "LoadAverage":
+		elif type == "LoadAverage":
 			self.type = self.LOAD
- 		elif type == "MemInfo":
+		elif type == "MemInfo":
 			self.type = self.MEMINFO
- 		elif type == "FreeFlash":
+		elif type == "FreeFlash":
 			self.type = self.FREEFLASH
- 		elif type == "TempSensor":
+		elif type == "TempSensor":
 			self.type = self.TEMPSENSOR
- 		elif type == "Uptime":
+		elif type == "Uptime":
 			self.type = self.UPTIME
 		else:
 			self.type = self.BOXTYPE
@@ -123,7 +123,7 @@ class SL_OEInfo(Poll, Converter, object):
 			return "Uptime: %s" % uptime
 
 	def getTempSensor(self):
-	 	if not "dm7020hd" in HardwareInfo().get_device_name():	
+		if not "dm7020hd" in HardwareInfo().get_device_name():
 			try:
 				sensor_info = sensors.getSensorsList(sensors.TYPE_TEMPERATURE)
 			except:

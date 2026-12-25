@@ -45,72 +45,15 @@ detect_python_env() {
     fi
 }
 
-patch_py_compat() {
-    TARGET_ROOT="$1"
-    MODE="$2"
-
-    [ -n "$PY_BIN" ] || return 0
-
-    "$PY_BIN" - "$TARGET_ROOT" "$MODE" << 'PYEOF'
-import glob
-import os
-import re
-import sys
-
-root_dir = sys.argv[1]
-mode = sys.argv[2]
-
-py_files = glob.glob(os.path.join(root_dir, "usr/lib/enigma2/python/**/*.py"), recursive=True)
-
-for pf in py_files:
-    try:
-        with open(pf, "r", encoding="utf-8", errors="ignore") as f:
-            src = f.read()
-    except Exception:
-        continue
-
-    orig = src
-
-    # توحيد استيراد urllib لتفادي أخطاء الاستيراد بين Py2 و Py3
-    if "urlopen" in src and "urllib.request" not in src and "urllib2" not in src:
-        compat_hdr = (
-            "try:\n"
-            "    from urllib.request import urlopen, Request\n"
-            "except ImportError:\n"
-            "    from urllib2 import urlopen, Request\n"
-        )
-        src = compat_hdr + src
-
-    if mode == "PY3":
-        src = re.sub(r"\bprint\s+([^(#][^\n]*)", r"print(\1)", src)
-        src = re.sub(r"\bxrange\(", "range(", src)
-        src = re.sub(r"\bunicode\b", "str", src)
-        src = re.sub(r"\bfile\b(?=\s*\()", "open", src)
-        src = re.sub(r"\.iteritems\(\)", ".items()", src)
-        src = re.sub(r"\.itervalues\(\)", ".values()", src)
-        src = re.sub(r"\.iterkeys\(\)", ".keys()", src)
-    elif mode == "PY2":
-        # إزالة فواصل أسطر print ذات الأقواس المبسطة إذا تسببت بمشاكل في Py2 القديم
-        src = re.sub(r'encoding\s*=\s*["\']utf-8["\']', "", src)
-
-    if src != orig:
-        try:
-            with open(pf, "w", encoding="utf-8") as f:
-                f.write(src)
-        except Exception:
-            pass
-PYEOF
-}
-
 compile_py_tree() {
-    TARGET_ROOT="$1"
+    TARGET_DIR="$1"
     [ -n "$PY_BIN" ] || return 0
     if command -v "$PY_BIN" >/dev/null 2>&1 || [ -x "$PY_BIN" ]; then
-        "$PY_BIN" -m compileall -q "$TARGET_ROOT/usr/lib/enigma2/python" 2>/dev/null || true
+        "$PY_BIN" -m compileall -q "$TARGET_DIR" 2>/dev/null || true
     fi
 }
 
-echo "=== SmartLiteFHD Cross-Python (PY2/PY3) Installer ==="
+echo "=== SmartLiteFHD Installer (PY2/PY3 Auto-Detect) ==="
 detect_python_env
 echo "Detected Environment: $PY_TAG (version: ${PY_VER:-N/A}, binary: ${PY_BIN:-none})"
 
@@ -137,18 +80,13 @@ if [ -z "$SRC_USR" ] || [ ! -d "$SRC_USR" ]; then
     exit 1
 fi
 
-STAGE_DIR="$TMP_DIR/stage"
-mkdir -p "$STAGE_DIR"
-cp -a "$SRC_USR" "$STAGE_DIR/"
-
-patch_py_compat "$STAGE_DIR" "$PY_TAG"
-compile_py_tree "$STAGE_DIR"
-
 rm -rf /usr/share/enigma2/SmartLiteFHD
 mkdir -p /usr
-cp -a "$STAGE_DIR/usr/." /usr/
+cp -a "$SRC_USR/." /usr/
+
+compile_py_tree /usr/lib/enigma2/python
 
 chmod -R 755 /usr/share/enigma2/SmartLiteFHD /usr/lib/enigma2/python/Components /usr/lib/enigma2/python/Plugins 2>/dev/null || true
 
-echo "SmartLiteFHD installed successfully for $PY_TAG."
+echo "SmartLiteFHD installed and byte-compiled for $PY_TAG."
 exit 0

@@ -98,7 +98,7 @@ class SL_HDVInfo(Poll, Converter, object):
 				else:
 					text = "16:9"
 		else:
-			print "type must be {VideoMode, VideoSize, VideoSizeWidth, VideoSizeHeight, VideoSizeShort, VideoCodec, VideoFormat} for MetrixHDVideoInfo converter"
+			print("type must be {VideoMode, VideoSize, VideoSizeWidth, VideoSizeHeight, VideoSizeShort, VideoCodec, VideoFormat} for MetrixHDVideoInfo converter")
 			text = "type-error"
 
 		return text
