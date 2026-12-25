@@ -53,7 +53,7 @@ compile_py_tree() {
     fi
 }
 
-echo "=== SmartLiteFHD Installer (PY2/PY3 Auto-Detect) ==="
+echo "=== Al-Adel Pro FHD Installer (PY2/PY3 Auto-Detect) ==="
 detect_python_env
 echo "Detected Environment: $PY_TAG (version: ${PY_VER:-N/A}, binary: ${PY_BIN:-none})"
 
@@ -88,5 +88,5 @@ compile_py_tree /usr/lib/enigma2/python
 
 chmod -R 755 /usr/share/enigma2/SmartLiteFHD /usr/lib/enigma2/python/Components /usr/lib/enigma2/python/Plugins 2>/dev/null || true
 
-echo "SmartLiteFHD installed and byte-compiled for $PY_TAG."
+echo "Al-Adel Pro FHD installed and byte-compiled for $PY_TAG."
 exit 0

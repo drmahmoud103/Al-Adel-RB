@@ -5236,19 +5236,19 @@
 
                              "with_schicht":(70,[
     					MultiContentEntryText(pos = (0, 2), size = (110, 58), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = 0,backcolor = MultiContentTemplateColor(1),color=MultiContentTemplateColor(2), border_width = 4, border_color = MultiContentTemplateColor(3)),
-    					   MultiContentEntryText(pos = (10, 58), size = (90, 10), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = "",backcolor =MultiContentTemplateColor(4)),
+    					   MultiContentEntryText(pos = (10, 58), size = (90, 10), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text="",backcolor =MultiContentTemplateColor(4)),
                                         MultiContentEntryText(pos = (110, 2), size = (110, 58), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = 5,backcolor = MultiContentTemplateColor(6),color=MultiContentTemplateColor(7), border_width = 4, border_color = MultiContentTemplateColor(8)),
-    					      MultiContentEntryText(pos = (120, 58), size = (90, 10), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = "",backcolor =MultiContentTemplateColor(9)),
+    					      MultiContentEntryText(pos = (120, 58), size = (90, 10), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text="",backcolor =MultiContentTemplateColor(9)),
                                         MultiContentEntryText(pos = (220, 2), size = (110, 58), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = 10,backcolor = MultiContentTemplateColor(11),color=MultiContentTemplateColor(12), border_width = 4, border_color = MultiContentTemplateColor(13)),
-    					       MultiContentEntryText(pos = (230, 58), size = (90, 10), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = "",backcolor =MultiContentTemplateColor(14)),
+    					       MultiContentEntryText(pos = (230, 58), size = (90, 10), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text="",backcolor =MultiContentTemplateColor(14)),
                                         MultiContentEntryText(pos = (330, 2), size = (110, 58), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = 15,backcolor = MultiContentTemplateColor(16),color=MultiContentTemplateColor(17), border_width = 4, border_color = MultiContentTemplateColor(18)),
-    					       MultiContentEntryText(pos = (340, 58), size = (90, 10), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = "",backcolor =MultiContentTemplateColor(19)),
+    					       MultiContentEntryText(pos = (340, 58), size = (90, 10), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text="",backcolor =MultiContentTemplateColor(19)),
                                         MultiContentEntryText(pos = (440, 2), size = (110, 58), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = 20,backcolor = MultiContentTemplateColor(21),color=MultiContentTemplateColor(22), border_width = 4, border_color = MultiContentTemplateColor(23)),
-    					       MultiContentEntryText(pos = (450, 58), size = (90, 10), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = "",backcolor =MultiContentTemplateColor(24)),
+    					       MultiContentEntryText(pos = (450, 58), size = (90, 10), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text="",backcolor =MultiContentTemplateColor(24)),
                                         MultiContentEntryText(pos = (550, 2), size = (110, 58), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = 25,backcolor = MultiContentTemplateColor(26),color=MultiContentTemplateColor(27), border_width = 4, border_color = MultiContentTemplateColor(28)),
-    					        MultiContentEntryText(pos = (560, 58), size = (90, 10), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = "",backcolor =MultiContentTemplateColor(29)),
+    					        MultiContentEntryText(pos = (560, 58), size = (90, 10), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text="",backcolor =MultiContentTemplateColor(29)),
                                         MultiContentEntryText(pos = (660, 2), size = (110, 58), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = 30,backcolor = MultiContentTemplateColor(31),color=MultiContentTemplateColor(32), border_width = 4, border_color = MultiContentTemplateColor(33)),
-					     MultiContentEntryText(pos = (670, 58), size = (90, 10), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = "",backcolor =MultiContentTemplateColor(34)),
+					     MultiContentEntryText(pos = (670, 58), size = (90, 10), font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text="",backcolor =MultiContentTemplateColor(34)),
                                         ]),
                               },
                              	"fonts": [gFont("Regular2", 40),gFont("Regular2", 28)],
@@ -6721,7 +6721,7 @@
       <convert type="TemplatedMultiContent" transparent="0">
 		{"template":[
                 MultiContentEntryText(pos = (10, 2), size = (60, 45), font=0, flags = RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text = 0),  # index 1: zeit
-                MultiContentEntryText(pos = (75, 2), size = (15, 45, font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text = ":"),  # index 1: zeit
+                MultiContentEntryText(pos = (75, 2), size = (15, 45, font=0, flags = RT_HALIGN_CENTER|RT_VALIGN_CENTER, text=":"),  # index 1: zeit
                 MultiContentEntryText(pos = (100, 2), size = (80, 45), font=0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = 1),  # index 1: zeit
                 MultiContentEntryText(pos = (200, 2), size = (1000, 45), font=0, flags = RT_HALIGN_LEFT|RT_VALIGN_CENTER, text = 2) # index 1: text
                 ], 
