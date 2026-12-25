@@ -34,11 +34,11 @@
     <widget name="list" position="110,180" size="3620,1770" font="Regular;36" itemHeight="74" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" backgroundColorSelected="EL_Red" foregroundColorSelected="EL_White" transparent="1" scrollbarMode="showOnDemand" />
     <panel name="AlAdel_ColorButtons_4K" />
   </screen>
-  <screen name="ImageBackup" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
+  <screen name="ImageBackup" position="0,0" size="3840,2160" backgroundColor="SL4K_DarkPanel" flags="wfNoBorder">
     <panel name="AlAdel_TopBar_4K" />
     <eLabel position="70,150" size="3700,1830" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
     <eLabel position="70,150" size="3700,5" backgroundColor="SL4K_Red" zPosition="0" />
-    <widget name="config" position="180,180" size="3480,1520" font="Bold; 46" itemHeight="84" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" scrollbarMode="showOnDemand" transparent="1" />
+    <widget name="config" position="420,200" size="3000,1540" font="Bold; 48" itemHeight="88" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" scrollbarMode="showOnDemand" transparent="0" />
     <widget name="description" position="110,1370" size="3620,570" font="Regular;34" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" />
     <panel name="AlAdel_ColorButtons_4K" />
   </screen>

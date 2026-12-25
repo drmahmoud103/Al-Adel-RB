@@ -1,13 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <skin>
-  <screen name="AudioSelection" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
+  <screen name="AudioSelection" position="0,0" size="3840,2160" backgroundColor="SL4K_DarkPanel" flags="wfNoBorder">
     <panel name="AlAdel_TopBar_4K" />
     <eLabel position="120,175" size="2160,1770" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
     <eLabel position="120,175" size="2160,6" backgroundColor="SL4K_Red" />
     <widget source="streams" render="Listbox" position="155,205" size="2090,1710" font="Regular;40" itemHeight="76" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="1" />
     <eLabel position="2320,175" size="1400,1770" backgroundColor="SL4K_CardBg" zPosition="-1" />
     <eLabel position="2320,175" size="1400,6" backgroundColor="SL4K_Cyan" />
-    <widget name="config" position="180,180" size="3480,1520" font="Bold; 46" itemHeight="84" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="1" scrollbarMode="showOnDemand" />
+    <widget name="config" position="420,200" size="3000,1540" font="Bold; 48" itemHeight="88" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="0" scrollbarMode="showOnDemand" />
     <panel name="AlAdel_ColorButtons_4K" />
   </screen>
   <screen name="fstabViewerScreen" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
