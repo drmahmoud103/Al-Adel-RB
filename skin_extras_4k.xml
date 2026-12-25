@@ -61,6 +61,6 @@
     <panel name="AlAdel_ColorButtons_4K" />
   </screen>
   <screen name="PluginBrowser" position="0,0" size="3840,2160" backgroundColor="SL4K_DarkPanel" flags="wfNoBorder">
-    <widget name="list" position="220,220" size="3400,1580" font="Bold; 44" itemHeight="110" backgroundColor="SL4K_CardBg" foregroundColor="SL4K_White" scrollbarMode="showOnDemand" transparent="0" />
+    <widget name="list" position="240,220" size="3360,1620" font="Regular; 40" itemHeight="96" backgroundColor="SL4K_CardBg" foregroundColor="SL4K_White" scrollbarMode="showOnDemand" transparent="0" />
   </screen>
 </skin>

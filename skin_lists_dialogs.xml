@@ -4,7 +4,7 @@
     <panel name="AlAdel_TopBar_4K" />
     <eLabel position="420,180" size="3000,1780" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
     <eLabel position="420,180" size="3000,5" backgroundColor="SL4K_Red" zPosition="0" />
-    <widget source="menu" render="Listbox" position="460,220" size="2920,1700" backgroundColor="SL4K_DarkPanel" backgroundColorSelected="EL_Red" foregroundColor="SL4K_White" foregroundColorSelected="EL_White" scrollbarMode="showOnDemand">
+    <widget source="menu" render="Listbox" position="520,230" size="2800,1660" backgroundColor="SL4K_DarkPanel" backgroundColorSelected="EL_Red" foregroundColor="SL4K_White" foregroundColorSelected="EL_White" scrollbarMode="showOnDemand" itemHeight="84">
       <convert type="TemplatedMultiContent">
                 {"template": [
                     MultiContentEntryText(pos=(36, 12), size=(2840, 62), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0)
@@ -25,7 +25,7 @@
   <screen name="ChoiceBox" position="center,center" size="2400,1300" backgroundColor="SL4K_DarkPanel" flags="wfNoBorder">
     <eLabel position="0,0" size="2400,90" backgroundColor="SL4K_Red" zPosition="-1" />
     <widget source="Title" render="Label" position="110,110" size="2320,66" font="Bold;42" foregroundColor="SL4K_White" backgroundColor="SL4K_Red" transparent="1" valign="center" />
-    <widget name="text" position="110,115" size="2280,120" font="Regular;34" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
+    <widget name="text" position="110,115" size="2280,120" font="Regular; 38" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
     <widget name="list" position="110,255" size="2280,985" font="Bold;38" itemHeight="72" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" scrollbarMode="showOnDemand" />
   </screen>
   <screen name="InputBox" position="center,center" size="2200,620" backgroundColor="SL4K_DarkPanel" flags="wfNoBorder">

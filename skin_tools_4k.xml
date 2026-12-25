@@ -14,7 +14,7 @@
     <widget name="config" position="2000,300" size="1680,1080" font="Bold; 50" itemHeight="92" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" selectionColor="SL4K_White" selectionBackgroundColor="SL4K_Red" transparent="0" scrollbarMode="showOnDemand" />
     <eLabel position="120,1445" size="3600,520" backgroundColor="SL4K_CardBg" zPosition="-1" />
     <eLabel position="120,1445" size="3600,5" backgroundColor="SL4K_Yellow" />
-    <widget name="info" position="155,1475" size="3530,460" font="Regular;38" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" valign="top" />
+    <widget name="info" position="155,1475" size="3525,460" font="Regular;38" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" valign="top" />
     <panel name="AlAdel_ColorButtons_4K" />
   </screen>
   <screen name="DevicesMountPanel" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
@@ -110,7 +110,6 @@
     <widget name="model" render="Label" position="110,175" size="2680,100" font="Regular; 54" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
     <widget name="capacity" render="Label" position="110,295" size="2680,100" font="Bold; 54" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
     <widget name="bus" render="Label" position="110,415" size="2680,100" font="Regular; 54" foregroundColor="SL4K_Muted" backgroundColor="SL4K_DarkPanel" transparent="1" valign="center" />
-    <widget name="HelpWindow" position="110,550" size="2,2" transparent="1" zPosition="1" />
     <eLabel position="110,1790" size="2680,4" backgroundColor="SL4K_Blue" zPosition="-3" />
     <eLabel position="110,1820" size="36,80" backgroundColor="SL4K_Red" zPosition="1" />
     <widget name="key_red" render="Label" position="115,1820" size="760,80" font="Bold; 48" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" halign="left" valign="center" />
