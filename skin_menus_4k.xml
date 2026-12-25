@@ -1,0 +1,37 @@
+<skin>
+    <screen name="menu_mainmenu" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
+        <panel name="Menu" />
+    </screen>
+    <screen name="menu_setup" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
+        <panel name="Menu" />
+    </screen>
+    <screen name="menu_system" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
+        <panel name="Menu" />
+    </screen>
+    <screen name="menu_information" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
+        <panel name="Menu" />
+    </screen>
+    <screen name="menu_scan" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
+        <panel name="Menu" />
+    </screen>
+    <screen name="menu_shutdown" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
+        <panel name="Menu" />
+    </screen>
+    <screen name="About" position="0,0" size="3840,2160" backgroundColor="SL4K_Black" flags="wfNoBorder">
+        <panel name="AlAdel_TopBar_4K" />
+        <eLabel position="120,175" size="1560,1770" backgroundColor="SL4K_CardBg" zPosition="-1" />
+        <eLabel position="120,175" size="1560,6" backgroundColor="SL4K_Red" />
+        <widget source="EnigmaVersion" render="Label" position="160,215" size="1480,120" font="Bold;38" foregroundColor="SL4K_Cyan" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
+        <widget source="ImageVersion" render="Label" position="160,355" size="1480,120" font="Regular;38" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
+        <widget source="FPVersion" render="Label" position="160,495" size="1480,120" font="Regular;38" foregroundColor="SL4K_Yellow" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
+        <widget source="TunerHeader" render="Label" position="160,655" size="1480,90" font="Bold;38" foregroundColor="SL4K_Green" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
+        <widget source="Tuner0" render="Label" position="160,760" size="1480,220" font="Regular;36" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="top" />
+        <widget source="Tuner1" render="Label" position="160,1000" size="1480,220" font="Regular;36" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="top" />
+        <widget source="Tuner2" render="Label" position="160,1240" size="1480,220" font="Regular;36" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="top" />
+        <widget source="Tuner3" render="Label" position="160,1480" size="1480,220" font="Regular;36" foregroundColor="SL4K_White" backgroundColor="SL4K_CardBg" transparent="1" valign="top" />
+        <eLabel position="1720,175" size="2000,1770" backgroundColor="SL4K_DarkPanel" zPosition="-1" />
+        <eLabel position="1720,175" size="2000,6" backgroundColor="SL4K_Cyan" />
+        <widget source="AboutScrollLabel" render="Label" position="1760,215" size="1920,1690" font="Regular;38" foregroundColor="SL4K_White" backgroundColor="SL4K_DarkPanel" transparent="1" valign="top" />
+        <panel name="AlAdel_ColorButtons_4K" />
+    </screen>
+</skin>

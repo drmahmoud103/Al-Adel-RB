@@ -45,4 +45,5 @@
     <include filename="skin_system_cam.xml" />
     <include filename="skin_flash_epg.xml" />
     <include filename="skin_extras_4k.xml" />
+    <include filename="skin_menus_4k.xml" />
 </skin>
