@@ -80,13 +80,13 @@ if [ -z "$SRC_USR" ] || [ ! -d "$SRC_USR" ]; then
     exit 1
 fi
 
-rm -rf /usr/share/enigma2/SmartLiteFHD
+rm -rf /usr/share/enigma2/SmartLiteFHD /usr/share/enigma2/AlAdelProFHD
 mkdir -p /usr
 cp -a "$SRC_USR/." /usr/
 
 compile_py_tree /usr/lib/enigma2/python
 
-chmod -R 755 /usr/share/enigma2/SmartLiteFHD /usr/lib/enigma2/python/Components /usr/lib/enigma2/python/Plugins 2>/dev/null || true
+chmod -R 755 /usr/share/enigma2/AlAdelProFHD /usr/lib/enigma2/python/Components /usr/lib/enigma2/python/Plugins 2>/dev/null || true
 
 echo "Al-Adel Pro FHD installed and byte-compiled for $PY_TAG."
 exit 0

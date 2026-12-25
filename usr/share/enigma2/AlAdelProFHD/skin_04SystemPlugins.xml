@@ -12,10 +12,10 @@
     <!-- Widget -->
     <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
     <widget name="config" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" enableWrapAround="1" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,155" size="1300,800" transparent="1" zPosition="3" />
-    <widget source="VKeyIcon" render="Pixmap" pixmap="SmartLiteFHD/buttons/key_text.png" alphatest="blend" position="1575,986" size="64,38" transparent="1">
+    <widget source="VKeyIcon" render="Pixmap" pixmap="AlAdelProFHD/buttons/key_text.png" alphatest="blend" position="1575,986" size="64,38" transparent="1">
       <convert type="ConditionalShowHide" />
     </widget>
-    <widget source="VKeyIcon" render="Pixmap" pixmap="SmartLiteFHD/skin_default/buttons/text.png" alphatest="blend" position="1590,986" size="64,38" transparent="1">
+    <widget source="VKeyIcon" render="Pixmap" pixmap="AlAdelProFHD/skin_default/buttons/text.png" alphatest="blend" position="1590,986" size="64,38" transparent="1">
       <convert type="ConditionalShowHide" />
     </widget>
     <widget name="HelpWindow" position="275,550" size="1,1" zPosition="10" />
@@ -84,7 +84,7 @@
     <eLabel backgroundColor="white" position="310,915" size="1300,1" zPosition="-9" foregroundColor="white" />
     <widget source="help" render="Label" font="FHD; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" halign="left" position="310,920" size="1300,45" transparent="1" />
     <!-- Buttons -->
-    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/info.png" position="1545,986" size="64,38" />
+    <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/info.png" position="1545,986" size="64,38" />
   </screen>
 
   <screen name="adv_hdmi_timespan_list" title="disable chronologically" backgroundColor="transparent" flags="wfNoBorder" position="0,center" size="1920,1080" transparent="0">
@@ -222,8 +222,8 @@
     </widget>
     <!-- Buttons -->
     <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
-    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/key_ok.png" position="310,986" size="64,38" />
-    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/key_exit.png" position="400,986" size="64,38" />
+    <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/key_ok.png" position="310,986" size="64,38" />
+    <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/key_exit.png" position="400,986" size="64,38" />
   </screen>
 
   <screen backgroundColor="transparent" flags="wfNoBorder" name="CrossEPG_Setup" title="CrossEPG - Configuration" position="center,center" size="1920,1080">
@@ -307,8 +307,8 @@
     <eLabel text="CrossEPG" position="510,430" size="900,58" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" transparent="1" halign="left" valign="center" />
     <widget name="action" position="510,510" size="900,50" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="white" halign="left" valign="center" transparent="1" />
     <widget name="status" position="center,570" size="900,50" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="white" halign="left" valign="center" transparent="1" />
-    <ePixmap position="510,630" size="600,10" pixmap="SmartLiteFHD/skin_default/crossepg/activitysliderback.png" alphatest="blend" zPosition="-1" />
-    <widget name="progress" position="510,630" size="600,10" pixmap="SmartLiteFHD/skin_default/crossepg/activityslider.png" transparent="1" zPosition="1" />
+    <ePixmap position="510,630" size="600,10" pixmap="AlAdelProFHD/skin_default/crossepg/activitysliderback.png" alphatest="blend" zPosition="-1" />
+    <widget name="progress" position="510,630" size="600,10" pixmap="AlAdelProFHD/skin_default/crossepg/activityslider.png" transparent="1" zPosition="1" />
   </screen>
 
   <screen backgroundColor="transparent" flags="wfNoBorder" name="CrossEPG_Defragmenter" title="CrossEPG" position="0,center" size="1920,1080" transparent="0">
@@ -319,8 +319,8 @@
     <eLabel text="CrossEPG" position="510,430" size="900,58" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" transparent="1" halign="left" valign="center" />
     <widget name="action" position="510,510" size="900,50" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="white" halign="left" valign="center" transparent="1" />
     <widget name="status" position="center,570" size="900,50" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="white" halign="left" valign="center" transparent="1" />
-    <ePixmap position="510,630" size="600,10" pixmap="SmartLiteFHD/skin_default/crossepg/activitysliderback.png" alphatest="blend" zPosition="-1" />
-    <widget name="progress" position="510,630" size="600,10" pixmap="SmartLiteFHD/skin_default/crossepg/activityslider.png" transparent="1" zPosition="1" />
+    <ePixmap position="510,630" size="600,10" pixmap="AlAdelProFHD/skin_default/crossepg/activitysliderback.png" alphatest="blend" zPosition="-1" />
+    <widget name="progress" position="510,630" size="600,10" pixmap="AlAdelProFHD/skin_default/crossepg/activityslider.png" transparent="1" zPosition="1" />
   </screen>
 
   <screen backgroundColor="transparent" flags="wfNoBorder" name="CrossEPG_Downloader" title="CrossEPG" position="0,center" size="1920,1080" transparent="0">
@@ -331,8 +331,8 @@
     <eLabel text="CrossEPG" position="510,430" size="900,58" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" transparent="1" halign="left" valign="center" />
     <widget name="action" position="510,510" size="900,50" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="white" halign="left" valign="center" transparent="1" />
     <widget name="status" position="center,570" size="900,50" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="white" halign="left" valign="center" transparent="1" />
-    <ePixmap position="510,630" size="600,10" pixmap="SmartLiteFHD/skin_default/crossepg/activitysliderback.png" alphatest="blend" zPosition="-1" />
-    <widget name="progress" position="510,630" size="600,10" pixmap="SmartLiteFHD/skin_default/crossepg/activityslider.png" transparent="1" zPosition="1" />
+    <ePixmap position="510,630" size="600,10" pixmap="AlAdelProFHD/skin_default/crossepg/activitysliderback.png" alphatest="blend" zPosition="-1" />
+    <widget name="progress" position="510,630" size="600,10" pixmap="AlAdelProFHD/skin_default/crossepg/activityslider.png" transparent="1" zPosition="1" />
   </screen>
 
   <screen backgroundColor="transparent" flags="wfNoBorder" name="CrossEPG_Importer" title="CrossEPG" position="0,center" size="1920,1080" transparent="0">
@@ -343,8 +343,8 @@
     <eLabel text="CrossEPG" position="510,430" size="900,58" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" transparent="1" halign="left" valign="center" />
     <widget name="action" position="510,510" size="900,50" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="white" halign="left" valign="center" transparent="1" />
     <widget name="status" position="center,570" size="900,50" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="white" halign="left" valign="center" transparent="1" />
-    <ePixmap position="510,630" size="600,10" pixmap="SmartLiteFHD/skin_default/crossepg/activitysliderback.png" alphatest="blend" zPosition="-1" />
-    <widget name="progress" position="510,630" size="600,10" pixmap="SmartLiteFHD/skin_default/crossepg/activityslider.png" transparent="1" zPosition="1" />
+    <ePixmap position="510,630" size="600,10" pixmap="AlAdelProFHD/skin_default/crossepg/activitysliderback.png" alphatest="blend" zPosition="-1" />
+    <widget name="progress" position="510,630" size="600,10" pixmap="AlAdelProFHD/skin_default/crossepg/activityslider.png" transparent="1" zPosition="1" />
   </screen>
 
   <screen backgroundColor="transparent" flags="wfNoBorder" name="CrossEPG_Loader" title="CrossEPG" position="0,center" size="1920,1080" transparent="0">
@@ -355,8 +355,8 @@
     <eLabel text="CrossEPG" position="510,430" size="900,58" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" transparent="1" halign="left" valign="center" />
     <widget name="action" position="510,510" size="900,50" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="white" halign="left" valign="center" transparent="1" />
     <widget name="status" position="center,570" size="900,50" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="white" halign="left" valign="center" transparent="1" />
-    <ePixmap position="510,630" size="600,10" pixmap="SmartLiteFHD/skin_default/crossepg/activitysliderback.png" alphatest="blend" zPosition="-1" />
-    <widget name="progress" position="510,630" size="600,10" pixmap="SmartLiteFHD/skin_default/crossepg/activityslider.png" transparent="1" zPosition="1" />
+    <ePixmap position="510,630" size="600,10" pixmap="AlAdelProFHD/skin_default/crossepg/activitysliderback.png" alphatest="blend" zPosition="-1" />
+    <widget name="progress" position="510,630" size="600,10" pixmap="AlAdelProFHD/skin_default/crossepg/activityslider.png" transparent="1" zPosition="1" />
   </screen>
 
   <screen backgroundColor="transparent" flags="wfNoBorder" name="CrossEPG_Rytec_Update" title="CrossEPG" position="0,center" size="1920,1080" transparent="0">
@@ -367,8 +367,8 @@
     <eLabel text="CrossEPG" position="510,430" size="900,58" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" transparent="1" halign="left" valign="center" />
     <widget name="action" position="510,510" size="900,50" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="white" halign="left" valign="center" transparent="1" />
     <widget name="status" position="center,570" size="900,50" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="white" halign="left" valign="center" transparent="1" />
-    <ePixmap position="510,630" size="600,10" pixmap="SmartLiteFHD/skin_default/crossepg/activitysliderback.png" alphatest="blend" zPosition="-1" />
-    <widget name="progress" position="510,630" size="600,10" pixmap="SmartLiteFHD/skin_default/crossepg/activityslider.png" transparent="1" zPosition="1" />
+    <ePixmap position="510,630" size="600,10" pixmap="AlAdelProFHD/skin_default/crossepg/activitysliderback.png" alphatest="blend" zPosition="-1" />
+    <widget name="progress" position="510,630" size="600,10" pixmap="AlAdelProFHD/skin_default/crossepg/activityslider.png" transparent="1" zPosition="1" />
   </screen>
 
   <screen backgroundColor="transparent" flags="wfNoBorder" name="CrossEPG_Xepgdb_Update" title="CrossEPG" position="0,center" size="1920,1080" transparent="0">
@@ -379,8 +379,8 @@
     <eLabel text="CrossEPG" position="510,430" size="900,58" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" transparent="1" halign="left" valign="center" />
     <widget name="action" position="510,510" size="900,50" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="white" halign="left" valign="center" transparent="1" />
     <widget name="status" position="center,570" size="900,50" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="white" halign="left" valign="center" transparent="1" />
-    <ePixmap position="510,630" size="600,10" pixmap="SmartLiteFHD/skin_default/crossepg/activitysliderback.png" alphatest="blend" zPosition="-1" />
-    <widget name="progress" position="510,630" size="600,10" pixmap="SmartLiteFHD/skin_default/crossepg/activityslider.png" transparent="1" zPosition="1" />
+    <ePixmap position="510,630" size="600,10" pixmap="AlAdelProFHD/skin_default/crossepg/activitysliderback.png" alphatest="blend" zPosition="-1" />
+    <widget name="progress" position="510,630" size="600,10" pixmap="AlAdelProFHD/skin_default/crossepg/activityslider.png" transparent="1" zPosition="1" />
   </screen>
 
 
@@ -391,7 +391,7 @@
   <!-- DefaultServiceScan  -->
   <!-- DefaultServiceScan  -->
   <screen name="DefaultServiceScan" title="Service Scan" backgroundColor="transparent" flags="wfNoBorder" position="0,center" size="1920,1080" transparent="0">
-    <ePixmap position="0,0" size="1920,1080" zPosition="-90" pixmap="SmartLiteFHD/menu/bgBlue2.png" />
+    <ePixmap position="0,0" size="1920,1080" zPosition="-90" pixmap="AlAdelProFHD/menu/bgBlue2.png" />
     <eLabel backgroundColor="Red" position="260,130" size="1400,3" zPosition="-9" foregroundColor="white" />
     <panel name="Clock" />
     <!-- Widget -->
@@ -402,17 +402,17 @@
     <widget name="pass" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="460,255" size="1150,45" transparent="1" halign="right" />
     <widget name="scan_progress" borderColor="Red" borderWidth="2" foregroundColor="blue" position="310,310" size="1300,30" transparent="0" backgroundColor="darkgrey" />
     <widget name="servicelist" font="FHD; 32" itemHeight="50" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,365" size="1300,600" scrollbarMode="showOnDemand" transparent="1" />
-    <widget alphatest="blend" pixmap="SmartLiteFHD/icons/scan-s.png" position="310,165" render="Pixmap" size="128,128" source="FrontendInfo" transparent="1">
+    <widget alphatest="blend" pixmap="AlAdelProFHD/icons/scan-s.png" position="310,165" render="Pixmap" size="128,128" source="FrontendInfo" transparent="1">
       <convert type="FrontendInfo">TYPE</convert>
       <convert type="ValueRange">0,0</convert>
       <convert type="ConditionalShowHide" />
     </widget>
-    <widget alphatest="blend" pixmap="SmartLiteFHD/icons/scan-c.png" position="310,165" render="Pixmap" size="128,128" source="FrontendInfo" transparent="1">
+    <widget alphatest="blend" pixmap="AlAdelProFHD/icons/scan-c.png" position="310,165" render="Pixmap" size="128,128" source="FrontendInfo" transparent="1">
       <convert type="FrontendInfo">TYPE</convert>
       <convert type="ValueRange">1,1</convert>
       <convert type="ConditionalShowHide" />
     </widget>
-    <widget alphatest="blend" pixmap="SmartLiteFHD/icons/scan-t.png" position="310,165" render="Pixmap" size="128,128" source="FrontendInfo" transparent="1">
+    <widget alphatest="blend" pixmap="AlAdelProFHD/icons/scan-t.png" position="310,165" render="Pixmap" size="128,128" source="FrontendInfo" transparent="1">
       <convert type="FrontendInfo">TYPE</convert>
       <convert type="ValueRange">2,2</convert>
       <convert type="ConditionalShowHide" />
@@ -452,7 +452,7 @@
 
   <screen name="DiseqcTester" title="DiSEqC Tester" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
     <!-- Backg1 -->
-    <ePixmap position="0,0" size="1920,1080" zPosition="-90" pixmap="SmartLiteFHD/menu/bgBlue1.png" />
+    <ePixmap position="0,0" size="1920,1080" zPosition="-90" pixmap="AlAdelProFHD/menu/bgBlue1.png" />
     <eLabel backgroundColor="Red" position="center,140" size="1800,2" zPosition="-9" />
     <!-- Widget -->
     <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="80,70" size="1280,58" transparent="1" />
@@ -523,7 +523,7 @@
     <widget name="chPicon" alphatest="blend" backgroundColor="EL_Background" transparent="1" foregroundColor="white" position="490,515" size="220,132" />
     <widget name="bouquet" font="Regular2; 33" backgroundColor="EL_Background" foregroundColor="white" position="710,587" size="200,50" halign="right" transparent="1" />
     <widget name="chBouq" font="Regular2; 33" backgroundColor="EL_Background" foregroundColor="white" position="930,587" size="500,50" halign="left" transparent="1" />
-    <widget name="InfoIcon" pixmap="SmartLiteFHD/buttons/key_info.png" position="1367,530" zPosition="10" size="64,38" transparent="1" alphatest="on" />
+    <widget name="InfoIcon" pixmap="AlAdelProFHD/buttons/key_info.png" position="1367,530" zPosition="10" size="64,38" transparent="1" alphatest="on" />
   </screen>
 
 
@@ -575,7 +575,7 @@
   <!-- RecInfoBar -->
   <!-- RecInfoBar -->
   <screen name="RecIndicator" title="Records Indicator" backgroundColor="transparent" flags="wfNoBorder" position="60,60" size="78,30" zPosition="8">
-    <widget alphatest="blend" pixmap="SmartLiteFHD/my_icons/rec_on.png" position="0,0" render="Pixmap" size="78,30" source="session.RecordState" zPosition="2">
+    <widget alphatest="blend" pixmap="AlAdelProFHD/my_icons/rec_on.png" position="0,0" render="Pixmap" size="78,30" source="session.RecordState" zPosition="2">
       <convert type="ConditionalShowHide">Blink</convert>
     </widget>
   </screen>
@@ -695,8 +695,8 @@
     <widget name="config" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="center,450" size="900,200" transparent="1" zPosition="3" />
     <!-- Buttons -->
     <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="460,660" size="1000,1" zPosition="-10" />
-    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="510,670" size="40,40" />
-    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="810,670" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/red.png" position="510,670" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/green.png" position="810,670" size="40,40" />
     <widget name="cancel" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" halign="left" position="555,670" size="250,40" transparent="1" zPosition="1" />
     <widget name="ok" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" halign="left" position="855,670" size="250,40" transparent="1" zPosition="1" />
   </screen>

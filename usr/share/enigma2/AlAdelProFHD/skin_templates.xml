@@ -53,15 +53,15 @@
     <!-- <panel name="BN1" /> -->
 	<screen name="BN1">
       <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/red.png" position="310,985" size="40,40" />
       <widget name="key_red" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
 	</screen>
 
     <!-- <panel name="BN2" /> -->
 	<screen name="BN2">
       <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="630,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/red.png" position="310,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/green.png" position="630,985" size="40,40" />
       <widget name="key_red" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
       <widget name="key_green" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="675,985" size="270,40" transparent="1" zPosition="1" />
 	</screen>
@@ -69,9 +69,9 @@
     <!-- <panel name="BN3" /> -->
 	<screen name="BN3">
       <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="630,985" size="40,40" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/yellow.png" position="950,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/red.png" position="310,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/green.png" position="630,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/yellow.png" position="950,985" size="40,40" />
       <widget name="key_red" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
       <widget name="key_green" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="675,985" size="270,40" transparent="1" zPosition="1" />
       <widget name="key_yellow" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="995,985" size="270,40" transparent="1" zPosition="1" />
@@ -80,10 +80,10 @@
     <!-- <panel name="BN4" /> -->
 	<screen name="BN4">
       <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="630,985" size="40,40" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/yellow.png" position="950,985" size="40,40" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/blue.png" position="1270,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/red.png" position="310,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/green.png" position="630,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/yellow.png" position="950,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/blue.png" position="1270,985" size="40,40" />
       <widget name="key_red" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
       <widget name="key_green" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="675,985" size="270,40" transparent="1" zPosition="1" />
       <widget name="key_yellow" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="995,985" size="270,40" transparent="1" zPosition="1" />
@@ -100,15 +100,15 @@
     <!-- <panel name="BS1" /> -->
 	<screen name="BS1">
       <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/red.png" position="310,985" size="40,40" />
       <widget source="key_red" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
 	</screen>
 
     <!-- <panel name="BS2" /> -->
 	<screen name="BS2">
       <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="630,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/red.png" position="310,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/green.png" position="630,985" size="40,40" />
       <widget source="key_red" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
       <widget source="key_green" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="675,985" size="270,40" transparent="1" zPosition="1" />
 	</screen>
@@ -116,9 +116,9 @@
     <!-- <panel name="BS3" /> -->
 	<screen name="BS3">
       <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="630,985" size="40,40" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/yellow.png" position="950,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/red.png" position="310,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/green.png" position="630,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/yellow.png" position="950,985" size="40,40" />
       <widget source="key_red" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
       <widget source="key_green" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="675,985" size="270,40" transparent="1" zPosition="1" />
       <widget source="key_yellow" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="995,985" size="270,40" transparent="1" zPosition="1" />
@@ -127,10 +127,10 @@
     <!-- <panel name="BS4" /> -->
 	<screen name="BS4">
       <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="630,985" size="40,40" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/yellow.png" position="950,985" size="40,40" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/blue.png" position="1270,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/red.png" position="310,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/green.png" position="630,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/yellow.png" position="950,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/blue.png" position="1270,985" size="40,40" />
       <widget source="key_red" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
       <widget source="key_green" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="675,985" size="270,40" transparent="1" zPosition="1" />
       <widget source="key_yellow" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="995,985" size="270,40" transparent="1" zPosition="1" />
@@ -169,10 +169,10 @@
       <widget name="arrowup" pixmap="skin_default/arrowup.png" position="-100,-100" size="37,70" alphatest="blend" zPosition="11" />
       <widget name="arrowup2" pixmap="skin_default/arrowup.png" position="-100,-100" size="37,70" alphatest="blend" zPosition="11" />
       <!-- other -->
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/openeight.png" position="1290,939" size="202,45" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/openeight.png" position="1290,939" size="202,45" />
       <!-- Buttons -->
       <eLabel backgroundColor="blue" foregroundColor="white" name="" position="100,930" size="1420,1" zPosition="-10" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="130,940" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/red.png" position="130,940" size="40,40" />
       <widget name="languagetext" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" halign="left" position="175,940" size="350,40" transparent="1" zPosition="1" />
       <!-- Clock -->
       <eLabel backgroundColor="white" position="1372,103" size="1,50" transparent="0" zPosition="-1" />
@@ -198,11 +198,11 @@
     <!-- <panel name="clock_buttons_icons" /> -->
 	<screen name="clock_buttons_icons">
       <eLabel backgroundColor="blue" foregroundColor="white" name="" position="70,960" size="1780,1" zPosition="-18" />
-	  <ePixmap alphatest="blend" name="new ePixmap" pixmap="SmartLiteFHD/buttons/key_menu.png" position="1770,971" size="64,38" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="90,970" size="40,40" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="400,970" size="40,40" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/yellow.png" position="710,970" size="40,40" />
-      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/blue.png" position="1020,970" size="40,40" />
+	  <ePixmap alphatest="blend" name="new ePixmap" pixmap="AlAdelProFHD/buttons/key_menu.png" position="1770,971" size="64,38" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/red.png" position="90,970" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/green.png" position="400,970" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/yellow.png" position="710,970" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="AlAdelProFHD/buttons/blue.png" position="1020,970" size="40,40" />
       <widget backgroundColor="EL_Background" font="Regular; 28" halign="left" position="140,970" size="255,40" name="key_red" transparent="1" zPosition="1" />
       <widget backgroundColor="EL_Background" font="Regular; 28" halign="left" position="450,970" size="255,40" name="key_green" transparent="1" zPosition="1" />
       <widget backgroundColor="EL_Background" font="Regular; 28" halign="left" position="760,970" size="255,40" name="key_yellow" transparent="1" zPosition="1" />
