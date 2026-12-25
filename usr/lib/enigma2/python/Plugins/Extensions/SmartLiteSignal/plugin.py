@@ -1,6 +1,4 @@
 # -*- coding: utf-8 -*-
-import time
-
 from Plugins.Plugin import PluginDescriptor
 from Screens.Screen import Screen
 from Components.ActionMap import ActionMap
@@ -12,9 +10,8 @@ try:
 except Exception:
     InfoBar = None
 
-DOUBLE_INFO_WINDOW = 5.0
-_last_info_ts = 0.0
-_patched_infobars = set()
+DOUBLE_CLICK_DELAY_MS = 400
+_patched_infobars = {}
 
 
 class SL_LiveSignalScreen(Screen):
@@ -24,13 +21,7 @@ class SL_LiveSignalScreen(Screen):
         Screen.__init__(self, session)
         self.skinName = "SL_LiveSignal"
         self["session.CurrentService"] = CurrentService(session.nav)
-        self["actions"] = ActionMap(
-            ["OkCancelActions"],
-            {
-                "cancel": self.close,
-            },
-            -2,
-        )
+        self["actions"] = ActionMap(["OkCancelActions"], {"cancel": self.close}, -2)
         self._refresh_timer = eTimer()
         try:
             self._refresh_timer.callback.append(self._tick)
@@ -54,34 +45,54 @@ class SL_LiveSignalScreen(Screen):
         Screen.close(self, *args)
 
 
-def _open_live_signal(infobar_instance):
-    if infobar_instance is None or not hasattr(infobar_instance, "session"):
-        return
-    try:
-        infobar_instance.session.open(SL_LiveSignalScreen)
-    except Exception:
-        pass
+class _InfoClickController(object):
+    def __init__(self, infobar, orig_fn):
+        self.infobar = infobar
+        self.orig_fn = orig_fn
+        self.pending_args = None
+        self.pending_kwargs = None
+        self.waiting_second = False
+        self.timer = eTimer()
+        try:
+            self.timer.callback.append(self._fire_single_click)
+        except Exception:
+            pass
 
+    def _fire_single_click(self):
+        self.timer.stop()
+        if not self.waiting_second:
+            return
+        self.waiting_second = False
+        args = self.pending_args or ()
+        kwargs = self.pending_kwargs or {}
+        self.pending_args = None
+        self.pending_kwargs = None
+        try:
+            self.orig_fn(*args, **kwargs)
+        except Exception:
+            pass
 
-def _wrap_infobar_info_action(infobar_instance, attr_name):
-    orig = getattr(infobar_instance, attr_name, None)
-    if not callable(orig) or getattr(orig, "_sl_info_pair_wrapped", False):
-        return
+    def _open_signal_screen(self):
+        if self.infobar is None or not hasattr(self.infobar, "session"):
+            return
+        try:
+            self.infobar.session.open(SL_LiveSignalScreen)
+        except Exception:
+            pass
 
-    def wrapped(*args, **kwargs):
-        global _last_info_ts
-        now = time.time()
-        # ضغطة أولى: تمرر مباشرة إلى الدالة الأصلية لفتح/إظهار InfoBar السفلي دون تأخير
-        if _last_info_ts <= 0.0 or (now - _last_info_ts) > DOUBLE_INFO_WINDOW:
-            _last_info_ts = now
-            return orig(*args, **kwargs)
-        # ضغطة ثانية خلال 5 ثوانٍ: تفتح Al-Adel Signal Pro
-        _last_info_ts = 0.0
-        _open_live_signal(infobar_instance)
+    def on_info_press(self, *args, **kwargs):
+        if self.waiting_second:
+            self.waiting_second = False
+            self.timer.stop()
+            self.pending_args = None
+            self.pending_kwargs = None
+            self._open_signal_screen()
+            return None
+        self.waiting_second = True
+        self.pending_args = args
+        self.pending_kwargs = kwargs
+        self.timer.start(DOUBLE_CLICK_DELAY_MS, True)
         return None
-
-    wrapped._sl_info_pair_wrapped = True
-    setattr(infobar_instance, attr_name, wrapped)
 
 
 def _install_infobar_hook(infobar_instance):
@@ -90,10 +101,12 @@ def _install_infobar_hook(infobar_instance):
     key = id(infobar_instance)
     if key in _patched_infobars:
         return
-    _patched_infobars.add(key)
-    for name in ("showEventInfo", "openEventView"):
-        if hasattr(infobar_instance, name):
-            _wrap_infobar_info_action(infobar_instance, name)
+    orig = getattr(infobar_instance, "showEventInfo", None)
+    if not callable(orig):
+        return
+    ctrl = _InfoClickController(infobar_instance, orig)
+    _patched_infobars[key] = ctrl
+    setattr(infobar_instance, "showEventInfo", ctrl.on_info_press)
 
 
 def _on_session_start(reason, **kwargs):
