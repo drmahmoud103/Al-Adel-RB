@@ -60,4 +60,7 @@
     <widget source="press_menu" render="Label" position="160,1765" size="3520,150" font="Bold;38" foregroundColor="SL4K_Yellow" backgroundColor="SL4K_CardBg" transparent="1" valign="center" />
     <panel name="AlAdel_ColorButtons_4K" />
   </screen>
+  <screen name="PluginBrowser" position="0,0" size="3840,2160" backgroundColor="SL4K_DarkPanel" flags="wfNoBorder">
+    <widget name="list" position="220,220" size="3400,1580" font="Bold; 44" itemHeight="240" backgroundColor="SL4K_CardBg" foregroundColor="SL4K_White" scrollbarMode="showOnDemand" transparent="0" />
+  </screen>
 </skin>
