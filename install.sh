@@ -7,7 +7,7 @@ CONV_PATH="/usr/lib/enigma2/python/Components/Converter/AlAdelInfo.py"
 
 mkdir -p "$SKIN_DIR/fonts"
 
-for f in skin.xml skin_templates.xml skin_infobar.xml skin_lists_dialogs.xml skin_system_cam.xml skin_flash_epg.xml; do
+for f in skin.xml skin_epg_rec_4k.xml skin_extras_4k.xml skin_flash_epg.xml skin_infobar.xml skin_lists_dialogs.xml skin_menus_4k.xml skin_system_cam.xml skin_templates.xml skin_tools_4k.xml; do
     wget -q "$BASE_URL/$f" -O "$SKIN_DIR/$f"
 done
 
