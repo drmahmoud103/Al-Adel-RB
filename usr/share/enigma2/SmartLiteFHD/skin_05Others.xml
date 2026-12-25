@@ -1,0 +1,963 @@
+<skin>
+  <!--  Original Skin: SmartLiteFHD by SkinMania  -->
+  <!--  05Other Image -->
+
+
+  <screen name="AtileHD_Config" title="" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BN4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="config" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" enableWrapAround="1" backgroundColor="EL_Background" foregroundColor="white" position="310,155" size="1300,800" transparent="1" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="AboutOE" title="About" backgroundColor="transparent" flags="wfNoBorder" position="0,0" size="1920,1080">
+    <!-- Backg -->
+    <panel name="Backg" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="AboutScrollLabel" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" backgroundColor="EL_Background" position="310,155" size="1300,700" halign="left" transparent="1" foregroundColor="white" />
+    <eLabel backgroundColor="blue" position="310,880" size="1300,3" zPosition="-1" foregroundColor="white" />
+    <eLabel text="Open Source:" font="FHD; 32" foregroundColor="EL_Foreground" backgroundColor="EL_Background" position="310,900" size="230,50" halign="left" transparent="1" zPosition="1" />
+    <eLabel text="https://github.com/openatv" font="FHD; 32" position="540,900" foregroundColor="EL_Foreground" backgroundColor="EL_Background" size="450,50" halign="left" transparent="1" zPosition="1" />
+    <eLabel text="https://github.com/oe-alliance" font="FHD; 32" position="990,900" size="500,50" foregroundColor="EL_Foreground" backgroundColor="EL_Background" halign="center" transparent="1" zPosition="1" />
+    <!-- Buttons-->
+    <eLabel backgroundColor="EL_Selection" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
+    <eLabel text="Close" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="SoftwareUpdateChanges" title="" backgroundColor="transparent" flags="wfNoBorder" position="0,0" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BN2" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="text" itemHeight="50" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="white" position="310,155" size="1300,800" halign="left" transparent="1" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="Devices" title="" backgroundColor="transparent" flags="wfNoBorder" position="0,0" size="1920,1080">
+    <panel name="Backg" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget source="TunerHeader" render="Label" font="FHD; 34" backgroundColor="EL_Background" position="310,155" size="1300,50" halign="left" transparent="1" foregroundColor="green_light" />
+    <widget source="nims" render="Label" font="FHD; 32" backgroundColor="EL_Background" position="310,210" size="1300,250" halign="left" transparent="1" foregroundColor="white" />
+    <widget source="HDDHeader" render="Label" font="FHD; 34" backgroundColor="EL_Background" position="310,470" size="1300,50" halign="left" transparent="1" foregroundColor="green_light" />
+    <widget source="hdd" render="Label" font="FHD; 32" backgroundColor="EL_Background" position="310,525" size="1300,200" halign="left" transparent="1" foregroundColor="white" />
+    <widget source="MountsHeader" render="Label" font="FHD; 34" backgroundColor="EL_Background" position="310,730" size="1300,50" halign="left" transparent="1" foregroundColor="green_light" />
+    <widget source="mounts" render="Label" font="FHD; 32" backgroundColor="EL_Background" position="310,785" size="1300,200" halign="left" transparent="1" foregroundColor="white" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="SystemMemoryInfo" title="" backgroundColor="transparent" flags="wfNoBorder" position="0,0" size="1920,1080">
+    <panel name="Backg" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget source="lab1" render="Label" font="FHD; 32" backgroundColor="EL_Background" position="310,155" size="650,50" halign="left" transparent="1" foregroundColor="green_light" />
+    <widget source="lab2" render="Label" font="FHD; 32" backgroundColor="EL_Background" position="960,155" size="650,50" halign="left" transparent="1" foregroundColor="green_light" />
+    <widget name="AboutScrollLabel" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" backgroundColor="EL_Background" position="310,215" size="1300,800" halign="left" transparent="1" foregroundColor="white" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="SystemNetworkInfo" title="" backgroundColor="transparent" flags="wfNoBorder" position="0,0" size="1920,1080">
+    <panel name="Backg" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget source="Statustext" render="Label" font="FHD; 32" backgroundColor="EL_Background" position="1210,155" size="340,50" halign="right" transparent="1" />
+    <widget name="statuspic" alphatest="blend" pixmaps="SmartLiteFHD/extensions/lock_on.png,SmartLiteFHD/extensions/lock_off.png" position="1560,157" size="50,50" transparent="1" />
+    <widget source="IFtext" render="Label" font="FHD; 32" backgroundColor="EL_Background" position="310,155" size="240,50" halign="left" transparent="1" foregroundColor="white" />
+    <widget source="IF" render="Label" font="FHD; 32" backgroundColor="EL_Background" position="550,155" size="600,50" halign="left" transparent="1" foregroundColor="white" />
+    <eLabel backgroundColor="blue" position="310,220" size="1300,3" zPosition="-1" foregroundColor="white" />
+    <widget name="AboutScrollLabel" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" backgroundColor="EL_Background" position="310,240" size="1300,750" halign="left" transparent="1" foregroundColor="white" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="Infopanel" title="Info Panel" backgroundColor="transparent" flags="wfNoBorder" position="0,0" size="1920,1080" transparent="0">
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/menu/setup2.png" position="375,165" size="350,350" />
+    <!-- Backg -->
+    <eLabel backgroundColor="EL_Background" position="850,center" size="750,800" zPosition="-21" />
+    <eLabel backgroundColor="EL_New" position="300,140" size="500,520" zPosition="-50" foregroundColor="white" />
+    <eLabel backgroundColor="EL_New" position="300,679" size="500,100" zPosition="-50" foregroundColor="white" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 45" backgroundColor="EL_Background" foregroundColor="white" position="310,505" size="480,145" transparent="1" halign="center" valign="center" />
+    <widget name="Mlist" itemHeight="75" font="Bold; 30" scrollbarMode="showOnDemand" backgroundColor="EL_Background" position="870,170" size="710,700" transparent="1" zPosition="3" />
+    <!-- Weather -->
+    <eLabel backgroundColor="EL_New" position="300,805" size="500,135" zPosition="-50" foregroundColor="white" />
+    <widget backgroundColor="background" font="FHD; 40" render="Label" position="530,872" size="120,55" source="session.MSNWeather" transparent="1" zPosition="8" halign="right" foregroundColor="white">
+      <convert type="MSNWeather">temperature_current</convert>
+    </widget>
+    <widget backgroundColor="background" font="FHD; 28" render="Label" position="310,881" size="220,45" source="session.MSNWeather" zPosition="8" halign="right" transparent="1" foregroundColor="EL_Blue">
+      <convert type="MSNWeather">temperature_heigh_low,day2</convert>
+    </widget>
+    <widget backgroundColor="background" font="FHD; 32" render="Label" position="310,820" size="340,50" source="session.MSNWeather" zPosition="3" halign="right" transparent="1" foregroundColor="white">
+      <convert type="MSNWeather">city</convert>
+    </widget>
+    <eLabel backgroundColor="blue" position="310,870" size="340,2" zPosition="-9" foregroundColor="white" />
+    <widget alphatest="blend" render="MSNWeatherPixmap" position="668,810" size="125,125" source="session.MSNWeather" transparent="1" zPosition="8">
+      <convert type="MSNWeather">weathericon,current,/usr/share/enigma2/SmartLiteFHD/WeatherIcon/,png</convert>
+    </widget>
+    <!-- Clock -->
+    <eLabel backgroundColor="white" position="637,704" size="1,50" transparent="0" zPosition="-1" />
+    <widget backgroundColor="EL_Background" font="Bold; 50" halign="left" position="644,687" render="Label" size="142,80" source="global.CurrentTime" transparent="1" valign="center">
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget backgroundColor="EL_Background" font="Bold; 23" foregroundColor="EL_Blue" halign="right" position="484,727" render="Label" size="145,30" source="global.CurrentTime" transparent="1">
+      <convert type="ClockToText">Format:%e. %b</convert>
+    </widget>
+    <widget backgroundColor="EL_Background" font="Bold; 23" foregroundColor="EL_Blue" halign="right" position="484,699" render="Label" size="145,30" source="global.CurrentTime" transparent="1">
+      <convert type="ClockToText">Format:%A</convert>
+    </widget>
+  </screen>
+
+
+  <screen name="QuickMenu" title="Quick Launch Menu" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BN3" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="list" itemHeight="75" backgroundColor="EL_Background" position="310,155" size="635,675" transparent="1" />
+    <eLabel backgroundColor="blue" position="950,155" size="3,675" zPosition="-9" foregroundColor="white" />
+    <widget name="sublist" itemHeight="75" backgroundColor="EL_Background" position="960,155" size="650,675" transparent="1" />
+    <eLabel backgroundColor="white" position="310,840" size="1300,1" zPosition="-1" foregroundColor="white" />
+    <widget name="description" font="FHD; 28" backgroundColor="EL_Background" foregroundColor="EL_Foreground" halign="left" position="310,850" size="1300,120" transparent="1" valign="top" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="QuickMenuDevices" title="Devices" backgroundColor="transparent" flags="wfNoBorder" position="0,0" size="1920,1080" transparent="0">
+    <panel name="Backg" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget source="devicelist" render="Listbox" scrollbarMode="showOnDemand" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,155" size="1300,750" transparent="1">
+      <convert type="TemplatedMultiContent">
+				{"template": [
+				 MultiContentEntryText(pos = (75, 0), size = (1100, 45), font=0, text = 0),
+				 MultiContentEntryText(pos = (95, 45), size = (1100, 75), font=1, flags = RT_VALIGN_TOP, text = 1),
+				 MultiContentEntryPixmapAlphaBlend(pos = (10, 10), size = (70, 70), png = 2),
+				],
+				"fonts": [gFont("FHD", 34),gFont("Regular", 28)],
+				"itemHeight": 125
+				}
+			</convert>
+    </widget>
+    <widget name="label1" font="FHD; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" halign="right" position="310,935" size="1300,50" transparent="1" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <!-- SoftcamPanel -->
+
+  <screen name="SoftcamPanel" title="Softcam Panel" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BN4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="config" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" enableWrapAround="1" backgroundColor="EL_Background" position="310,155" size="1300,200" transparent="1" />
+    <eLabel backgroundColor="blue" position="310,380" size="1300,3" zPosition="-1" foregroundColor="white" />
+    <widget name="actifcam" font="FHD; 34" backgroundColor="EL_Background" position="310,390" size="800,50" transparent="1" foregroundColor="green_light" />
+    <widget name="actifcam2" font="FHD; 34" backgroundColor="EL_Background" position="810,390" size="800,50" transparent="1" halign="right" foregroundColor="green_light" />
+    <eLabel backgroundColor="white" position="310,450" size="1300,1" zPosition="-1" foregroundColor="white" />
+    <widget name="ecminfo" font="FHD; 30" backgroundColor="EL_Background" position="310,470" size="1300,500" transparent="1" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="ShowSoftcamPackages" title="Install Softcams" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS2" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget source="list" render="Listbox" scrollbarMode="showOnDemand" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,155" size="1300,783" transparent="1">
+      <convert type="TemplatedMultiContent">
+		        {"template": [
+			MultiContentEntryPixmapAlphaBlend(pos = (15, 5), size = (72, 72), png = 4), # index 4 is the status pixmap
+			MultiContentEntryText(pos = (85, 0), size = (1138, 50), font=0, flags = RT_HALIGN_LEFT, text = 0), # index 0 is the name
+			MultiContentEntryText(pos = (85, 47), size = (1138, 35), font=1, flags = RT_HALIGN_LEFT, text = 2, color=0x8A8787, color_sel=0xffffff), # index 2 is the description
+			MultiContentEntryPixmapAlphaBlend(pos = (0, 85), size = (1250, 1), png = 5), # index 4 is the div pixmap
+			],
+			"fonts": [gFont("FHD", 34),gFont("Regular2", 26)],
+			"itemHeight": 87
+				}
+	</convert>
+    </widget>
+    <!-- Button -->
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/key_ok.png" position="945,986" size="64,38" />
+    <widget source="key_ok" render="Label" backgroundColor="EL_Background" font="Regular2; 28" halign="left" valign="center" position="1015,985" size="280,40" transparent="1" zPosition="1" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <!-- HddMount Screens -->
+
+  <screen name="DevicePanelConf" title="" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS2" />
+    <!-- Widget -->
+    <eLabel text="Mount Manager" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="config" itemHeight="50" font="FHD; 32" backgroundColor="EL_Background" enableWrapAround="1" position="310,155" scrollbarMode="showOnDemand" size="1300,750" transparent="1" />
+    <eLabel backgroundColor="white" position="310,915" size="1300,1" zPosition="-9" foregroundColor="white" />
+    <widget name="Linconn" font="FHD; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" halign="left" position="310,920" size="1300,45" transparent="1" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="HddMount" title="" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <eLabel text="Mount Manager" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget source="list" render="Listbox" scrollbarMode="showOnDemand" backgroundColor="EL_Background" position="310,165" size="1300,650" transparent="1">
+      <convert type="TemplatedMultiContent">
+		{"template": [
+		MultiContentEntryText(pos = (135, 0), size = (1100, 45), font=0, text = 0),
+		MultiContentEntryText(pos = (165, 45), size = (1100, 75), font=1, flags = RT_VALIGN_TOP, text = 1),
+		MultiContentEntryPixmapAlphaBlend(pos = (0, 0), size = (120, 120), png = 2),
+		],
+		"fonts": [gFont("FHD", 36),gFont("Regular2", 28)],
+		"itemHeight": 130
+		}
+	</convert>
+    </widget>
+    <eLabel backgroundColor="white" position="310,915" size="1300,1" zPosition="-9" foregroundColor="white" />
+    <widget name="lab1" font="FHD; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" halign="left" position="310,925" size="1300,45" transparent="1" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <!-- Network -->
+
+  <screen name="NetworkMacSetup" title="MAC-address settings" backgroundColor="transparent" flags="wfNoBorder" position="0,center" size="1920,1080" transparent="0">
+    <panel name="Backg" />
+    <panel name="BS2" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="config" itemHeight="50" font="FHD; 32" position="310,155" size="1300,750" transparent="1" zPosition="3" backgroundColor="EL_Background" foregroundColor="white" />
+    <eLabel backgroundColor="white" position="310,915" size="1300,1" zPosition="-9" foregroundColor="white" />
+    <widget source="introduction" render="Label" font="FHD; 30" backgroundColor="EL_Background" position="310,920" size="1300,45" halign="left" transparent="1" foregroundColor="white" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="NetworkSamba" title="Samba Setup" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS2" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="lab1" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,155" size="320,50" transparent="1" />
+    <widget name="labactive" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" halign="left" position="635,155" size="300,50" transparent="1" />
+    <widget name="lab2" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,225" size="320,50" transparent="1" />
+    <widget name="labstop" font="FHD; 32" backgroundColor="EL_Red" foregroundColor="EL_Foreground" position="635,225" size="300,50" halign="center" />
+    <widget name="labrun" font="FHD; 32" backgroundColor="green" foregroundColor="EL_Foreground" position="635,225" size="300,50" halign="center" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="NetworkSambaLog" title="Samba Log" backgroundColor="transparent" flags="wfNoBorder" position="0,center" size="1920,1080" transparent="0">
+    <panel name="Backg" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="infotext" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" position="310,155" size="1300,800" transparent="1" zPosition="3" backgroundColor="EL_Background" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="NetworkInadyn" title="Inadyn Setup" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="autostart" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,190" size="320,50" valign="center" halign="left" transparent="1" />
+    <widget name="labdisabled" font="FHD; 32" backgroundColor="un800000" foregroundColor="EL_Foreground" position="650,190" size="320,50" valign="center" halign="center" zPosition="1" />
+    <widget name="labactive" font="FHD; 32" backgroundColor="green" position="650,190" size="320,50" valign="center" halign="center" zPosition="2" />
+    <widget name="status" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,250" size="320,50" valign="center" halign="left" transparent="1" />
+    <widget name="labstop" font="FHD; 32" backgroundColor="un800000" foregroundColor="foreground" position="650,250" size="320,50" valign="center" halign="center" zPosition="1" />
+    <widget name="labrun" font="FHD; 32" backgroundColor="green" foregroundColor="foreground" position="650,250" size="320,50" valign="center" halign="center" zPosition="2" />
+    <widget name="time" font="FHD; 30" backgroundColor="backtop" foregroundColor="foreground" position="310,350" size="360,45" valign="center" halign="left" transparent="1" />
+    <widget name="labtime" font="FHD; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="700,350" size="275,45" valign="center" transparent="1" />
+    <widget name="username" font="FHD; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,400" size="360,45" valign="center" halign="left" transparent="1" />
+    <widget name="labuser" font="FHD; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="700,400" size="525,45" valign="center" transparent="1" />
+    <widget name="password" font="FHD; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,450" size="360,45" valign="center" halign="left" transparent="1" />
+    <widget name="labpass" font="FHD; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="700,450" size="525,45" valign="center" transparent="1" />
+    <widget name="alias" font="FHD; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,530" size="360,45" valign="center" halign="left" transparent="1" />
+    <widget name="labalias" font="FHD; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="700,530" size="525,45" valign="center" transparent="1" />
+    <widget name="sinactive" font="Bold; 30" position="310,598" zPosition="1" pixmap="SmartLiteFHD/skin_default/icons/lock_off.png" size="40,40" alphatest="blend" />
+    <widget name="sactive" font="Bold; 30" position="310,598" zPosition="2" pixmap="SmartLiteFHD/skin_default/icons/lock_on.png" size="40,40" alphatest="blend" />
+    <widget name="system" font="FHD; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="360,595" size="250,45" valign="center" halign="left" transparent="1" />
+    <widget name="labsys" font="FHD; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="700,595" size="525,45" valign="center" transparent="1" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="NetworkInadynSetup" title="Inadyn Setup" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="config" itemHeight="50" font="FHD; 32" backgroundColor="EL_Background" position="310,155" scrollbarMode="showOnDemand" size="1300,800" transparent="1" />
+    <widget name="HelpWindow" position="260,650" size="1,1" zPosition="10" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="NetworkInadynLog" title="Inadyn Log" backgroundColor="transparent" flags="wfNoBorder" position="0,center" size="1920,1080" transparent="0">
+    <panel name="Backg" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="infotext" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" backgroundColor="EL_Background" foregroundColor="white" position="310,155" size="1300,800" transparent="1" zPosition="3" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="NetworkuShareSetup" title="uShare Setup" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="config" itemHeight="50" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="white" position="310,155" scrollbarMode="showOnDemand" size="1300,800" transparent="1" />
+    <widget name="HelpWindow" position="260,650" size="1,1" zPosition="10" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="uShareSelection" title="uShare Setup" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="checkList" itemHeight="50" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="white" position="310,155" scrollbarMode="showOnDemand" size="1300,800" transparent="1" />
+    <widget name="HelpWindow" position="260,650" size="1,1" zPosition="10" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="NetworkNfs" title="NFS Setup" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="lab1" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,165" size="300,50" transparent="1" />
+    <widget name="labactive" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" halign="center" position="630,165" size="300,52" transparent="1" />
+    <widget name="lab2" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,225" size="300,50" transparent="1" />
+    <widget name="labstop" font="Bold; 30" backgroundColor="EL_Red" foregroundColor="EL_Foreground" position="630,225" size="300,50" halign="center" />
+    <widget name="labrun" font="Bold; 30" backgroundColor="green" foregroundColor="EL_Foreground" position="630,225" size="300,50" halign="center" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="NetworkTelnet" title="Telnet Setup" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="lab1" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,155" size="1300,150" transparent="1" />
+    <widget name="lab2" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,325" size="300,50" transparent="1" />
+    <widget name="labstop" font="Bold; 30" backgroundColor="EL_Red" foregroundColor="EL_Foreground" position="630,325" size="300,50" halign="center" />
+    <widget name="labrun" font="Bold; 30" backgroundColor="green" foregroundColor="EL_Foreground" position="630,325" size="300,50" halign="center" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="NetworkFtp" title="FTP Setup" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="lab1" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,155" size="1300,150" transparent="1" />
+    <widget name="lab2" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,325" size="300,50" transparent="1" />
+    <widget name="labstop" font="Bold; 30" backgroundColor="EL_Red" foregroundColor="EL_Foreground" position="630,325" size="300,50" halign="center" />
+    <widget name="labrun" font="Bold; 30" backgroundColor="green" foregroundColor="EL_Foreground" position="630,325" size="300,50" halign="center" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="NetworkOpenvpn" title="OpenVpn Setup" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="lab1" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,165" size="300,50" transparent="1" />
+    <widget name="labactive" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" halign="center" position="630,165" size="300,52" transparent="1" />
+    <widget name="lab2" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,225" size="300,50" transparent="1" />
+    <widget name="labstop" font="Bold; 30" backgroundColor="EL_Red" foregroundColor="EL_Foreground" position="630,225" size="300,50" halign="center" />
+    <widget name="labrun" font="Bold; 30" backgroundColor="green" foregroundColor="EL_Foreground" position="630,225" size="300,50" halign="center" zPosition="2" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="NetworkSABnzbd" title="SABnzbd Setup" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="lab1" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,165" size="300,50" transparent="1" />
+    <widget name="labactive" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" halign="center" position="630,165" size="300,52" transparent="1" />
+    <widget name="lab2" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,225" size="300,50" transparent="1" />
+    <widget name="labstop" font="Bold; 30" backgroundColor="EL_Red" foregroundColor="EL_Foreground" position="630,225" size="300,50" halign="center" />
+    <widget name="labrun" font="Bold; 30" backgroundColor="green" foregroundColor="EL_Foreground" position="630,225" size="300,50" halign="center" zPosition="2" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="NetworkAfp" title="AFP Setup" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="lab1" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,165" size="300,50" transparent="1" />
+    <widget name="labactive" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" halign="center" position="630,165" size="300,52" transparent="1" />
+    <widget name="lab2" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,225" size="300,50" transparent="1" />
+    <widget name="labstop" font="Bold; 30" backgroundColor="EL_Red" foregroundColor="EL_Foreground" position="630,225" size="300,50" halign="center" />
+    <widget name="labrun" font="Bold; 30" backgroundColor="green" foregroundColor="EL_Foreground" position="630,225" size="300,50" halign="center" zPosition="2" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="NetworkMiniDLNA" title="MiniDLNA Setup" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="autostart" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,190" size="275,45" valign="center" halign="left" transparent="1" />
+    <widget name="labdisabled" backgroundColor="EL_Red" foregroundColor="EL_Foreground" position="680,190" size="275,45" valign="center" halign="center" zPosition="1" />
+    <widget name="labactive" backgroundColor="green" foregroundColor="EL_Foreground" position="680,190" size="275,45" valign="center" halign="center" zPosition="2" />
+    <widget name="status" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,250" size="275,45" valign="center" halign="left" transparent="1" />
+    <widget name="labstop" position="680,250" size="275,45" valign="center" halign="center" backgroundColor="EL_Red" foregroundColor="EL_Foreground" zPosition="1" />
+    <widget name="labrun" position="680,250" size="275,45" valign="center" halign="center" backgroundColor="green" foregroundColor="EL_Foreground" zPosition="2" />
+    <widget name="username" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,320" size="360,45" valign="center" halign="left" transparent="1" />
+    <widget name="labuser" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="680,320" size="350,45" valign="center" transparent="1" />
+    <widget name="iface" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,390" size="360,45" valign="center" halign="left" transparent="1" />
+    <widget name="labiface" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="680,390" size="700,45" valign="center" transparent="1" />
+    <widget name="port" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,460" size="360,45" valign="center" halign="left" transparent="1" />
+    <widget name="labport" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="680,460" size="700,45" valign="center" transparent="1" />
+    <widget name="serialno" font="FHD; 2" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,530" size="360,45" valign="center" halign="left" transparent="1" />
+    <widget name="labserialno" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="680,530" size="700,45" valign="center" transparent="1" />
+    <widget name="sharedir" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,600" size="360,45" valign="center" halign="left" transparent="1" />
+    <widget name="labsharedir" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="680,600" size="700,45" valign="center" transparent="1" />
+    <widget name="inotify" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="370,670" size="450,45" valign="center" halign="left" transparent="1" />
+    <widget name="inotifyactive" position="310,675" zPosition="1" pixmap="SmartLiteFHD/skin_default/icons/lock_on.png" size="40,40" alphatest="on" />
+    <widget name="inotifyinactive" position="310,675" zPosition="2" pixmap="SmartLiteFHD/skin_default/icons/lock_off.png" size="40,40" alphatest="on" />
+    <widget name="tivo" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="890,670" size="450,45" valign="center" halign="left" transparent="1" />
+    <widget name="tivoactive" position="830,675" zPosition="1" pixmap="SmartLiteFHD/skin_default/icons/lock_on.png" size="40,40" alphatest="on" />
+    <widget name="tivoinactive" position="830,675" zPosition="2" pixmap="SmartLiteFHD/skin_default/icons/lock_off.png" size="40,40" alphatest="on" />
+    <widget name="dlna" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="370,730" size="450,45" valign="center" halign="left" transparent="1" />
+    <widget name="dlnaactive" position="310,735" zPosition="1" pixmap="SmartLiteFHD/skin_default/icons/lock_on.png" size="40,40" alphatest="on" />
+    <widget name="dlnainactive" position="310,735" zPosition="2" pixmap="SmartLiteFHD/skin_default/icons/lock_off.png" size="40,40" alphatest="on" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="NetworkuShare" title="uShare Setup" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="autostart" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,190" size="275,45" valign="center" halign="left" transparent="1" />
+    <widget name="labdisabled" backgroundColor="EL_Red" foregroundColor="EL_Foreground" position="680,190" size="275,45" valign="center" halign="center" zPosition="1" />
+    <widget name="labactive" backgroundColor="green" foregroundColor="EL_Foreground" position="680,190" size="275,45" valign="center" halign="center" zPosition="2" />
+    <widget name="status" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,250" size="275,45" valign="center" halign="left" transparent="1" />
+    <widget name="labstop" position="680,250" size="275,45" valign="center" halign="center" backgroundColor="EL_Red" foregroundColor="EL_Foreground" zPosition="1" />
+    <widget name="labrun" position="680,250" size="275,45" valign="center" halign="center" backgroundColor="green" foregroundColor="EL_Foreground" zPosition="2" />
+    <widget name="username" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,320" size="360,45" valign="center" halign="left" transparent="1" />
+    <widget name="labuser" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="680,320" size="350,45" valign="center" transparent="1" />
+    <widget name="iface" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,390" size="360,45" valign="center" halign="left" transparent="1" />
+    <widget name="labiface" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="680,390" size="700,45" valign="center" transparent="1" />
+    <widget name="port" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,460" size="360,45" valign="center" halign="left" transparent="1" />
+    <widget name="labport" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="680,460" size="700,45" valign="center" transparent="1" />
+    <widget name="telnetport" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,530" size="360,45" valign="center" halign="left" transparent="1" />
+    <widget name="labtelnetport" font="FHD; 2" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="680,530" size="700,45" valign="center" transparent="1" />
+    <widget name="sharedir" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,600" size="360,45" valign="center" halign="left" transparent="1" />
+    <widget name="labsharedir" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="680,600" size="700,45" valign="center" transparent="1" />
+    <widget name="web" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="370,670" size="450,45" valign="center" halign="left" transparent="1" />
+    <widget name="webactive" position="310,675" zPosition="1" pixmap="SmartLiteFHD/skin_default/icons/lock_on.png" size="40,40" alphatest="on" />
+    <widget name="webinactive" position="310,675" zPosition="2" pixmap="SmartLiteFHD/skin_default/icons/lock_off.png" size="40,40" alphatest="on" />
+    <widget name="telnet" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="890,670" size="450,45" valign="center" halign="left" transparent="1" />
+    <widget name="telnetactive" position="830,675" zPosition="1" pixmap="SmartLiteFHD/skin_default/icons/lock_on.png" size="40,40" alphatest="on" />
+    <widget name="telnetinactive" position="830,675" zPosition="2" pixmap="SmartLiteFHD/skin_default/icons/lock_off.png" size="40,40" alphatest="on" />
+    <widget name="xbox" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="370,730" size="450,45" valign="center" halign="left" transparent="1" />
+    <widget name="xboxactive" position="310,735" zPosition="1" pixmap="SmartLiteFHD/skin_default/icons/lock_on.png" size="40,40" alphatest="on" />
+    <widget name="xboxinactive" position="310,735" zPosition="2" pixmap="SmartLiteFHD/skin_default/icons/lock_off.png" size="40,40" alphatest="on" />
+    <widget name="dlna" font="Bold; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="890,730" size="450,45" valign="center" halign="left" transparent="1" />
+    <widget name="dlnainactive" position="830,735" zPosition="2" pixmap="SmartLiteFHD/skin_default/icons/lock_off.png" size="35,35" alphatest="on" />
+    <widget name="dlnaactive" position="830,735" zPosition="1" pixmap="SmartLiteFHD/skin_default/icons/lock_on.png" size="40,40" alphatest="on" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <!-- CronTimers -->
+
+  <screen name="CronTimers" title="Cron Manager" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BN4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="lab1" position="310,165" size="320,45" font="Bold; 28" valign="center" transparent="1" halign="left" foregroundColor="EL_Foreground" backgroundColor="EL_Background" />
+    <widget name="labdisabled" position="640,165" size="220,45" font="Bold; 28" valign="center" halign="center" backgroundColor="EL_Red" zPosition="1" foregroundColor="EL_Foreground" />
+    <widget name="labactive" position="640,165" size="220,45" font="Bold; 28" valign="center" halign="center" backgroundColor="un1f771f" zPosition="2" foregroundColor="EL_Foreground" />
+    <widget name="lab2" position="310,233" size="320,45" font="EL_Standard; 28" valign="center" transparent="1" halign="left" foregroundColor="EL_Foreground" backgroundColor="EL_Background" />
+    <widget name="labstop" position="640,235" size="220,45" font="Bold; 28" valign="center" halign="center" backgroundColor="EL_Red" zPosition="1" foregroundColor="EL_Foreground" />
+    <widget name="labrun" position="640,235" size="220,45" font="Bold; 28" valign="center" halign="center" backgroundColor="un1f771f" zPosition="2" foregroundColor="EL_Foreground" />
+    <eLabel backgroundColor="blue" position="310,300" size="1300,3" zPosition="-9" foregroundColor="white" />
+    <widget source="list" render="Listbox" scrollbarMode="showOnDemand" foregroundColor="EL_Foreground" backgroundColor="EL_Background" position="310,320" size="1300,600" transparent="1">
+      <convert type="TemplatedMultiContent">
+		        {"template": [
+		        MultiContentEntryText(pos = (8, 3), size = (1043, 42), font=0, flags = RT_HALIGN_LEFT | RT_VALIGN_CENTER, text = 0), # index 0 is the name
+		        ],
+		       "fonts": [gFont("Bold", 30)],
+		       "itemHeight": 50
+				}
+      </convert>
+    </widget>
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <!-- Volume -->
+
+  <screen name="Volume_adjust" title="Setup" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="ServiceList.desc" font="FHD; 32" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,155" size="1300,50" transparent="1" />
+    <eLabel backgroundColor="white" position="310,210" size="1300,1" zPosition="-9" foregroundColor="white" />
+    <widget name="ServiceList" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" enableWrapAround="1" backgroundColor="EL_Background" foregroundColor="EL_Foreground" halign="left" position="310,220" size="1300,550" transparent="1" valign="center" />
+    <eLabel backgroundColor="white" position="310,780" size="1300,1" zPosition="-9" foregroundColor="white" />
+    <widget source="press_menu" render="Label" font="FHD; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,790" size="1300,175" transparent="1" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="Change_volume" title="Setup" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="config" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" enableWrapAround="1" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,155" size="1300,800" transparent="1" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="Volume_Config" title="Setup" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="config" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" enableWrapAround="1" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,155" size="1300,600" transparent="1" />
+    <eLabel backgroundColor="white" position="310,765" size="1300,2" zPosition="-9" foregroundColor="white" />
+    <widget source="infotext" render="Label" font="FHD; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="310,775" size="1300,165" transparent="1" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <!-- mySmallChannelSelection -->
+
+  <screen name="mySmallChannelSelection" title="Setup" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BN4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="list" itemHeight="50" serviceItemHeight="50" colorServiceDescription="#a4c400" serviceNumberFont="FHD;38" serviceNameFont="FHD;36" serviceInfoFont="Regular2;32" fieldMargins="15" nonplayableMargins="15" itemsDistances="10" progressBarWidth="90" progressPercentWidth="80" progressbarHeight="14" backgroundColor="EL_Background" colorEventProgressbarBorder="EL_Selection" colorEventProgressbarBorderSelected="EL_Foreground" colorServiceDescriptionSelected="EL_Foreground" foregroundColorServiceNotAvail="EL_Accent2" position="310,155" scrollbarMode="showNever" size="1300,800" transparent="1" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <!-- GraphicalEPG -->
+
+  <screen name="GraphicalEPG" title="Electronic Program Guide" position="0,0" size="1920,1080" backgroundColor="transparent" flags="wfNoBorder">
+    <!-- Back -->
+    <eLabel backgroundColor="EL_Background" position="70,40" size="1780,980" zPosition="-20" />
+    <eLabel backgroundColor="EL_Blue" position="70,120" size="1780,3" zPosition="-9" foregroundColor="white" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" position="90,50" size="1280,58" font="FHD; 40" halign="left" backgroundColor="EL_Background" transparent="1" foregroundColor="white" />
+    <widget name="timeline_text" TimelineAlignment="left" backgroundColor="dark" foregroundColor="EL_Foreground" position="90,135" selectionDisabled="1" size="1740,50" transparent="1" itemHeight="55" font="Regular; 26" zPosition="1" />
+    <widget name="bouquetlist" backgroundColor="dark" foregroundColor="EL_Foreground" position="90,135" selectionDisabled="1" size="1740,50" transparent="1" itemHeight="55" font="Regular; 26" zPosition="2" />
+    <widget name="list" position="90,190" size="1740,760" ServiceFontGraphical="Bold; 30" EntryFontGraphical="Bold; 30" ServiceForegroundColor="EL_Foreground" ServiceForegroundColorNow="EL_Foreground" ServiceBackgroundColorNow="EL_Background" ServiceNamePadding="3" ZapBackgroundColorSelected="#00436143" ZapForegroundColorSelected="EL_Foreground" ZapBackgroundColor="#00669466" ZapForegroundColor="EL_Foreground" enableWrapAround="1" scrollbarMode="showNever" ServiceFont="Regular;28" ServiceBackgroundColor="EL_Background" piconWidth="220" ServiceNameForegroundColor="EL_Foreground" EntryBackgroundColor="dark" EntryBackgroundColorNow="#37732F" EntryBackgroundColorSelected="EL_Selection" EntryBorderColor="darkgrey" EntryFont="Regular;28" EntryForegroundColor="#ffffff" EntryForegroundColorNow="#ffffff" EntryForegroundColorSelected="#ffffff" EventBorderWidth="2" ServiceBackgroundColorSelected="dark" ServiceBorderColor="darkgrey" ServiceBorderWidth="0" ServiceForegroundColorSelected="yellow" transparent="1" />
+    <widget alphatest="blend" name="timeline_now" pixmap="SmartLiteFHD/extensions/timeline-now.png" position="0,185" size="17,765" zPosition="2" />
+    <!-- Buttons -->
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/key_menu.png" position="1575,971" size="64,38" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/key_info.png" position="1675,971" size="64,38" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/key_exit.png" position="1775,971" size="64,38" />
+    <!-- Buttons -->
+    <eLabel backgroundColor="EL_Selection" foregroundColor="white" name="" position="70,960" size="1780,1" zPosition="-17" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="80,970" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="375,970" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/yellow.png" position="670,970" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/blue.png" position="965,970" size="40,40" />
+    <widget name="key_red" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" halign="left" position="125,970" size="250,40" transparent="1" zPosition="1" />
+    <widget name="key_green" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" halign="left" position="420,970" size="250,40" transparent="1" zPosition="1" />
+    <widget name="key_yellow" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" halign="left" position="715,970" size="250,40" transparent="1" zPosition="1" />
+    <widget name="key_blue" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" halign="left" position="1010,970" size="250,40" transparent="1" zPosition="1" />
+    <!-- Clock -->
+    <eLabel backgroundColor="white" position="1707,57" size="1,50" transparent="0" zPosition="-1" />
+    <widget backgroundColor="EL_Background" font="Bold; 50" halign="left" position="1714,40" render="Label" size="142,80" source="global.CurrentTime" transparent="1" valign="center">
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget backgroundColor="EL_Background" font="Bold; 23" foregroundColor="EL_Blue" halign="right" position="1554,80" render="Label" size="145,30" source="global.CurrentTime" transparent="1">
+      <convert type="ClockToText">Format:%e. %b</convert>
+    </widget>
+    <widget backgroundColor="EL_Background" font="Bold; 23" foregroundColor="EL_Blue" halign="right" position="1554,52" render="Label" size="145,30" source="global.CurrentTime" transparent="1">
+      <convert type="ClockToText">Format:%A</convert>
+    </widget>
+  </screen>
+
+
+  <screen name="GraphicalEPGPIG" title="" position="0,0" size="1920,1080" backgroundColor="transparent" flags="wfNoBorder">
+    <!-- Back -->
+    <eLabel backgroundColor="EL_Background" position="70,40" size="1780,980" zPosition="-20" />
+    <eLabel backgroundColor="EL_Selection" position="70,105" size="1780,1" zPosition="-9" foregroundColor="white" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" position="190,45" size="1200,55" font="Bold; 40" halign="left" backgroundColor="EL_Background2" transparent="1" />
+    <widget name="timeline_text" itemHeight="55" font="Regular; 26" TimelineAlignment="left" selectionDisabled="1" backgroundColor="dark" foregroundColor="EL_Foreground" position="center,435" size="1740,45" transparent="1" zPosition="1" />
+    <widget name="bouquetlist" itemHeight="60" font="Boldr; 40" backgroundColor="EL_Background2" foregroundColor="EL_Foreground" position="190,45" size="1200,55" transparent="1" zPosition="0" />
+    <widget name="list" position="center,485" size="1740,468" ServiceFontGraphical="Bold; 30" EntryFontGraphical="Bold; 30" ServiceForegroundColor="EL_Foreground" ServiceForegroundColorNow="EL_Foreground" ServiceBackgroundColorNow="EL_Background" ServiceNamePadding="3" ZapBackgroundColorSelected="#00436143" ZapForegroundColorSelected="EL_Foreground" ZapBackgroundColor="#00669466" ZapForegroundColor="EL_Foreground" enableWrapAround="1" scrollbarMode="showNever" ServiceFont="Regular;28" ServiceBackgroundColor="EL_Background" piconWidth="220" ServiceNameForegroundColor="EL_Foreground" EntryBackgroundColor="dark" EntryBackgroundColorNow="#37732F" EntryBackgroundColorSelected="EL_Selection" EntryBorderColor="darkgrey" EntryFont="Regular;28" EntryForegroundColor="#ffffff" EntryForegroundColorNow="#ffffff" EntryForegroundColorSelected="#ffffff" EventBorderWidth="2" ServiceBackgroundColorSelected="dark" ServiceBorderColor="darkgrey" ServiceBorderWidth="0" ServiceForegroundColorSelected="yellow" transparent="1" />
+    <widget alphatest="blend" name="timeline_now" pixmap="SmartLiteFHD/extensions/timeline-now.png" position="0,485" size="17,468" zPosition="2" />
+    <!-- Widget 2 -->
+    <eLabel name="" position="1336,135" size="499,285" zPosition="-5" backgroundColor="white" />
+    <widget source="session.VideoPicture" render="Pig" position="1338,137" size="495,281" zPosition="3" backgroundColor="transparent" transparent="0" />
+    <widget backgroundColor="EL_Background" font="Bold; 30" foregroundColor="EL_Foreground" position="90,130" render="Label" size="1200,45" source="Event" transparent="1">
+      <convert type="EventName">Name</convert>
+    </widget>
+    <widget backgroundColor="EL_Background2" font="Bold; 28" halign="left" position="90,180" render="Label" size="85,35" source="Event" transparent="1">
+      <convert type="EventTime">StartTime</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget backgroundColor="EL_Background2" font="Bold; 28" halign="right" position="1205,180" render="Label" size="85,35" source="Event" transparent="1">
+      <convert type="EventTime">EndTime</convert>
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget backgroundColor="EL_PreBlack2" borderWidth="0" pixmap="SmartLiteFHD/colors/00A4C400.png" position="180,198" render="Progress" size="1015,5" source="session.Event_Now" transparent="1" zPosition="1">
+      <convert type="EventTime">Progress</convert>
+    </widget>
+    <eLabel backgroundColor="EL_Accent1" foregroundColor="EL_Accent1" position="180,200" size="1015,1" />
+    <widget backgroundColor="EL_Background" font="Regular; 28" halign="left" position="90,225" options="movetype=running,startpoint=0,direction=top,steptime=100,startdelay=4000,wrap,always=0" render="EL_RunningText" size="1200,205" source="Event" transparent="1" valign="top">
+      <convert type="EventName">FullDescription</convert>
+    </widget>
+    <!-- Buttons -->
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/left.png" position="80,60" size="36,36" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/right.png" position="150,60" size="36,36" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/key_menu.png" position="1575,971" size="64,38" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/key_info.png" position="1675,971" size="64,38" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/key_exit.png" position="1775,971" size="64,38" />
+    <!-- Buttons -->
+    <eLabel backgroundColor="EL_Selection" foregroundColor="white" name="" position="70,960" size="1780,1" zPosition="-17" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="80,970" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="375,970" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/yellow.png" position="670,970" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/blue.png" position="965,970" size="40,40" />
+    <widget name="key_red" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" halign="left" position="125,970" size="250,40" transparent="1" zPosition="1" />
+    <widget name="key_green" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" halign="left" position="420,970" size="250,40" transparent="1" zPosition="1" />
+    <widget name="key_yellow" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" halign="left" position="715,970" size="250,40" transparent="1" zPosition="1" />
+    <widget name="key_blue" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" halign="left" position="1010,970" size="250,40" transparent="1" zPosition="1" />
+    <!-- Clock -->
+    <widget backgroundColor="EL_Background3" font="Bold; 52" halign="left" position="1700,33" render="Label" size="169,80" source="global.CurrentTime" transparent="1" valign="center" foregroundColor="white">
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget backgroundColor="EL_Background3" font="Bold; 27" foregroundColor="white" halign="right" position="1405,54" render="Label" size="285,40" source="global.CurrentTime" transparent="1">
+      <convert type="ClockToText">Format:%A, %e. %b</convert>
+    </widget>
+  </screen>
+
+
+  <screen name="GraphicalInfoBarEPG" title="InfoBar" backgroundColor="transparent" flags="wfNoBorder" position="0,0" size="1920,1080">
+    <!-- Clock -->
+    <eLabel backgroundColor="EL_Background" position="1687,73" size="150,68" transparent="0" zPosition="-12" />
+    <eLabel backgroundColor="dark" position="1530,73" size="157,68" transparent="0" zPosition="-12" foregroundColor="white" />
+    <widget backgroundColor="EL_Background" font="Bold; 50" halign="left" position="1694,65" render="Label" size="142,80" source="global.CurrentTime" transparent="1" valign="center">
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget backgroundColor="EL_Background" font="Bold; 23" foregroundColor="white" halign="right" position="1534,106" render="Label" size="145,30" source="global.CurrentTime" transparent="1">
+      <convert type="ClockToText">Format:%e. %b</convert>
+    </widget>
+    <widget backgroundColor="EL_Background" font="Bold; 23" foregroundColor="white" halign="right" position="1534,78" render="Label" size="145,30" source="global.CurrentTime" transparent="1">
+      <convert type="ClockToText">Format:%A</convert>
+    </widget>
+    <!-- Background -->
+    <eLabel backgroundColor="EL_Background" name="InfoBar" position="center,705" size="1760,345" zPosition="-20" />
+    <eLabel backgroundColor="white" name="" position="center,705" size="1760,2" zPosition="-11" />
+    <eLabel backgroundColor="white" name="" position="80,705" size="2,347" zPosition="-11" />
+    <eLabel backgroundColor="white" name="" position="center,1050" size="1760,2" zPosition="-11" />
+    <eLabel backgroundColor="white" name="" position="1840,705" size="2,347" zPosition="-11" />
+    <!-- Widget -->
+    <widget source="Service" render="Label" position="100,712" size="1720,50" font="Bold; 34" noWrap="1" backgroundColor="EL_Background" foregroundColor="EL_Foreground" transparent="1" halign="left" valign="top">
+      <convert type="ServiceName">Name</convert>
+    </widget>
+    <widget name="timeline_text" font="Regular; 26" itemHeight="45" borderColor="orange" borderWidth="1" TimelineAlignment="left" backgroundColor="EL_Background" foregroundColor="orange" halign="left" position="center,765" size="1720,45" transparent="1" zPosition="1" />
+    <widget name="bouquetlist" itemHeight="45" scrollbarMode="showNever" borderColor="foreground" borderWidth="1" backgroundColor="EL_Background" foregroundColor="EL_Foreground" backgroundColorSelected="EL_Background" foregroundColorSelected="EL_Foreground" position="center,765" size="1720,45" zPosition="0" transparent="1" />
+    <widget name="lab1" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="center,815" size="1720,180" halign="center" valign="center" zPosition="20" transparent="1" />
+    <widget name="list" backgroundColor="OE_Background" foregroundColor="EL_Foreground" scrollbarMode="showNever" EntryFontWrap="no" position="center,815" size="1720,180" zPosition="1" transparent="1" />
+    <!-- Buttons -->
+    <eLabel backgroundColor="EL_Selection" foregroundColor="white" name="" position="center,998" size="1760,1" zPosition="-19" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/key_menu.png" position="100,1006" size="64,38" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="190,1005" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="545,1005" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/yellow.png" position="900,1005" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/blue.png" position="1255,1005" size="40,40" />
+    <widget backgroundColor="EL_Background" font="Regular2; 28" halign="left" name="key_red" position="235,1005" size="300,40" transparent="1" zPosition="1" foregroundColor="white" />
+    <widget backgroundColor="EL_Background" font="Regular2; 28" halign="left" name="key_green" position="590,1005" size="300,40" transparent="1" zPosition="1" foregroundColor="white" />
+    <widget backgroundColor="EL_Background" font="Regular2; 28" halign="left" name="key_yellow" position="945,1005" size="300,40" transparent="1" zPosition="1" foregroundColor="white" />
+    <widget backgroundColor="EL_Background" font="Regular2; 28" halign="left" name="key_blue" position="1305,1005" size="300,40" transparent="1" zPosition="1" foregroundColor="white" />
+  </screen>
+
+
+  <!-- ButtonSetup -->
+
+  <screen name="ButtonSetup" title="Setup" backgroundColor="transparent" flags="wfNoBorder" position="0,0" size="1920,1080">
+    <panel name="Backg" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="list" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" enableWrapAround="1" backgroundColor="EL_Background" position="310,155" size="640,850" halign="left" transparent="1" />
+    <eLabel backgroundColor="blue" position="960,155" size="3,850" zPosition="-1" foregroundColor="white" />
+    <eLabel name="" text="Choosen Event :" font="FHD; 32" backgroundColor="EL_Background" position="975,155" size="640,50" halign="left" transparent="1" />
+    <widget name="choosen" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" enableWrapAround="1" backgroundColor="EL_Background" position="975,210" size="640,400" halign="left" transparent="1" foregroundColor="white" />
+    <eLabel backgroundColor="white" position="975,640" size="640,2" zPosition="-1" foregroundColor="white" />
+    <widget name="description" font="FHD; 30" backgroundColor="EL_Background" position="975,655" size="640,350" halign="left" transparent="1" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="ButtonSetupSelect" title="Setup" backgroundColor="transparent" flags="wfNoBorder" position="0,center" size="1920,1080" transparent="0">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="list" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" enableWrapAround="1" backgroundColor="EL_Background" position="310,155" size="640,800" halign="left" transparent="1" />
+    <eLabel backgroundColor="blue" position="960,155" size="3,800" zPosition="-1" foregroundColor="white" />
+    <eLabel name="" text="Choosen Event :" font="FHD; 32" backgroundColor="EL_Background" position="975,155" size="640,50" halign="left" transparent="1" />
+    <widget name="choosen" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" enableWrapAround="1" backgroundColor="EL_Background" position="975,210" size="640,350" halign="left" transparent="1" foregroundColor="white" />
+    <eLabel backgroundColor="white" position="975,590" size="640,2" zPosition="-1" foregroundColor="white" />
+    <widget name="description" font="FHD; 30" backgroundColor="EL_Background" position="975,605" size="640,350" halign="left" transparent="1" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <!-- Programmlisten_Updater -->
+
+  <screen name="Programmlisten_Updater" title="Programmlisten_Updater von DXAndy" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS3" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="MenuListSetting" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" enableWrapAround="1" backgroundColor="EL_Background" position="310,155" size="1300,650" transparent="1" foregroundColor="white" />
+    <eLabel backgroundColor="white" position="310,815" size="1300,1" zPosition="-9" foregroundColor="white" />
+    <widget name="description" position="310,820" size="1300,150" font="FHD; 30" backgroundColor="EL_Background" transparent="1" halign="center" foregroundColor="white" />
+    <eLabel text="=" backgroundColor="EL_Background" font="Regular; 28" halign="center" position="1270,987" size="40,40" transparent="1" zPosition="1" />
+    <widget name="update" backgroundColor="EL_Background" font="Regular; 28" halign="left" valign="center" position="1315,985" size="265,40" transparent="1" zPosition="1" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/key_menu.png" position="1585,986" size="64,38" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="PU_Restore" title="Programmlisten_Updater von DXAndy" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="ListSetting" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" backgroundColor="EL_Background" position="310,155" size="1300,800" transparent="1" foregroundColor="white" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="PU_History" title="Programmlisten_Updater von DXAndy" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="History" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" backgroundColor="EL_Background" position="310,155" size="1300,800" transparent="1" foregroundColor="white" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <!-- EPGRefreshService -->
+
+ 
+  <screen name="EPGRefreshServiceEditor" title="Edit Services to refresh" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="config" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" enableWrapAround="1" backgroundColor="EL_Background" position="310,155" size="1300,800" transparent="1" foregroundColor="white" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="EPGRefreshConfiguration" title="Configure EPGRefresh" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="config" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" enableWrapAround="1" backgroundColor="EL_Background" position="310,155" size="1300,650" transparent="1" foregroundColor="white" />
+    <eLabel backgroundColor="white" position="310,810" size="1300,1" zPosition="-9" foregroundColor="white" />
+    <widget source="help" render="Label" font="FHD; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" halign="left" position="310,820" size="1300,145" transparent="1" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+
+  <screen name="BufferIndicator" title="Channel" backgroundColor="transparent" flags="wfNoBorder" position="48,53" size="280,54" zPosition="8">
+    <eLabel backgroundColor="EL_Background" name="" position="2,2" size="276,50" zPosition="-10" />
+    <eLabel backgroundColor="white" position="0,0" size="280,54" zPosition="-25" foregroundColor="white" />
+    <widget name="status" backgroundColor="EL_Background" font="Bold; 30" foregroundColor="EL_Foreground" halign="center" position="2,5" size="276,45" transparent="1" valign="center" />
+  </screen>
+
+
+  <screen name="WOLSetup" title="" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="BS4" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="config" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" enableWrapAround="1" backgroundColor="EL_Background" position="310,155" size="1300,750" transparent="1" foregroundColor="white" />
+    <eLabel backgroundColor="white" position="310,915" size="1300,1" zPosition="-9" foregroundColor="white" />
+    <widget name="introduction" font="FHD; 30" backgroundColor="EL_Background" foregroundColor="EL_Foreground" halign="left" position="310,920" size="1300,45" transparent="1" />
+    <!-- Clock -->
+    <panel name="Clock" />
+  </screen>
+
+    <!-- dBackup -->
+    <!-- dBackup -->
+  <screen name="dBackup" title="Flashing" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <eLabel backgroundColor="EL_Background" position="center,center" size="1400,240" zPosition="-21" />
+    <eLabel backgroundColor="Red" position="center,500" size="1400,3" zPosition="-9" foregroundColor="white" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="280,430" size="1200,58" transparent="1" />
+    <widget name="logo" position="1501,430" size="150,60" transparent="1" alphatest="blend" />
+    <widget name="slider" backgroundColor="EL_Background" borderColor="grey" borderWidth="2" foregroundColor="blue" position="281,600" size="1360,15" transparent="1" />
+    <!-- Buttons -->
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/key_menu.png" position="1585,548" size="64,38" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/key_info.png" position="1520,548" size="64,38" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="280,545" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="580,545" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/yellow.png" position="880,545" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/blue.png" position="1180,545" size="40,40" />
+    <widget name="buttonred" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="325,545" size="250,40" transparent="1" zPosition="1" />
+    <widget name="buttongreen" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="625,545" size="250,40" transparent="1" zPosition="1" />
+    <widget name="buttonyellow" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="925,545" size="250,40" transparent="1" zPosition="1" />
+    <widget name="buttonblue" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="1225,545" size="250,40" transparent="1" zPosition="1" />
+  </screen>
+
+  <screen name="dBackupChecking" title="choose NAND Flash Check" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="Clock" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="menu" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" enableWrapAround="1" backgroundColor="EL_Background" foregroundColor="white" position="center,155" size="1300,700" transparent="1" zPosition="1" halign="center" />
+    <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="630,985" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/yellow.png" position="950,985" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/blue.png" position="1270,985" size="40,40" />
+    <widget name="buttonred" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
+    <widget name="buttongreen" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="675,985" size="270,40" transparent="1" zPosition="1" />
+    <widget name="buttonyellow" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="995,985" size="270,40" transparent="1" zPosition="1" />
+    <widget name="buttonblue" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="1315,985" size="270,40" transparent="1" zPosition="1" />
+  </screen>
+
+  <screen name="dBackupConfiguration" title="choose NAND Flash Check" backgroundColor="transparent" flags="wfNoBorder" position="center,center" size="1920,1080">
+    <panel name="Backg" />
+    <panel name="Clock" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1030,58" transparent="1" />
+    <widget name="config" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" enableWrapAround="1" backgroundColor="EL_Background" foregroundColor="white" position="center,155" size="1300,700" transparent="1" zPosition="1" halign="center" />
+    <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="630,985" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/yellow.png" position="950,985" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/blue.png" position="1270,985" size="40,40" />
+    <widget name="buttonred" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
+    <widget name="buttongreen" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="675,985" size="270,40" transparent="1" zPosition="1" />
+    <widget name="buttonyellow" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="995,985" size="270,40" transparent="1" zPosition="1" />
+    <widget name="buttonblue" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="1315,985" size="270,40" transparent="1" zPosition="1" />
+  </screen>
+
+  <screen name="dBackupAbout" title="About dBackup" backgroundColor="transparent" flags="wfNoBorder" position="0,0" size="1920,1080" transparent="0">
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/menu/info.png" position="275,125" size="350,350" />
+    <!-- Backg -->
+    <eLabel backgroundColor="EL_Background" position="750,100" size="1000,830" zPosition="-21" />
+    <eLabel backgroundColor="EL_New" position="200,100" size="500,550" zPosition="-50" foregroundColor="white" />
+    <eLabel backgroundColor="EL_New" position="200,679" size="500,100" zPosition="-50" foregroundColor="white" />
+    <!-- Widget -->
+    <widget source="Title" render="Label" font="FHD; 45" backgroundColor="EL_Background" foregroundColor="white" position="210,465" size="480,175" valign="center" zPosition="3" halign="center" transparent="1" />
+    <widget name="aboutdbackup" font="FHD; 30" backgroundColor="EL_Background" foregroundColor="blueCH" position="760,130" size="980,50" transparent="1" valign="top" zPosition="3" halign="center" />
+    <widget name="freefilesystem" font="FHD; 34" backgroundColor="EL_Background" foregroundColor="white" position="780,280" size="470,350" valign="center" halign="center" transparent="1" />
+    <widget name="freememory" font="FHD; 34" backgroundColor="EL_Background" foregroundColor="white" position="1249,280" size="470,350" valign="center" halign="center" transparent="1" />
+    <!-- Buttons-->
+    <eLabel backgroundColor="blue" position="750,865" size="1000,1" zPosition="5" foregroundColor="white" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="772,880" size="40,40" />
+    <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="1185,880" size="40,40" />
+    <widget backgroundColor="EL_Background" font="Regular2; 28" halign="left" name="buttonred" position="815,880" size="370,40" transparent="1" zPosition="1" />
+    <widget backgroundColor="EL_Background" font="Regular2; 28" halign="left" name="buttongreen" position="1230,880" size="370,40" transparent="1" zPosition="1" />
+    <!-- Weather -->
+    <eLabel backgroundColor="EL_New" position="200,795" size="500,135" zPosition="-50" foregroundColor="white" />
+    <widget backgroundColor="background" font="FHD; 40" render="Label" position="430,862" size="120,55" source="session.MSNWeather" transparent="1" zPosition="8" halign="right" foregroundColor="white">
+      <convert type="MSNWeather">temperature_current</convert>
+    </widget>
+    <widget backgroundColor="background" font="FHD; 28" render="Label" position="210,871" size="220,45" source="session.MSNWeather" zPosition="8" halign="right" transparent="1" foregroundColor="EL_Blue">
+      <convert type="MSNWeather">temperature_heigh_low,day2</convert>
+    </widget>
+    <widget backgroundColor="background" font="FHD; 32" render="Label" position="210,810" size="340,50" source="session.MSNWeather" zPosition="3" halign="right" transparent="1" foregroundColor="white">
+      <convert type="MSNWeather">city</convert>
+    </widget>
+    <eLabel backgroundColor="blue" position="210,860" size="340,2" zPosition="-9" foregroundColor="white" />
+    <widget alphatest="blend" render="MSNWeatherPixmap" position="568,800" size="125,125" source="session.MSNWeather" transparent="1" zPosition="8">
+      <convert type="MSNWeather">weathericon,current,/usr/share/enigma2/SmartLiteFHD/WeatherIcon/,png</convert>
+    </widget>
+    <!-- Clock -->
+    <eLabel backgroundColor="white" position="537,704" size="1,50" transparent="0" zPosition="-1" />
+    <widget backgroundColor="EL_Background" font="Bold; 50" halign="left" position="544,687" render="Label" size="142,80" source="global.CurrentTime" transparent="1" valign="center">
+      <convert type="ClockToText">Format:%H:%M</convert>
+    </widget>
+    <widget backgroundColor="EL_Background" font="Bold; 23" foregroundColor="EL_Blue" halign="right" position="384,727" render="Label" size="145,30" source="global.CurrentTime" transparent="1">
+      <convert type="ClockToText">Format:%e. %b</convert>
+    </widget>
+    <widget backgroundColor="EL_Background" font="Bold; 23" foregroundColor="EL_Blue" halign="right" position="384,699" render="Label" size="145,30" source="global.CurrentTime" transparent="1">
+      <convert type="ClockToText">Format:%A</convert>
+    </widget>
+  </screen>
+
+</skin>

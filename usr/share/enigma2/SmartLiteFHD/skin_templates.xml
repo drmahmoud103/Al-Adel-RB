@@ -1,0 +1,225 @@
+<skin>
+	<!--  Original Skin: SmartLiteFHD by SkinMania  -->
+	<!--  SmartLiteFHD TEMPLATES FILE -->
+	
+    <!-- BACKG /> -->
+    <!-- <panel name="Backg" /> -->
+	<screen name="Backg">
+      <eLabel backgroundColor="EL_Background" position="260,50" size="1400,980" zPosition="-21" />
+      <eLabel backgroundColor="Red" position="260,130" size="1400,3" zPosition="-9" foregroundColor="white" />
+	</screen>
+
+
+    <!-- CLOCK /> -->
+    <!-- <panel name="Clock" /> -->
+	<screen name="Clock">
+      <eLabel backgroundColor="white" position="1497,63" size="1,50" transparent="0" zPosition="-1" />
+      <widget backgroundColor="EL_Background" font="Bold; 50" halign="left" position="1504,47" render="Label" size="142,80" source="global.CurrentTime" transparent="1" valign="center">
+        <convert type="ClockToText">Format:%H:%M</convert>
+      </widget>
+      <widget backgroundColor="EL_Background" font="Bold; 23" foregroundColor="white" halign="right" position="1344,86" render="Label" size="145,30" source="global.CurrentTime" transparent="1">
+        <convert type="ClockToText">Format:%e. %b</convert>
+      </widget>
+      <widget backgroundColor="EL_Background" font="Bold; 23" foregroundColor="white" halign="right" position="1344,58" render="Label" size="145,30" source="global.CurrentTime" transparent="1">
+        <convert type="ClockToText">Format:%A</convert>
+      </widget>
+	</screen>
+
+    <!-- CLOCK 2 /> -->
+    <!-- <panel name="Clock2" /> -->
+	<screen name="Clock2">
+      <eLabel backgroundColor="EL_Background" position="1687,73" size="150,68" transparent="0" zPosition="-12" />
+      <eLabel backgroundColor="blue" position="1530,73" size="157,68" transparent="0" zPosition="-12" foregroundColor="white" />
+      <widget backgroundColor="EL_Background" font="Bold; 50" halign="left" position="1694,65" render="Label" size="142,80" source="global.CurrentTime" transparent="1" valign="center">
+        <convert type="ClockToText">Format:%H:%M</convert>
+      </widget>
+      <widget backgroundColor="EL_Background" font="Bold; 23" foregroundColor="white" halign="right" position="1534,106" render="Label" size="145,30" source="global.CurrentTime" transparent="1">
+        <convert type="ClockToText">Format:%e. %b</convert>
+      </widget>
+      <widget backgroundColor="EL_Background" font="Bold; 23" foregroundColor="white" halign="right" position="1534,78" render="Label" size="145,30" source="global.CurrentTime" transparent="1">
+        <convert type="ClockToText">Format:%A</convert>
+      </widget>
+	</screen>
+
+
+
+    <!-- BUTTONS KEY /> -->
+    <!-- BUTTONS KEY /> -->
+    <!-- BUTTONS KEY /> -->
+    <!-- BUTTONS KEY /> -->
+
+
+
+    <!-- <panel name="BN1" /> -->
+	<screen name="BN1">
+      <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
+      <widget name="key_red" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
+	</screen>
+
+    <!-- <panel name="BN2" /> -->
+	<screen name="BN2">
+      <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="630,985" size="40,40" />
+      <widget name="key_red" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
+      <widget name="key_green" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="675,985" size="270,40" transparent="1" zPosition="1" />
+	</screen>
+
+    <!-- <panel name="BN3" /> -->
+	<screen name="BN3">
+      <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="630,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/yellow.png" position="950,985" size="40,40" />
+      <widget name="key_red" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
+      <widget name="key_green" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="675,985" size="270,40" transparent="1" zPosition="1" />
+      <widget name="key_yellow" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="995,985" size="270,40" transparent="1" zPosition="1" />
+	</screen>
+
+    <!-- <panel name="BN4" /> -->
+	<screen name="BN4">
+      <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="630,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/yellow.png" position="950,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/blue.png" position="1270,985" size="40,40" />
+      <widget name="key_red" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
+      <widget name="key_green" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="675,985" size="270,40" transparent="1" zPosition="1" />
+      <widget name="key_yellow" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="995,985" size="270,40" transparent="1" zPosition="1" />
+      <widget name="key_blue" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="1315,985" size="270,40" transparent="1" zPosition="1" />
+	</screen>
+
+
+    <!-- BUTTONS SOURCE /> -->
+    <!-- BUTTONS SOURCE /> -->
+    <!-- BUTTONS SOURCE /> -->
+    <!-- BUTTONS SOURCE /> -->
+
+
+    <!-- <panel name="BS1" /> -->
+	<screen name="BS1">
+      <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
+      <widget source="key_red" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
+	</screen>
+
+    <!-- <panel name="BS2" /> -->
+	<screen name="BS2">
+      <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="630,985" size="40,40" />
+      <widget source="key_red" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
+      <widget source="key_green" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="675,985" size="270,40" transparent="1" zPosition="1" />
+	</screen>
+
+    <!-- <panel name="BS3" /> -->
+	<screen name="BS3">
+      <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="630,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/yellow.png" position="950,985" size="40,40" />
+      <widget source="key_red" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
+      <widget source="key_green" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="675,985" size="270,40" transparent="1" zPosition="1" />
+      <widget source="key_yellow" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="995,985" size="270,40" transparent="1" zPosition="1" />
+	</screen>
+
+    <!-- <panel name="BS4" /> -->
+	<screen name="BS4">
+      <eLabel backgroundColor="blue" foregroundColor="EL_Background" name="" position="260,978" size="1400,1" zPosition="-10" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="310,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="630,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/yellow.png" position="950,985" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/blue.png" position="1270,985" size="40,40" />
+      <widget source="key_red" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="355,985" size="270,40" transparent="1" zPosition="1" />
+      <widget source="key_green" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="675,985" size="270,40" transparent="1" zPosition="1" />
+      <widget source="key_yellow" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="995,985" size="270,40" transparent="1" zPosition="1" />
+      <widget source="key_blue" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" valign="center" halign="left" position="1315,985" size="270,40" transparent="1" zPosition="1" />
+	</screen>
+
+
+
+    <!-- WIZARD /> -->
+    <!-- WIZARD /> -->
+    <!-- WIZARD /> -->
+    <!-- WIZARD /> -->
+
+
+    <!-- <panel name="Wizard" /> -->
+	<screen name="Wizard">
+      <!-- Backg -->
+      <eLabel backgroundColor="EL_Background" position="100,center" size="1420,900" zPosition="-20" />
+      <eLabel backgroundColor="EL_New" position="1560,center" size="170,560" zPosition="-50" foregroundColor="white" />
+      <eLabel backgroundColor="Red" position="100,170" size="1420,3" zPosition="-9" foregroundColor="white" />
+      <!-- Widget -->
+      <widget source="Title" render="Label" position="130,100" size="1090,58" font="FHD; 42" backgroundColor="EL_Background" transparent="1" halign="left" />
+      <widget name="text" font="FHD; 32" halign="left" valign="top" backgroundColor="EL_Background" position="130,190" size="1360,300" transparent="1" />
+      <eLabel backgroundColor="white" position="130,504" size="1360,2" zPosition="-9" foregroundColor="white" />
+      <widget source="list" render="Listbox" backgroundColor="EL_Background" foregroundColor="EL_Foreground" position="130,520" scrollbarMode="showOnDemand" size="1360,400" transparent="1" zPosition="9">
+        <convert type="TemplatedMultiContent">
+                {"template":[ MultiContentEntryText(pos=(20,0),size=(1300,42),flags=RT_HALIGN_LEFT,text=0) ],
+                "fonts":[gFont("FHD",32) ],"itemHeight":50}
+        </convert>
+      </widget>
+      <widget name="config" position="130,520" size="1360,400" font="FHD; 32" itemHeight="50" foregroundColor="EL_Foreground" backgroundColor="EL_Background" transparent="1" enableWrapAround="1" scrollbarMode="showOnDemand" zPosition="10" />
+      <widget name="HelpWindow" position="125,600" size="1,1" zPosition="10" />
+      <widget name="rc" pixmaps="skin_default/rc.png,skin_default/rcold.png" position="1580,center" size="130,505" alphatest="blend" transparent="1" zPosition="1" />
+      <widget name="arrowdown" pixmap="skin_default/arrowdown.png" position="-100,-100" size="37,70" alphatest="blend" zPosition="11" />
+      <widget name="arrowdown2" pixmap="skin_default/arrowdown.png" position="-100,-100" size="37,70" alphatest="blend" zPosition="11" />
+      <widget name="arrowup" pixmap="skin_default/arrowup.png" position="-100,-100" size="37,70" alphatest="blend" zPosition="11" />
+      <widget name="arrowup2" pixmap="skin_default/arrowup.png" position="-100,-100" size="37,70" alphatest="blend" zPosition="11" />
+      <!-- other -->
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/openeight.png" position="1290,939" size="202,45" />
+      <!-- Buttons -->
+      <eLabel backgroundColor="blue" foregroundColor="white" name="" position="100,930" size="1420,1" zPosition="-10" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="130,940" size="40,40" />
+      <widget name="languagetext" render="Label" font="Regular2; 28" backgroundColor="EL_Background" foregroundColor="white" halign="left" position="175,940" size="350,40" transparent="1" zPosition="1" />
+      <!-- Clock -->
+      <eLabel backgroundColor="white" position="1372,103" size="1,50" transparent="0" zPosition="-1" />
+      <widget backgroundColor="EL_Background" font="Bold; 50" halign="left" position="1379,86" render="Label" size="142,80" source="global.CurrentTime" transparent="1" valign="center">
+        <convert type="ClockToText">Format:%H:%M</convert>
+      </widget>
+      <widget backgroundColor="EL_Background" font="Bold; 23" foregroundColor="EL_Blue" halign="right" position="1219,126" render="Label" size="145,30" source="global.CurrentTime" transparent="1">
+        <convert type="ClockToText">Format:%e. %b</convert>
+      </widget>
+      <widget backgroundColor="EL_Background" font="Bold; 23" foregroundColor="EL_Blue" halign="right" position="1219,98" render="Label" size="145,30" source="global.CurrentTime" transparent="1">
+        <convert type="ClockToText">Format:%A</convert>
+      </widget>
+	</screen>
+
+
+
+    <!-- COOL TV /> -->
+    <!-- COOL TV /> -->
+    <!-- COOL TV /> -->
+    <!-- COOL TV /> -->
+
+
+    <!-- <panel name="clock_buttons_icons" /> -->
+	<screen name="clock_buttons_icons">
+      <eLabel backgroundColor="blue" foregroundColor="white" name="" position="70,960" size="1780,1" zPosition="-18" />
+	  <ePixmap alphatest="blend" name="new ePixmap" pixmap="SmartLiteFHD/buttons/key_menu.png" position="1770,971" size="64,38" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/red.png" position="90,970" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/green.png" position="400,970" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/yellow.png" position="710,970" size="40,40" />
+      <ePixmap alphatest="blend" pixmap="SmartLiteFHD/buttons/blue.png" position="1020,970" size="40,40" />
+      <widget backgroundColor="EL_Background" font="Regular; 28" halign="left" position="140,970" size="255,40" name="key_red" transparent="1" zPosition="1" />
+      <widget backgroundColor="EL_Background" font="Regular; 28" halign="left" position="450,970" size="255,40" name="key_green" transparent="1" zPosition="1" />
+      <widget backgroundColor="EL_Background" font="Regular; 28" halign="left" position="760,970" size="255,40" name="key_yellow" transparent="1" zPosition="1" />
+      <widget backgroundColor="EL_Background" font="Regular; 28" halign="left" position="1070,970" size="285,40" name="key_blue" transparent="1" zPosition="1" />
+      <!-- Clock -->
+      <eLabel backgroundColor="white" position="1707,53" size="1,50" transparent="0" zPosition="-1" />
+      <widget backgroundColor="EL_Background" font="Bold; 50" halign="left" position="1714,36" render="Label" size="142,80" source="global.CurrentTime" transparent="1" valign="center">
+        <convert type="ClockToText">Format:%H:%M</convert>
+      </widget>
+      <widget backgroundColor="EL_Background" font="Bold; 23" foregroundColor="EL_Blue" halign="right" position="1554,76" render="Label" size="145,30" source="global.CurrentTime" transparent="1">
+        <convert type="ClockToText">Format:%e. %b</convert>
+      </widget>
+      <widget backgroundColor="EL_Background" font="Bold; 23" foregroundColor="EL_Blue" halign="right" position="1554,48" render="Label" size="145,30" source="global.CurrentTime" transparent="1">
+        <convert type="ClockToText">Format:%A</convert>
+      </widget>
+	</screen>
+	
+
+
+</skin>
