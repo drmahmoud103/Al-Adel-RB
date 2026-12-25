@@ -12,7 +12,7 @@ try:
 except Exception:
     InfoBar = None
 
-DOUBLE_INFO_WINDOW = 0.48
+DOUBLE_INFO_WINDOW = 5.0
 _last_info_ts = 0.0
 _patched_infobars = set()
 
@@ -25,12 +25,9 @@ class SL_LiveSignalScreen(Screen):
         self.skinName = "SL_LiveSignal"
         self["session.CurrentService"] = CurrentService(session.nav)
         self["actions"] = ActionMap(
-            ["OkCancelActions", "InfobarShowHideActions", "InfoActions"],
+            ["OkCancelActions"],
             {
                 "cancel": self.close,
-                "ok": self.close,
-                "toggleShow": self.close,
-                "showEventInfo": self.close,
             },
             -2,
         )
@@ -66,22 +63,24 @@ def _open_live_signal(infobar_instance):
         pass
 
 
-def _wrap_infobar_action(infobar_instance, attr_name):
+def _wrap_infobar_info_action(infobar_instance, attr_name):
     orig = getattr(infobar_instance, attr_name, None)
-    if not callable(orig) or getattr(orig, "_sl_double_info_wrapped", False):
+    if not callable(orig) or getattr(orig, "_sl_info_pair_wrapped", False):
         return
 
     def wrapped(*args, **kwargs):
         global _last_info_ts
         now = time.time()
-        if (now - _last_info_ts) <= DOUBLE_INFO_WINDOW:
-            _last_info_ts = 0.0
-            _open_live_signal(infobar_instance)
-            return
-        _last_info_ts = now
-        return orig(*args, **kwargs)
+        # ضغطة أولى: تمرر مباشرة إلى الدالة الأصلية لفتح/إظهار InfoBar السفلي دون تأخير
+        if _last_info_ts <= 0.0 or (now - _last_info_ts) > DOUBLE_INFO_WINDOW:
+            _last_info_ts = now
+            return orig(*args, **kwargs)
+        # ضغطة ثانية خلال 5 ثوانٍ: تفتح Al-Adel Signal Pro
+        _last_info_ts = 0.0
+        _open_live_signal(infobar_instance)
+        return None
 
-    wrapped._sl_double_info_wrapped = True
+    wrapped._sl_info_pair_wrapped = True
     setattr(infobar_instance, attr_name, wrapped)
 
 
@@ -92,9 +91,9 @@ def _install_infobar_hook(infobar_instance):
     if key in _patched_infobars:
         return
     _patched_infobars.add(key)
-    for name in ("showEventInfo", "toggleShow", "openEventView"):
+    for name in ("showEventInfo", "openEventView"):
         if hasattr(infobar_instance, name):
-            _wrap_infobar_action(infobar_instance, name)
+            _wrap_infobar_info_action(infobar_instance, name)
 
 
 def _on_session_start(reason, **kwargs):

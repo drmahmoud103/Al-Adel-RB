@@ -6272,7 +6272,7 @@ self.instance.move(ePoint(orgpos.x() + (orgwidth - newwidth)/2, orgpos.y()))
     <eLabel position="0,0" size="4,720" backgroundColor="EL_Background2" zPosition="2" />
     <eLabel position="1196,0" size="4,720" backgroundColor="EL_Background2" zPosition="2" />
 
-    <eLabel position="28,18" size="820,44" text="SmartLiteFHD  •  Live Signal Indicator" font="Bold;30" foregroundColor="blueCH" backgroundColor="EL_Background" transparent="1" zPosition="3" />
+    <eLabel position="28,18" size="820,44" text="Al-Adel Signal Pro" font="Bold;30" foregroundColor="blueCH" backgroundColor="EL_Background" transparent="1" zPosition="3" />
     <widget source="session.CurrentService" render="Label" position="860,20" size="312,40" font="Bold;26" foregroundColor="EL_Green" backgroundColor="EL_Background" halign="right" valign="center" transparent="1" zPosition="3">
       <convert type="SL_LiveSignal">LockText</convert>
     </widget>
@@ -6322,6 +6322,6 @@ self.instance.move(ePoint(orgpos.x() + (orgwidth - newwidth)/2, orgpos.y()))
     </widget>
 
     <eLabel position="28,656" size="1144,2" backgroundColor="EL_Background2" zPosition="2" />
-    <eLabel position="28,668" size="1144,36" text="Press INFO twice on InfoBar to open  •  Press OK or EXIT to close" font="Regular;21" foregroundColor="darkgrey" backgroundColor="EL_Background" halign="center" transparent="1" zPosition="3" />
+    <eLabel position="28,668" size="1144,36" text="1x INFO: InfoBar  •  2x INFO (within 5s): Al-Adel Signal Pro  •  EXIT: Close" font="Regular;21" foregroundColor="darkgrey" backgroundColor="EL_Background" halign="center" transparent="1" zPosition="3" />
   </screen>
 </skin>
