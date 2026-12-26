@@ -1260,7 +1260,7 @@
     <panel name="BS2" />
     <!-- Widget -->
     <widget source="Title" render="Label" font="FHD; 42" backgroundColor="EL_Background" foregroundColor="white" position="310,60" size="1000,58" transparent="1" />
-    <widget name="list" itemHeight="50" font="FHD; 32" scrollbarMode="showOnDemand" enableWrapAround="1" backgroundColor="EL_Background" foregroundColor="white" position="310,155" size="1300,800" transparent="1" />
+    <widget name="list" position="480,360" size="952,340" font="Regular;32" backgroundColor="EL_Background" foregroundColor="white" selectionDisabled="1" transparent="1" zPosition="4" />
   </screen>
   <screen backgroundColor="transparent" flags="wfNoBorder" name="AutoTimerFilterEditor" position="center,center" size="1920,1080" title="AutoTimerFilterEditor">
     <panel name="Backg" />
