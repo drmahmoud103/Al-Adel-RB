@@ -6322,6 +6322,6 @@ self.instance.move(ePoint(orgpos.x() + (orgwidth - newwidth)/2, orgpos.y()))
     </widget>
 
     <eLabel position="28,656" size="1144,2" backgroundColor="EL_Background2" zPosition="2" />
-    <eLabel position="28,668" size="1144,36" text="1x INFO: InfoBar  •  2x INFO (within 5s): Al-Adel Signal Pro  •  EXIT: Close" font="Regular;21" foregroundColor="darkgrey" backgroundColor="EL_Background" halign="center" transparent="1" zPosition="3" />
+    <eLabel position="28,668" size="1144,36" text="1x INFO: InfoBar  •  2x INFO (within 700ms): Al-Adel Signal Pro  •  EXIT: Close" font="Regular;21" foregroundColor="darkgrey" backgroundColor="EL_Background" halign="center" transparent="1" zPosition="3" />
   </screen>
 </skin>
