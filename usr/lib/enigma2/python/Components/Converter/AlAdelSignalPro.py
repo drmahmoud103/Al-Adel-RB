@@ -6,7 +6,7 @@ from Components.Element import cached
 from enigma import eServiceCenter, iPlayableService, iPlayableServicePtr, eTimer
 
 
-class AlAdelSignalPro(Converter, object):
+class AlAdelSignalPro(Converter):
     SNR_PCT = 0
     SNR_DB = 1
     AGC_PCT = 2
@@ -21,7 +21,7 @@ class AlAdelSignalPro(Converter, object):
 
     def __init__(self, type):
         Converter.__init__(self, type)
-        t = type.strip()
+        t = (type or "").strip()
         mapping = {
             "SnrPct": self.SNR_PCT,
             "SnrDb": self.SNR_DB,
@@ -44,23 +44,45 @@ class AlAdelSignalPro(Converter, object):
         self._timer.start(600, False)
 
     def _on_tick(self):
-        self.downstream_elements.changed((self.CHANGED_ALL,))
+        downstream = getattr(self, "downstream_elements", None)
+        if downstream is not None and hasattr(downstream, "changed"):
+            try:
+                downstream.changed((self.CHANGED_ALL,))
+            except Exception:
+                pass
 
     def _get_service_and_fe(self):
-        service = self.source.service if hasattr(self.source, "service") else None
+        src = getattr(self, "source", None)
+        service = getattr(src, "service", None) if src is not None else None
         if not isinstance(service, iPlayableServicePtr):
             return None, None, None
-        info = service.info()
-        fe_info = service.frontendInfo() if hasattr(service, "frontendInfo") else None
+        info = None
+        try:
+            info = service.info()
+        except Exception:
+            info = None
+        fe_info = None
+        try:
+            if hasattr(service, "frontendInfo"):
+                fe_info = service.frontendInfo()
+        except Exception:
+            fe_info = None
         fe_data = None
         if fe_info is not None:
-            try:
-                fe_data = fe_info.getAll(True)
-            except Exception:
-                try:
-                    fe_data = fe_info.getFrontendData()
-                except Exception:
-                    fe_data = None
+            for fn_name in ("getAll", "getFrontendData"):
+                fn = getattr(fe_info, fn_name, None)
+                if callable(fn):
+                    try:
+                        fe_data = fn(True) if fn_name == "getAll" else fn()
+                        if fe_data:
+                            break
+                    except Exception:
+                        try:
+                            fe_data = fn()
+                            if fe_data:
+                                break
+                        except Exception:
+                            fe_data = None
         return service, info, fe_data
 
     def _snr_pct_val(self, fe_data):
@@ -184,21 +206,67 @@ class AlAdelSignalPro(Converter, object):
         mod_txt = mod_map.get(mod_raw, str(mod_raw) if mod_raw is not None else "")
         return ("%s %s" % (sys_txt, mod_txt)).strip()
 
+    def _call_info_name(self, info, service):
+        if info is None:
+            return ""
+        try:
+            res = info.getName()
+            if res:
+                return res
+        except TypeError:
+            pass
+        except Exception:
+            pass
+        if service is not None:
+            try:
+                return info.getName(service) or ""
+            except Exception:
+                pass
+        return ""
+
+    def _call_info_string(self, info, service, tag):
+        if info is None:
+            return ""
+        try:
+            res = info.getInfoString(tag)
+            if res:
+                return res
+        except TypeError:
+            pass
+        except Exception:
+            pass
+        if service is not None:
+            try:
+                return info.getInfoString(service, tag) or ""
+            except Exception:
+                pass
+        return ""
+
+    def _call_info_int(self, info, service, tag):
+        if info is None:
+            return 0
+        try:
+            return info.getInfo(tag)
+        except TypeError:
+            pass
+        except Exception:
+            pass
+        if service is not None:
+            try:
+                return info.getInfo(service, tag)
+            except Exception:
+                pass
+        return 0
+
     def _service_str(self, service, info):
         name = ""
         prov = ""
         orb = ""
         if info is not None:
+            name = self._call_info_name(info, service)
+            prov = self._call_info_string(info, service, iPlayableService.sProvider)
             try:
-                name = info.getName(service) or ""
-            except Exception:
-                pass
-            try:
-                prov = info.getInfoString(service, iPlayableService.sProvider) or ""
-            except Exception:
-                pass
-            try:
-                orb_pos = info.getInfo(service, iPlayableService.sOrbitalPosition)
+                orb_pos = self._call_info_int(info, service, iPlayableService.sOrbitalPosition)
                 if orb_pos and orb_pos != 0xFFFFFFFF:
                     if orb_pos > 1800:
                         orb = "%.1fW" % ((3600 - orb_pos) / 10.0)
@@ -216,36 +284,38 @@ class AlAdelSignalPro(Converter, object):
         chunks = [c for c in (name.strip(), prov.strip(), orb.strip()) if c]
         return "  •  ".join(chunks) if chunks else "No Service"
 
-    def _pid_str(self, info):
+    def _pid_str(self, service, info):
         if info is None:
             return "PIDs: N/A"
+
         def get_pid(tag):
             try:
-                v = info.getInfo(tag)
+                v = self._call_info_int(info, service, tag)
                 return "%X" % v if v and v > 0 else "--"
             except Exception:
                 return "--"
+
         sid = get_pid(iPlayableService.sSID)
         vpid = get_pid(iPlayableService.sVideoPID)
         apid = get_pid(iPlayableService.sAudioPID)
         pcr = get_pid(iPlayableService.sPCRPID)
         return "SID:%s  VPID:%s  APID:%s  PCR:%s" % (sid, vpid, apid, pcr)
 
-    def _stream_str(self, info):
+    def _stream_str(self, service, info):
         if info is None:
             return "Stream: N/A"
         w = h = fps = 0
         try:
-            w = info.getInfo(iPlayableService.sVideoWidth) or 0
-            h = info.getInfo(iPlayableService.sVideoHeight) or 0
-            fps = info.getInfo(iPlayableService.sFrameRate) or 0
+            w = self._call_info_int(info, service, iPlayableService.sVideoWidth) or 0
+            h = self._call_info_int(info, service, iPlayableService.sVideoHeight) or 0
+            fps = self._call_info_int(info, service, iPlayableService.sFrameRate) or 0
         except Exception:
             pass
         res = "%dx%d" % (w, h) if (w > 0 and h > 0) else "N/A"
         fps_s = "%.0ffps" % (fps / 1000.0) if fps > 100 else ("%dfps" % fps if fps > 0 else "")
         vcodec = ""
         try:
-            vc = info.getInfo(iPlayableService.sVideoType)
+            vc = self._call_info_int(info, service, iPlayableService.sVideoType)
             vc_map = {0: "MPEG2", 1: "H.264", 2: "MPEG1", 3: "MPEG4", 4: "VC1", 5: "VC1-SM", 6: "HEVC"}
             vcodec = vc_map.get(vc, "")
         except Exception:
@@ -275,10 +345,10 @@ class AlAdelSignalPro(Converter, object):
         if self.type == self.SERVICE_INFO:
             return self._service_str(service, info)
         if self.type == self.PID_INFO:
-            return self._pid_str(info)
+            return self._pid_str(service, info)
         if self.type == self.STREAM_INFO:
-            return self._stream_str(info)
-        return "%s  |  %s  |  %s" % (self._service_str(service, info), self._freq_str(fe_data), self._pid_str(info))
+            return self._stream_str(service, info)
+        return "%s  |  %s  |  %s" % (self._service_str(service, info), self._freq_str(fe_data), self._pid_str(service, info))
 
     text = property(getText)
 

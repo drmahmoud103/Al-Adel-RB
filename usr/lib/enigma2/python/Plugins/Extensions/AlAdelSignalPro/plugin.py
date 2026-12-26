@@ -11,6 +11,7 @@ except Exception:
     InfoBar = None
 
 DOUBLE_CLICK_DELAY_MS = 700
+INFO_ACTION_NAMES = ("showEventInfo", "info", "InfoPressed", "toggleInfo", "showInfo")
 _patched_infobars = {}
 _active_session = None
 _scan_timer = None
@@ -57,6 +58,7 @@ class _InfoClickController(object):
     def __init__(self, infobar):
         self.infobar = infobar
         self.waiting_second = False
+        self.saved_handlers = []
         self.timer = eTimer()
         try:
             self.timer.callback.append(self._fire_single_click)
@@ -65,24 +67,30 @@ class _InfoClickController(object):
 
     def _call_original_infobar(self):
         ib = self.infobar
-        if ib is None:
-            return
-        for method_name in ("toggleShow", "showInfo", "showEventInfo"):
-            fn = getattr(ib, "_orig_" + method_name, None)
-            if callable(fn):
+        for amap, act_name, orig_fn in self.saved_handlers:
+            if callable(orig_fn) and orig_fn != self.on_info_press:
                 try:
-                    fn()
+                    orig_fn()
                     return
                 except Exception:
                     pass
-        for method_name in ("toggleShow", "showInfo", "showEventInfo"):
-            fn = getattr(ib, method_name, None)
-            if callable(fn) and fn != self.on_info_press:
-                try:
-                    fn()
-                    return
-                except Exception:
-                    pass
+        if ib is not None:
+            for method_name in ("toggleShow", "showInfo", "showEventInfo"):
+                fn = getattr(ib, "_orig_" + method_name, None)
+                if callable(fn) and fn != self.on_info_press:
+                    try:
+                        fn()
+                        return
+                    except Exception:
+                        pass
+            for method_name in ("toggleShow", "showInfo", "showEventInfo"):
+                fn = getattr(ib, method_name, None)
+                if callable(fn) and fn != self.on_info_press:
+                    try:
+                        fn()
+                        return
+                    except Exception:
+                        pass
 
     def _open_signal_screen(self):
         ib = self.infobar
@@ -112,11 +120,34 @@ class _InfoClickController(object):
         return 1
 
 
+def _rewire_existing_actionmaps(infobar_instance, ctrl):
+    candidates = []
+    for attr_name in ("actions",):
+        obj = getattr(infobar_instance, attr_name, None)
+        if isinstance(obj, dict):
+            candidates.extend(obj.values())
+        elif isinstance(obj, (list, tuple)):
+            candidates.extend(obj)
+    for _, val in getattr(infobar_instance, "__dict__", {}).items():
+        if isinstance(val, ActionMap) and val not in candidates:
+            candidates.append(val)
+
+    for amap in candidates:
+        act_dict = getattr(amap, "actions", None)
+        if not isinstance(act_dict, dict):
+            continue
+        for act_name in INFO_ACTION_NAMES:
+            if act_name in act_dict and act_dict[act_name] != ctrl.on_info_press:
+                ctrl.saved_handlers.append((amap, act_name, act_dict[act_name]))
+                act_dict[act_name] = ctrl.on_info_press
+
+
 def _install_infobar_hook(infobar_instance):
     if infobar_instance is None:
         return
     key = id(infobar_instance)
     if key in _patched_infobars:
+        _rewire_existing_actionmaps(infobar_instance, _patched_infobars[key])
         return
     ctrl = _InfoClickController(infobar_instance)
     _patched_infobars[key] = ctrl
@@ -130,8 +161,10 @@ def _install_infobar_hook(infobar_instance):
             except Exception:
                 pass
 
+    _rewire_existing_actionmaps(infobar_instance, ctrl)
+
     try:
-        infobar_instance["AlAdelInfoActions"] = ActionMap(
+        amap = ActionMap(
             ["InfobarShowHideActions", "InfoBarActions", "InfobarActions", "InfoBarEPGActions", "EPGSelectActions"],
             {
                 "showEventInfo": ctrl.on_info_press,
@@ -142,6 +175,9 @@ def _install_infobar_hook(infobar_instance):
             },
             -1,
         )
+        infobar_instance["AlAdelInfoActions"] = amap
+        if hasattr(infobar_instance, "actions") and isinstance(infobar_instance.actions, dict):
+            infobar_instance.actions["AlAdelInfoActions"] = amap
     except Exception:
         pass
 
