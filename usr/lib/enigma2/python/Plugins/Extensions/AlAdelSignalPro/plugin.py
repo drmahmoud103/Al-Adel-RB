@@ -12,6 +12,8 @@ except Exception:
 
 DOUBLE_CLICK_DELAY_MS = 700
 _patched_infobars = {}
+_active_session = None
+_scan_timer = None
 
 
 class AlAdelSignalProScreen(Screen):
@@ -25,7 +27,6 @@ class AlAdelSignalProScreen(Screen):
             ["OkCancelActions", "InfobarActions"],
             {
                 "cancel": self.close,
-                "ok": self.close,
             },
             -2,
         )
@@ -53,15 +54,43 @@ class AlAdelSignalProScreen(Screen):
 
 
 class _InfoClickController(object):
-    def __init__(self, infobar, orig_fn):
+    def __init__(self, infobar):
         self.infobar = infobar
-        self.orig_fn = orig_fn
-        self.pending_args = None
-        self.pending_kwargs = None
         self.waiting_second = False
         self.timer = eTimer()
         try:
             self.timer.callback.append(self._fire_single_click)
+        except Exception:
+            pass
+
+    def _call_original_infobar(self):
+        ib = self.infobar
+        if ib is None:
+            return
+        for method_name in ("toggleShow", "showInfo", "showEventInfo"):
+            fn = getattr(ib, "_orig_" + method_name, None)
+            if callable(fn):
+                try:
+                    fn()
+                    return
+                except Exception:
+                    pass
+        for method_name in ("toggleShow", "showInfo", "showEventInfo"):
+            fn = getattr(ib, method_name, None)
+            if callable(fn) and fn != self.on_info_press:
+                try:
+                    fn()
+                    return
+                except Exception:
+                    pass
+
+    def _open_signal_screen(self):
+        ib = self.infobar
+        sess = getattr(ib, "session", None) or _active_session
+        if sess is None:
+            return
+        try:
+            sess.open(AlAdelSignalProScreen)
         except Exception:
             pass
 
@@ -70,40 +99,15 @@ class _InfoClickController(object):
         if not self.waiting_second:
             return
         self.waiting_second = False
-        args = self.pending_args or ()
-        kwargs = self.pending_kwargs or {}
-        self.pending_args = None
-        self.pending_kwargs = None
-        if callable(self.orig_fn):
-            try:
-                self.orig_fn(*args, **kwargs)
-            except Exception:
-                pass
-        elif self.infobar is not None and hasattr(self.infobar, "toggleShow"):
-            try:
-                self.infobar.toggleShow()
-            except Exception:
-                pass
-
-    def _open_signal_screen(self):
-        if self.infobar is None or not hasattr(self.infobar, "session"):
-            return
-        try:
-            self.infobar.session.open(AlAdelSignalProScreen)
-        except Exception:
-            pass
+        self._call_original_infobar()
 
     def on_info_press(self, *args, **kwargs):
         if self.waiting_second:
             self.waiting_second = False
             self.timer.stop()
-            self.pending_args = None
-            self.pending_kwargs = None
             self._open_signal_screen()
             return 1
         self.waiting_second = True
-        self.pending_args = args
-        self.pending_kwargs = kwargs
         self.timer.start(DOUBLE_CLICK_DELAY_MS, True)
         return 1
 
@@ -114,39 +118,84 @@ def _install_infobar_hook(infobar_instance):
     key = id(infobar_instance)
     if key in _patched_infobars:
         return
-    orig = getattr(infobar_instance, "showEventInfo", None)
-    if not callable(orig):
-        orig = getattr(infobar_instance, "showInfo", None)
-    ctrl = _InfoClickController(infobar_instance, orig)
+    ctrl = _InfoClickController(infobar_instance)
     _patched_infobars[key] = ctrl
-    if callable(orig):
-        setattr(infobar_instance, "showEventInfo", ctrl.on_info_press)
+
+    for method_name in ("showEventInfo", "showInfo"):
+        orig = getattr(infobar_instance, method_name, None)
+        if callable(orig) and orig != ctrl.on_info_press:
+            setattr(infobar_instance, "_orig_" + method_name, orig)
+            try:
+                setattr(infobar_instance, method_name, ctrl.on_info_press)
+            except Exception:
+                pass
+
     try:
-        infobar_instance["AAInfoActions"] = ActionMap(
-            ["InfobarShowHideActions", "InfoBarActions"],
+        infobar_instance["AlAdelInfoActions"] = ActionMap(
+            ["InfobarShowHideActions", "InfoBarActions", "InfobarActions"],
             {
                 "showEventInfo": ctrl.on_info_press,
                 "info": ctrl.on_info_press,
+                "showInfo": ctrl.on_info_press,
             },
-            -1,
+            -10,
         )
     except Exception:
         pass
 
 
+def _scan_session_screens():
+    global _scan_timer
+    sess = _active_session
+    if sess is None or InfoBar is None:
+        return
+    try:
+        dlg_stack = getattr(sess, "dialog_stack", [])
+        for entry in dlg_stack:
+            scr = entry[0] if isinstance(entry, (tuple, list)) and entry else entry
+            if isinstance(scr, InfoBar):
+                _install_infobar_hook(scr)
+        cur = getattr(sess, "current_dialog", None)
+        if isinstance(cur, InfoBar):
+            _install_infobar_hook(cur)
+        if getattr(InfoBar, "instance", None) is not None:
+            _install_infobar_hook(InfoBar.instance)
+    except Exception:
+        pass
+    if len(_patched_infobars) > 0 and _scan_timer is not None:
+        try:
+            _scan_timer.stop()
+        except Exception:
+            pass
+
+
 def _on_session_start(reason, **kwargs):
+    global _active_session, _scan_timer
     session = kwargs.get("session")
     if session is None or InfoBar is None:
         return
-    orig_open = session.open
+    _active_session = session
 
-    def hooked_open(*args, **kwargs):
-        screen = orig_open(*args, **kwargs)
-        if isinstance(screen, InfoBar):
-            _install_infobar_hook(screen)
-        return screen
+    if not getattr(session, "_aladel_open_hooked", False):
+        orig_open = session.open
 
-    session.open = hooked_open
+        def hooked_open(*args, **kwargs):
+            screen = orig_open(*args, **kwargs)
+            if isinstance(screen, InfoBar):
+                _install_infobar_hook(screen)
+            _scan_session_screens()
+            return screen
+
+        session.open = hooked_open
+        session._aladel_open_hooked = True
+
+    _scan_session_screens()
+    _scan_timer = eTimer()
+    try:
+        _scan_timer.callback.append(_scan_session_screens)
+    except Exception:
+        pass
+    _scan_timer.start(1000, False)
 
 
 def Plugins(**kwargs):
