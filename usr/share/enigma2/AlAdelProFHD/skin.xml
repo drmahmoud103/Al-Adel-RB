@@ -193,7 +193,7 @@
     <parameter name="ServiceInfoRight" value="450,0,1000,45" />
     <parameter name="SelectionListDescr" value="55, 3, 1000, 50" />
     <parameter name="SelectionListLock" value="10, 7, 50, 50" />
-    <parameter name="VirtualKeyboard" value="68, 68" />
+    <parameter name="VirtualKeyBoard" value="68, 68" />
     <parameter name="VirtualKeyBoardAlignment" value="0,0" />
     <parameter name="VirtualKeyBoardPadding" value="4,4" />
     <parameter name="VirtualKeyBoardShiftColors" value="0x00ffffff,0x00ffffff,0x0000ffff,0x00ff00ff" />
@@ -5006,7 +5006,7 @@ self.instance.move(ePoint(int(deskwidth - newwidth)/2,int(deskheight - newheight
     <widget name="prompt" backgroundColor="EL_Background" font="FHD; 35" foregroundColor="EL_Foreground" halign="left" noWrap="1" position="310,155" size="1300,120" transparent="1" valign="center" />
     <eLabel backgroundColor="dark" position="312,282" size="1236,56" zPosition="2" font="Regular; 24" />
     <widget backgroundColor="EL_Background" font="Bold; 33" foregroundColor="EL_Foreground" halign="right" name="text" noWrap="1" position="324,286" size="1212,50" zPosition="3" />
-    <widget name="list" position="480,360" size="952,340" backgroundColor="EL_Background" foregroundColor="white" selectionDisabled="1" transparent="1" />
+    <widget name="list" position="480,360" size="952,340" font="Regular;34" backgroundColor="EL_Background" foregroundColor="white" selectionDisabled="1" transparent="0" zPosition="4" />
     <widget source="country" render="Pixmap" position="1590,985" size="60,40" alphatest="blend" borderWidth="1" borderColor="white" zPosition="2">
       <convert type="ValueToPixmap">LanguageCode</convert>
     </widget>
