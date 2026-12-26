@@ -24,11 +24,11 @@ class AlAdelSignalProScreen(Screen):
         self.skinName = "AlAdelSignalPro"
         self["session.CurrentService"] = CurrentService(session.nav)
         self["actions"] = ActionMap(
-            ["OkCancelActions", "InfobarActions"],
+            ["OkCancelActions", "InfobarActions", "ColorActions"],
             {
                 "cancel": self.close,
             },
-            -2,
+            -1,
         )
         self._refresh_timer = eTimer()
         try:
@@ -132,13 +132,15 @@ def _install_infobar_hook(infobar_instance):
 
     try:
         infobar_instance["AlAdelInfoActions"] = ActionMap(
-            ["InfobarShowHideActions", "InfoBarActions", "InfobarActions"],
+            ["InfobarShowHideActions", "InfoBarActions", "InfobarActions", "InfoBarEPGActions", "EPGSelectActions"],
             {
                 "showEventInfo": ctrl.on_info_press,
                 "info": ctrl.on_info_press,
+                "InfoPressed": ctrl.on_info_press,
+                "toggleInfo": ctrl.on_info_press,
                 "showInfo": ctrl.on_info_press,
             },
-            -10,
+            -1,
         )
     except Exception:
         pass
@@ -198,10 +200,21 @@ def _on_session_start(reason, **kwargs):
     _scan_timer.start(1000, False)
 
 
+def _open_from_plugin_menu(session, **kwargs):
+    if session is not None:
+        session.open(AlAdelSignalProScreen)
+
+
 def Plugins(**kwargs):
     return [
         PluginDescriptor(
             where=[PluginDescriptor.WHERE_SESSIONSTART],
             fnc=_on_session_start,
-        )
+        ),
+        PluginDescriptor(
+            name="Al-Adel Signal Pro",
+            description="Satellite Signal & Stream Monitor",
+            where=[PluginDescriptor.WHERE_EXTENSIONSMENU],
+            fnc=_open_from_plugin_menu,
+        ),
     ]
